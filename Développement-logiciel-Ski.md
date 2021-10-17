@@ -1,5 +1,11 @@
 # Apport de la Version
 
+### 3.4s
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe) 
+- Nouvelle Fenêtre des concurrents : pas complet à 100%
+- Vérification des licences FFS en ligne Ok
+- Collage Spéciale (réalisation 80%)
+ 
 ### 3.4o  
 - Amélioration device incrustation.lua (Ecran Géant)
 - Ergonomie Grille (mise en place des raccourcis standard Ctrl-A, Ctrl-C, ... )

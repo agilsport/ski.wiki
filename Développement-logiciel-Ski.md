@@ -2,9 +2,10 @@
 
 ### 3.4s
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe) 
-- Nouvelle Fenêtre des concurrents : pas complet à 100%
-- Vérification des licences FFS en ligne Ok
-- Collage Spéciale (réalisation 80%)
+- Version pour finaliser la nouvelle Fenêtre des concurrents
+- Vérification des licences FFS en ligne : 100%
+- Collage Spéciale : réalisation 80%
+
  
 ### 3.4o  
 - Amélioration device incrustation.lua (Ecran Géant)

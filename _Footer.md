@@ -1,4 +1,1 @@
-***
-![Agil Informatique - Agil Electronic](https://github.com/agilsport/ski/blob/main/32x32_agil.png)
-![Fédération Française de Ski](https://github.com/agilsport/ski/blob/main/32x32_ffs.png)
-![Ecole du Ski Français](https://github.com/agilsport/ski/blob/main/32x32_esf.png)
+# skiFFS ![alt text](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png "Logo FFS") - skiESF ![alt text](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png "Logo ESF")

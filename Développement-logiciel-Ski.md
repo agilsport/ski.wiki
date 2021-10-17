@@ -5,8 +5,8 @@
 - Version pour finaliser la nouvelle Fenêtre des concurrents
 - Vérification des licences FFS en ligne : 100%
 - Collage Spéciale : réalisation 80%
+- skiFFS.xml : balise <ffsski activation="3" /> pour activer la nouvelle fenêtre
 
- 
 ### 3.4o  
 - Amélioration device incrustation.lua (Ecran Géant)
 - Ergonomie Grille (mise en place des raccourcis standard Ctrl-A, Ctrl-C, ... )

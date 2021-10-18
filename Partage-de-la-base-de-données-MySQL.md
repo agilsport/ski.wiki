@@ -7,6 +7,11 @@ L'information sur la base à utilisée se trouve dans le fichier de configuratio
 
 1) Ouvrir le fichier de configuration avec votre éditeur de texte préféré (notepad++ par exemple)
 
-2) Repérer la balise &lt;database&lg;
+2) Repérer la balise &lt;database&gt;
+
+3) Rajouter une ligne du style
+  &lt;base_client engine="mysql" server="192.168.10.140" db="ski" user="root" pwd=""/ &gt;
+  
+
 
 

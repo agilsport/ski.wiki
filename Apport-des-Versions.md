@@ -3,6 +3,7 @@
 - Version pour finaliser la nouvelle Fenêtre des concurrents
 - Vérification des licences FFS en ligne : 100%
 - Collage Spéciale : réalisation 80%
+- Filtrage Grille : Ajout colonne "Nb"
 - skiFFS.xml : balise ffsski mettre activation="3" pour activer la nouvelle fenêtre ...
 
 ### 3.4o : 2021/10/14

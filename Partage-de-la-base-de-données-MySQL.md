@@ -10,7 +10,10 @@ L'information sur la base à utilisée se trouve dans le fichier de configuratio
 2) Repérer la balise &lt;database&gt;
 
 3) Rajouter une ligne du style
-  &lt;base_client engine="mysql" server="192.168.10.140" db="ski" user="root" pwd=""/ &gt;
+  &lt;base_partage engine="mysql" server="192.168.1.10" db="ski" user="root" pwd="" /&gt;
+
+4) Au prochain démarrage du programme vous aurez le choix de choisir l'entrée "base_partage"
+
   
 
 

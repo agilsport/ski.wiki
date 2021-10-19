@@ -13,10 +13,10 @@ L'information sur la base à utilisée se trouve dans le fichier de configuratio
   &lt;base_partage engine="mysql" server="192.168.1.10" db="ski" user="root" pwd="" /&gt;
 avec :
 - engine : mysql (ou sqlserver ou sqlite) : Moteur de Base de Données
-- server : nom ou Adresse IP du serveur
-- db : nom de la Base (ski)
-- user : utilisateur
-- pwd : mot de passe
+- server : Nom ou Adresse IP du serveur
+- db : Nom de la Base (ski)
+- user : Utilisateur
+- pwd : Mot de passe
 
 
 4) Au prochain démarrage du programme vous aurez le choix de choisir l'entrée "base_partage"

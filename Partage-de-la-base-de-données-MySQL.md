@@ -11,6 +11,13 @@ L'information sur la base à utilisée se trouve dans le fichier de configuratio
 
 3) Rajouter une ligne du style
   &lt;base_partage engine="mysql" server="192.168.1.10" db="ski" user="root" pwd="" /&gt;
+avec :
+- engine : mysql (ou sqlserver ou sqlite) : Moteur de Base de Données
+- server : nom ou Adresse IP du serveur
+- db : nom de la Base (ski)
+- user : utilisateur
+- pwd : mot de passe
+
 
 4) Au prochain démarrage du programme vous aurez le choix de choisir l'entrée "base_partage"
 

@@ -18,8 +18,7 @@ avec :
 - user : Utilisateur
 - pwd : Mot de passe
 
-
-4) Au prochain démarrage du programme vous aurez le choix de choisir l'entrée "base_partage"
+4) Au prochain démarrage du programme l'entrée "base_partage" sera proposée 
 
   
 

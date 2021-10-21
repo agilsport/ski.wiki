@@ -1,3 +1,7 @@
+### 3.4t : 2021/10/21
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_3ts.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34t.exe) 
+- Fenêtre des Concurrents : Vérification des licences - ergonomie générale
+
 ### 3.4s : 2021/10/17
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe) 
 - Version pour finaliser la nouvelle Fenêtre des concurrents

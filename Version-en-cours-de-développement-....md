@@ -1,5 +1,9 @@
+### 3.4u : 2021/10/21
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe) 
+- Fenêtre des Concurrents : Raccourcis clavier Idem ffsski, Bouton Raz, F3 recherche ... 
+
 ### 3.4t : 2021/10/21
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_3t.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34t.exe) 
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34t.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34t.exe) 
 - Fenêtre des Concurrents : Vérification des licences - ergonomie générale
 
 ### 3.4s : 2021/10/17

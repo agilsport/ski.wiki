@@ -9,6 +9,7 @@
 - Information Adresse (ok)
 - Tirage des dossards (ok à 75%, question sur les Scénario ...)
 - bouton configuration dans la fenêtre des concurrents
+- Gestion complète des Tickets Courses 
 
 ### 3.4u : 2021/10/21
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe) 

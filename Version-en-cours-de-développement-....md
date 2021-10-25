@@ -1,3 +1,15 @@
+### 3.4v : 2021/10/25
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34v.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34v.exe) 
+- Contexte de la Grille des Concurrents en fonction de l'activité
+- Mise des Colonnes par défaut de la Grille des Concurrents (ALP, FOND, ESF, ...)
+- Concurrent : Recherche F3 de Coureurs multi-critères ...
+- Tooltip pour les "pb licence" et pastille dans le code competition 
+- Pile des messages pour les : Ajout / Modifier / Supprimer : améliore l'ergonomie
+- Nouvelle fenêtre des Outils Concurrents (ok à 75%)
+- Information Adresse (ok)
+- Tirage des dossards (ok à 75%, question sur les Scénario ...)
+- bouton configuration dans la fenêtre des concurrents
+
 ### 3.4u : 2021/10/21
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe) 
 - Fenêtre des Concurrents : Raccourcis clavier Idem ffsski, Bouton Raz, F3 recherche ... 

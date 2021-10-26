@@ -1,3 +1,11 @@
+### 3.4w : 2021/10/26
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34w.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34w.exe) 
+- Recherche multi-critères Coureur : fonctionne maintenant aussi pour les Clubs 
+- Inscription multiples ok  
+- Zone Dossard à côté de la Zone Code fenêtre des concurrents
+- Vérification Ticket Course non fixé lors du chrono
+- Ergonomie "Dossard" : toolbar horizontale
+
 ### 3.4v : 2021/10/25
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34v.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34v.exe) 
 - Contexte de la Grille des Concurrents en fonction de l'activité

@@ -1,0 +1,3 @@
+Chronométrage en miroir ...
+
+1) Partage de la base de données (cf wiki)

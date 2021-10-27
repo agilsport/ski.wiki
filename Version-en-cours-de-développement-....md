@@ -1,3 +1,8 @@
+### 3.4y : 2021/10/27
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34y.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34y.exe) 
+- Attribution des dossards : finalisation quasi totale - reste la notion de "Scenario" ...
+- bug fixation et dé-fixation des Tickets Courses : les 2 boutons ne lançaient pas les traitements
+
 ### 3.4w : 2021/10/26
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34w.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34w.exe) 
 - Recherche multi-critères Coureur : fonctionne maintenant aussi pour les Clubs 

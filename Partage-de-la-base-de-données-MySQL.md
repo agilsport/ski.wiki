@@ -20,6 +20,8 @@ avec :
 
 4) Au prochain démarrage du programme l'entrée "base_partage" sera proposée 
 
+Remarque : il est quelquefois nécessaire de configurer le pare feu ...
+
   
 
 

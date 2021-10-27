@@ -7,10 +7,13 @@ Pour réaliser cela il faut :
 
 1) Partager la base de données (cf wiki sur le partage de la base MySQL)
 
-2) Il y a 1 Serveur et x Clients 
+2) Activer le "Réseau" pour que les informations entre PC se transmettent en temps réel.
 
-Serveur : cocher Serveur de Notification en indiquant votre IP et le Port
-Client : cocher Client de Notification avec IP et Port et "Uniquement les notifications d'impulsions"
+Il y a 1 Serveur et x Clients 
+sur le Serveur : cocher Serveur de Notification en indiquant votre IP et le Port
+sur le ou les Client(s) : cocher Client de Notification avec IP et Port et "Uniquement les notifications d'impulsions"
 
-Dans la barre de status du serveur le nombre de connexion s'affiche.
+Dans la barre de status du serveur le nombre de Clients s'affiche. 
+exemple 9000/2 (Sur le port 9000 2 Clients ...)
+
 

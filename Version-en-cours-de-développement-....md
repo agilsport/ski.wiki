@@ -1,3 +1,8 @@
+### 3.4z : 2021/10/28
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34z.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34z.exe) 
+- combo-table : on n'autorise plus la saisie libre mais uniquement les valeurs de la liste (notamment dans les paramètres de course)
+- Gestion des concurrents : Mise à jour des distances automatique si pas ambiguïté 
+
 ### 3.4y : 2021/10/27
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34y.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34y.exe) 
 - Attribution des dossards : finalisation quasi totale - reste la notion de "Scenario" ...

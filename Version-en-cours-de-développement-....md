@@ -1,3 +1,9 @@
+### 3.5a : 2021/10/29
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35a.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35a.exe) 
+- Vérification des Licences FFS par le site www.ffs.fr : la zone "Pb Licence" est maintenant mis à jour après ce traitement
+- Fenêtre des concurrents : Correction bug bouton Edition 
+- Fenêtre des concurrents : Mise à jour Categ et Distance lors de l'ajout de Concurrents
+
 ### 3.4z : 2021/10/28
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34z.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_34z.exe) 
 - combo-table : on n'autorise plus la saisie libre mais uniquement les valeurs de la liste (notamment dans les paramètres de course)

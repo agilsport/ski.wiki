@@ -5,7 +5,7 @@ Le but est d'avoir sur x ordinateurs, la même fenêtre de chronométrage ...
 
 Pour réaliser cela il faut :
 
-1) Partager la base de données (cf wiki sur le partage de la base MySQL)
+1) Partager la base de données (cf wiki sur le Partage de la base de données MySQL)
 
 2) Activer le "Réseau" pour que les informations entre PC se transmettent en temps réel.
 

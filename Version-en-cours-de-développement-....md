@@ -1,3 +1,10 @@
+### 3.5c : 2021/10/30
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35c.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35c.exe) 
+- Bascule des données FFS 2021-2022
+- Bascule des données ESF 2021-2022
+- Nouvelle image d'accueil FFS pour 2022
+- Correction Bug Dossard Scénario main(t) avec t = table LUA
+
 ### 3.5b : 2021/10/30
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35b.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35b.exe) 
 - Fenêtre des concurrents : Collage-Spécial : 100% ok, y compris le collage des adresses ou de temps de manche ...

@@ -1,3 +1,11 @@
+### 3.5b : 2021/10/30
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35b.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35b.exe) 
+- Fenêtre des concurrents : Collage-Spécial : 100% ok, y compris le collage des adresses ou de temps de manche ...
+- Fenêtre des concurrents : Liste des Outils proche de la version finale ...
+- Fenêtre des concurrents : Attribution des dossards : couleur rouge, verte en cas de modification des dossards dans la grille
+- Fenêtre des concurrents : Attribution des dossards : bouton "Scénario" opérationel ... et donc 100% des fonctionnalités 
+( Recherche dans ./process des fichiers dossard_*.lua : GetMenuName() et main() )
+
 ### 3.5a : 2021/10/29
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35a.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35a.exe) 
 - Vérification des Licences FFS par le site www.ffs.fr : la zone "Pb Licence" est maintenant mis à jour après ce traitement

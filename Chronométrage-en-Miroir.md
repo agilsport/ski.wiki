@@ -1,7 +1,7 @@
 Le but est d'avoir sur x ordinateurs, la même fenêtre de chronométrage ...
-=> permet de partager le travail : le premier PC gère le départ et l'arrivée, le deuxième les inter par exemple ...
-=> permet de faire de la formation (et de corriger sur le deuxième pc les erreurs du chronométreur en formation)
-=> permet de protéger le pc principal en activant les périphériques de live, d'affichage sur les autres pc 
+#=> permet de partager le travail : le premier PC gère le départ et l'arrivée, le deuxième les inter par exemple ...
+#=> permet de faire de la formation (et de corriger sur le deuxième pc les erreurs du chronométreur en formation)
+#=> permet de protéger le pc principal en activant les périphériques de live, d'affichage sur les autres pc 
 
 Pour réaliser cela il faut :
 

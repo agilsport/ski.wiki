@@ -1,3 +1,10 @@
+### 3.5e : 2021/11/01
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35e.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35e.exe) 
+- Recherche optimisée adhérents SKIOPEN
+- Scénario Dossard pour le SKIOPEN
+- Menu Général : Entrée sur le GitHub Ski 
+- Amélioration affichage des AutoComplétion
+
 ### 3.5d : 2021/11/01
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35d.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35d.exe) 
 - Web FFS et Web ESF : sécurisation HTTPS totale

@@ -1,3 +1,12 @@
+### 3.5d : 2021/11/01
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35d.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35d.exe) 
+- Web FFS et Web ESF : sécurisation HTTPS totale
+- Gestion des concurrents : Copie du Cloud vers base Locale et réciproquement (en fonction des droits et des règles de sécurité)
+- Gestion des concurrents : Sur le Cloud accès au Journal des Inscriptions Globale ou Individuel 
+- Gestion des concurrents : autocomplétion actif uniquement en mode "Ajout" 
+- Sécurisation "https" de la transformation des codes EXT en ESF 
+- Scénario Dossard : passage de la base dans l'environnement LUA
+
 ### 3.5c : 2021/10/30
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35c.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35c.exe) 
 - Bascule des données FFS 2021-2022

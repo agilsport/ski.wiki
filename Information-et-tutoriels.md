@@ -4,8 +4,8 @@
 
 ## Le paramétrage
 
-## La Gestion des périphériques
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des devices ou périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
+## Les périphériques
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des devices ou autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
  
 * ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4)
 

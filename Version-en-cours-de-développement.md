@@ -1,3 +1,9 @@
+### 3.5f : 2021/11/02
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35f.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35f.exe) 
+- Scénario Dossard : Demande de Confirmation avant le lancement 
+- Cloud FFS ou ESF : Accès au bouton "Outils" de la Gestion des concurrents si Administrateur 
+- Cloud ESF : Gestion des Hébergements dans la fenêtre des concurrents
+
 ### 3.5e : 2021/11/01
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35e.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35e.exe) 
 - Recherche optimisée adhérents SKIOPEN

@@ -6,10 +6,7 @@
 ## Gestion des devices
 * ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des devices ou périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4)
  
-
-https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4
-
-* Chronomètres Raceresult ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4)
 
 ## Mise en réseau (Chronométrage en Miroir)
 * Mise en réseau ordi et SKIFFS [](https://github.com/agilsport/ski/blob/main/img/VIDEO.png)

@@ -1,5 +1,4 @@
-# Tutoriels sur les logiciels skiFFS [](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF  [](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png)
-
+# Tutoriels sur les logiciels skiFFS[](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF[](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)
 ## Les paramètres
 
 ## Gestion des devices

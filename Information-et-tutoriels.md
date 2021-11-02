@@ -10,6 +10,5 @@
         * Mise en réseau ordi et SKIFFS [](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)
         * Gestion des Pénalités en biathlon
 
-    ## 
-- Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 
+# Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 
 

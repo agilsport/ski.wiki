@@ -1,3 +1,7 @@
+### 3.5g : 2021/11/02
+- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35g.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35g.exe) 
+- remise des outils Dupli-Fusion , Liste de Départ et Concurrents Relais de la DLL ffsski.dll
+
 ### 3.5f : 2021/11/02
 - Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35f.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35f.exe) 
 - Scénario Dossard : Demande de Confirmation avant le lancement 

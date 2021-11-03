@@ -14,18 +14,18 @@
 
 ## Les périphériques
 
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
 ## Mise en réseau (Chronométrage en Miroir)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png)[  Mise en réseau ordi et SKIFFS ](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Mise en réseau ordinateurs et SKIFFS ](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
 *  
 
 ## L'interface de chronométrage
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des départ en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des Pénalités en biathlon ](https://www.agilsport.fr/btn_nordique/tuto/saisie-penalite-biathlon-2020-11-04_22-26-07.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Passage des qualifications aux phases finales ](https://www.agilsport.fr/btn_nordique/tuto/Passage_de_Qualif_en_Finale.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des phases finales des KO ](https://www.agilsport.fr/btn_nordique/tuto/Gestion_KO_Final.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des départs en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Pénalités en biathlon ](https://www.agilsport.fr/btn_nordique/tuto/saisie-penalite-biathlon-2020-11-04_22-26-07.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Passage des qualifications aux phases finales ](https://www.agilsport.fr/btn_nordique/tuto/Passage_de_Qualif_en_Finale.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des phases finales des KO ](https://www.agilsport.fr/btn_nordique/tuto/Gestion_KO_Final.mp4) (Stéphane SANDRIN)
 
 ## Les éditions
 

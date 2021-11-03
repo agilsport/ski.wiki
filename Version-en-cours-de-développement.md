@@ -1,3 +1,10 @@
+### 3.5i : 2021/11/03
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_35i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_35i.exe) 
+- Mise à jour complète pour test final avant la version officielle 
+- Reprise de toutes les ressources du github  
+- Passage objet base dans les Editions.suppl
+- Remplacement du dossier Teamviewer10 en Teamviewer
+
 ### 3.5g : 2021/11/02
 - Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_35g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_35g.exe) 
 - remise des outils Dupli-Fusion , Liste de Départ et Concurrents Relais de la DLL ffsski.dll

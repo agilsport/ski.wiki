@@ -7,33 +7,33 @@
 
 ## Le paramétrage
 
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [Préparation Gestion des CompetitionSaut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
+* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Préparation Gestion des CompetitionSaut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
 
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Paramètres et entétes](https://www.agilsport.fr/btn_nordique/tuto/Fenetre_parametres_entetes_2020-12-13_09-01-33.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Paramètres et entétes](https://www.agilsport.fr/btn_nordique/tuto/Fenetre_parametres_entetes_2020-12-13_09-01-33.mp4) (Stéphane SANDRIN)
 
 ## Les périphériques
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
  
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
 ## Mise en réseau (Chronométrage en Miroir)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png)[Mise en réseau ordi et SKIFFS ](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png)[  Mise en réseau ordi et SKIFFS ](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
 *  
 
 ## L'interface de chronométrage
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des départ en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des Pénalités en biathlon ](https://www.agilsport.fr/btn_nordique/tuto/saisie-penalite-biathlon-2020-11-04_22-26-07.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Passage des qualifications aux phases finales ](https://www.agilsport.fr/btn_nordique/tuto/Passage_de_Qualif_en_Finale.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des phases finales des KO ](https://www.agilsport.fr/btn_nordique/tuto/Gestion_KO_Final.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des départ en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des Pénalités en biathlon ](https://www.agilsport.fr/btn_nordique/tuto/saisie-penalite-biathlon-2020-11-04_22-26-07.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Passage des qualifications aux phases finales ](https://www.agilsport.fr/btn_nordique/tuto/Passage_de_Qualif_en_Finale.mp4) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des phases finales des KO ](https://www.agilsport.fr/btn_nordique/tuto/Gestion_KO_Final.mp4) (Stéphane SANDRIN)
 
 
 ## Les Matrices de calcul
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png) [Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [Installation des Matrices](http://188.165.236.85/maj_pg/challenge/challenge.exe)(Philippe Guérindon)
+* ![](https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png) [  Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)
+* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Installation des Matrices](http://188.165.236.85/maj_pg/challenge/challenge.exe)(Philippe Guérindon)
 
 ## Les Outils pratique
 
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [Installation du TimingReport](http://188.165.236.85/maj_pg/tr/TimingReport.exe) (Philippe Guérindon)
+* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Installation du TimingReport](http://188.165.236.85/maj_pg/tr/TimingReport.exe) (Philippe Guérindon)
 
 
 

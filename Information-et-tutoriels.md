@@ -51,5 +51,5 @@
 
 ## ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png) ESFSKI
 
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF)

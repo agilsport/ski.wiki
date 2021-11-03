@@ -28,7 +28,7 @@
 
 ## Les éditions
 
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Insertion des bandeaux et des sponsors dans les listes](https://www.agilsport.fr/btn_saut/tuto/TutorielInsertionBandeauxEtSponsors.pdf) (Karine DIDIER)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux et des sponsors dans les listes](https://www.agilsport.fr/btn_saut/tuto/TutorielInsertionBandeauxEtSponsors.pdf) (Karine DIDIER)
 
 Insertion des bandeaux et des sponsors dans les listes (par Karine DIDIER)
 ## Les Matrices de calcul

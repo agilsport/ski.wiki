@@ -3,7 +3,7 @@
 
 
 
-## L'installation
+## L'installation (Version 4.0 pour la Saison 2022)
 
 ## Le paramétrage
 

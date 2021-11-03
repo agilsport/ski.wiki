@@ -4,11 +4,8 @@
 
 ## Le paramétrage
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" />
-
-
-* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Paramètres et entétes](https://www.agilsport.fr/btn_nordique/tuto/Fenetre_parametres_entetes_2020-12-13_09-01-33.mp4) (Stéphane SANDRIN)
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Préparation Gestion des CompetitionSaut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Paramètres et entétes](https://www.agilsport.fr/btn_nordique/tuto/Fenetre_parametres_entetes_2020-12-13_09-01-33.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Préparation Gestion des CompetitionSaut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
 * ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Spécifiques de gestion des compétitions Combiné Nordique](https://www.agilsport.fr/btn_saut/tuto/TutorielSpecifiqueCN.pdf) (Karine DIDIER)
 
 ## Identification FIS & FFS

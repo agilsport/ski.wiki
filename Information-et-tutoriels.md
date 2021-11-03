@@ -43,6 +43,11 @@ Insertion des bandeaux et des sponsors dans les listes (par Karine DIDIER)
 
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Installation du TimingReport](http://188.165.236.85/maj_pg/tr/TimingReport.exe) (Philippe Guérindon)
 
+## Les affichages
+
+* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Affichage des Résultats sur un Ecran](https://www.agilsport.fr/tuto/affichage_tv_alpin.pdf) (Nicolas EYNARD MACHET)
+ 
+
 ## Les ressources
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)

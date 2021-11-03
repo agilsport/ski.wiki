@@ -58,7 +58,3 @@ Insertion des bandeaux et des sponsors dans les listes (par Karine DIDIER)
 
 * ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
 * ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF)
-
-
-###  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 
-

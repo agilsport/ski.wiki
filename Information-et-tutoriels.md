@@ -32,21 +32,21 @@
 
 ## Les Matrices de calcul
 * <img src="https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png" width="16" height="16" /> [ Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)
-* <img src="https://github.com/agilsport/ski/blob/main/img/ICO-EXE.png" width="16" height="16" /> [ Installation des Matrices](http://188.165.236.85/maj_pg/challenge/challenge.exe)(Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png" width="16" height="16" /> [ Installation des Matrices](http://188.165.236.85/maj_pg/challenge/challenge.exe)(Philippe Guérindon)
 
 ## Les Outils pratique
 
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Installation du TimingReport](http://188.165.236.85/maj_pg/tr/TimingReport.exe) (Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png" width="16" height="16" /> [ Installation du TimingReport](http://188.165.236.85/maj_pg/tr/TimingReport.exe) (Philippe Guérindon)
 
 ## Les affichages
 
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Affichage des Résultats sur un Ecran](https://www.agilsport.fr/tuto/affichage_tv_alpin.pdf) (Nicolas EYNARD MACHET)
- 
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Affichage des Résultats sur un Ecran](https://www.agilsport.fr/tuto/affichage_tv_alpin.pdf) (Nicolas EYNARD MACHET)
+
 
 ## Les ressources
 
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)
-* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Bandeaux FOND hiver 2022 ]() (Stéphane SANDRIN)
 
 ## ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png) ESFSKI

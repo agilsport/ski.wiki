@@ -9,7 +9,7 @@
 - Cloud ESF : Gestion des Hébergements dans la fenêtre des concurrents
 
 ### 3.5e : 2021/11/01
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35e.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_35e.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_35e.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_35e.exe) 
 - Recherche optimisée adhérents SKIOPEN
 - Scénario Dossard pour le SKIOPEN
 - Menu Général : Entrée sur le GitHub Ski 
@@ -25,7 +25,7 @@
 - Scénario Dossard : passage de la base dans l'environnement LUA
 
 ### 3.5c : 2021/10/30
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_35c.exe](http://www.agil.fr//autoUpdate/Data/skiFFS_35c.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_35c.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_35c.exe) 
 - Bascule des données FFS 2021-2022
 - Bascule des données ESF 2021-2022
 - Nouvelle image d'accueil FFS pour 2022
@@ -46,17 +46,17 @@
 - Fenêtre des concurrents : Mise à jour Categ et Distance lors de l'ajout de Concurrents
 
 ### 3.4z : 2021/10/28
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34z.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34z.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34z.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34z.exe) 
 - combo-table : on n'autorise plus la saisie libre mais uniquement les valeurs de la liste (notamment dans les paramètres de course)
 - Gestion des concurrents : Mise à jour des distances automatique si pas ambiguïté 
 
 ### 3.4y : 2021/10/27
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34y.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34y.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34y.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34y.exe) 
 - Attribution des dossards : finalisation quasi totale - reste la notion de "Scenario" ...
 - bug fixation et dé-fixation des Tickets Courses : les 2 boutons ne lançaient pas les traitements
 
 ### 3.4w : 2021/10/26
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34w.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34w.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34w.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34w.exe) 
 - Recherche multi-critères Coureur : fonctionne maintenant aussi pour les Clubs 
 - Inscription multiples ok  
 - Zone Dossard à côté de la Zone Code fenêtre des concurrents
@@ -64,7 +64,7 @@
 - Ergonomie "Dossard" : toolbar horizontale
 
 ### 3.4v : 2021/10/25
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34v.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34v.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34v.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34v.exe) 
 - Contexte de la Grille des Concurrents en fonction de l'activité
 - Mise des Colonnes par défaut de la Grille des Concurrents (ALP, FOND, ESF, ...)
 - Concurrent : Recherche F3 de Coureurs multi-critères ...
@@ -77,15 +77,15 @@
 - Gestion complète des Tickets Courses 
 
 ### 3.4u : 2021/10/21
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34u.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34u.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34u.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34u.exe) 
 - Fenêtre des Concurrents : Raccourcis clavier Idem ffsski, Bouton Raz, F3 recherche ... 
 
 ### 3.4t : 2021/10/21
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34t.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34t.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34t.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34t.exe) 
 - Fenêtre des Concurrents : Vérification des licences - ergonomie générale
 
 ### 3.4s : 2021/10/17
-- Téléchargement : [http://www.agil.fr//autoUpdate/Data/skiFFS_34s.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34s.exe) 
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_34s.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_34s.exe) 
 - Version pour finaliser la nouvelle Fenêtre des concurrents
 - Vérification des licences FFS en ligne : 100%
 - Collage Spéciale : réalisation 80%

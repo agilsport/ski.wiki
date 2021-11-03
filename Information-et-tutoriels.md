@@ -19,7 +19,6 @@
 
 ## Mise en réseau (Chronométrage en Miroir)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Mise en réseau ordinateurs et SKIFFS ](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
-*  
 
 ## L'interface de chronométrage
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des départs en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)

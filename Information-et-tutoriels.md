@@ -11,13 +11,13 @@
 * ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Préparation Gestion des CompetitionSaut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
 * ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Spécifiques de gestion des compétitions Combiné Nordique](https://www.agilsport.fr/btn_saut/tuto/TutorielSpecifiqueCN.pdf) (Karine DIDIER)
 
+## Identification FIS & FFS
 
-
-
+* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)
 
 ## Les périphériques
+
 * ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
- 
 * ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [  Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
 ## Mise en réseau (Chronométrage en Miroir)
@@ -49,9 +49,16 @@ Insertion des bandeaux et des sponsors dans les listes (par Karine DIDIER)
  
 
 ## Les ressources
+
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
+* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
 * ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Bandeaux FOND hiver 2022 ]() (Stéphane SANDRIN)
+
+## ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png) ESFSKI
+
+* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
+* ![](https://github.com/agilsport/ski/blob/main/img/picto-pdf.png) [  "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF)
+
 
 ###  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 
 

@@ -17,8 +17,8 @@
 * ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
 ## Mise en réseau (Chronométrage en Miroir)
-* Mise en réseau ordi et SKIFFS [](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
-*  [](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
+* ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png)[Mise en réseau ordi et SKIFFS ](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) (Stéphane SANDRIN)
+*  
 
 ## L'interface de chronométrage
 * ![](https://github.com/agilsport/ski/blob/main/img/VIDEO.png) [Gestion des départ en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)

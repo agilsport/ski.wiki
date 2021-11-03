@@ -30,10 +30,9 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux et des sponsors dans les listes](https://www.agilsport.fr/btn_saut/tuto/TutorielInsertionBandeauxEtSponsors.pdf) (Karine DIDIER)
 
-Insertion des bandeaux et des sponsors dans les listes (par Karine DIDIER)
 ## Les Matrices de calcul
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png) [  Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)
-* ![](https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png) [  Installation des Matrices](http://188.165.236.85/maj_pg/challenge/challenge.exe)(Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png" width="16" height="16" /> [ Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/ICO-EXE.png" width="16" height="16" /> [ Installation des Matrices](http://188.165.236.85/maj_pg/challenge/challenge.exe)(Philippe Guérindon)
 
 ## Les Outils pratique
 

@@ -1,3 +1,13 @@
+### 4.0 : 2021/11/04
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_40.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40.exe) 
+- Disponible aussi en autoUpdate : Première version officielle pour la saison 2021-2022
+- Mise à Jour des Validés Licences :  rajout dans le menu Global FFS
+- Menu Contextuel : Vérification des Licences FFS en ligne
+- Menu Contextuel : Vérification Nom, Prénom, Sexe, Année de Naissance à partir du Code
+- Vérification Codex FFS : un codex d'épreuve FFS ne peut se terminer par 0
+- Génération fichier des Tickets Course CSV opérationnel
+
+- Modification Colone Point, Groupe, Equipe, Critere des concurrents par bloc
 ### 3.5i : 2021/11/03
 - Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_35i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_35i.exe) 
 - Mise à jour complète pour test final avant la version officielle 

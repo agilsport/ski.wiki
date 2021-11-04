@@ -24,10 +24,11 @@ avec :
 - il est quelquefois nécessaire de configurer le pare feu ... (port 3306 MySQL)
 - il est parfois nécessaire de passer le script SQL suivant pour forcer le MySQL
 
-use mysql;
-GRANT ALL ON *.* TO 'root'@localhost;
-update user set host='%' where User= 'root';
-FLUSH PRIVILEGES;
+use mysql;<br>
+GRANT ALL ON *.* TO 'root'@localhost;<br>
+update user set host='%' where User= 'root';<br>
+FLUSH PRIVILEGES;<br>
+
 
  
 

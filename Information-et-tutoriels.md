@@ -1,6 +1,7 @@
 # Tutoriels sur les logiciels skiFFS  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)
 
 ## L'installation (Version 4.0 pour la Saison 2022)
+* [Windows 64bits version 4.0](https://www.agilsport.fr/download/install_skiFFS_64bits_40.exe)
 
 ## Le paramétrage
 

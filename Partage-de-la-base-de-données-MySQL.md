@@ -24,6 +24,9 @@ avec :
 - il est quelquefois nécessaire de configurer le pare feu ... (port 3306 MySQL)
 - il est parfois nécessaire de passer le script SQL suivant pour forcer le MySQL
 
+` ititit
+ititit
+`
 use mysql;<br>
 GRANT ALL ON *.* TO 'root'@localhost;<br>
 update user set host='%' where User= 'root';<br>

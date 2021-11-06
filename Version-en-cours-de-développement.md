@@ -1,3 +1,7 @@
+### 4.0a : 2021/11/06
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_40a.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40a.exe) 
+- Gestion Concurrents : Ajout Modification Colonnes Centre, Moniteur et Niveau
+
 ### 4.0 : 2021/11/04
 - Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_40.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40.exe) 
 - Disponible aussi en autoUpdate : Première version officielle pour la saison 2021-2022

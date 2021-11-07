@@ -1,3 +1,11 @@
+### 4.0b : 2021/11/06
+- Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_40b.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40b.exe) 
+- Disponible aussi en autoUpdate 
+- Amélioration \interface\device.lua : on impose la lecture du fichier interface.lua
+- Remise en fonction de l'import des Concurrents dans les outils 
+- Remise en fonction de l'export des Concurrents dans les outils 
+- Fixation des Temps, des Points, des Classements lors de l'export SAV
+
 ### 4.0a : 2021/11/06
 - Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_40a.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40a.exe) 
 - Gestion Concurrents : Ajout Modification Colonnes Centre, Moniteur et Niveau

@@ -1,3 +1,10 @@
+### 4.0c : 2021/11/08
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40c.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40c.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40c.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40c.exe) 
+- Disponible aussi en autoUpdate 
+- Courses ESF : Mise en évidence Recherche en ligne ou locale des adhérents SKIOPEN
+- Ajout des nouvelles DLL dans les mises à jour Windows
+
 ### 4.0b : 2021/11/06
 - Téléchargement : [http://www.agil.fr/autoUpdate/Data/skiFFS_40b.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40b.exe) 
 - Disponible aussi en autoUpdate 

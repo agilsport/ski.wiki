@@ -5,6 +5,7 @@
 - correction device Tag540-545
 - correction live norme UTF8
 - amélioration device "sauvegarde en continue" 
+- amélioration device "TV" : (création de la base TV automatique)
 - Paramètre course Alpine : en FIS si plusieurs épreuves on accepte plusieurs codex
 (par exemple une seule compétition sur le cloud FFS pour les filles et garçons)
 

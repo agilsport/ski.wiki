@@ -3,7 +3,7 @@
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40d.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40d.exe) 
 - Disponible aussi en autoUpdate 
 - correction device Tag540-545
-- correction live norme UTF8
+- correction libCurl UTF8 : (problème accent sur le live)
 - amélioration device "sauvegarde en continue" 
 - amélioration device "TV" : (création de la base TV automatique)
 - Paramètre course Alpine : en FIS si plusieurs épreuves on accepte plusieurs codex

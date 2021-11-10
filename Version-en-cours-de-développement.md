@@ -6,8 +6,7 @@
 - correction live norme UTF8
 - amélioration device "sauvegarde en continue" 
 - Paramètre course Alpine : en FIS si plusieurs épreuves on accepte plusieurs codex
-(pour mettre qu'une seule compétitions sur le cloud FFS : filles et garçons par exemple)
-
+(par exemple une seule compétition sur le cloud FFS pour les filles et garçons)
 
 ### 4.0c : 2021/11/08
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40c.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40c.exe) 

@@ -1,3 +1,14 @@
+### 4.0d : 2021/11/10
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40d.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40d.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40d.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40d.exe) 
+- Disponible aussi en autoUpdate 
+- correction device Tag540-545
+- correction live norme UTF8
+- amélioration device "sauvegarde en continue" 
+- Paramètre course Alpine : en FIS si plusieurs épreuves on accepte plusieurs codex
+(pour mettre qu'une seule compétitions sur le cloud FFS : filles et garçons par exemple)
+
+
 ### 4.0c : 2021/11/08
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40c.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40c.exe) 
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40c.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40c.exe) 

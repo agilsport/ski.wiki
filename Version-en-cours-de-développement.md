@@ -1,3 +1,11 @@
+### 4.0e : 2021/11/10
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40e.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40e.exe) 
+- Disponible aussi en autoUpdate 
+- Suppression des messages d'erreurs quand l'ordinateur n'a aucun accès internet
+- Prise meilleure stratégie dans la recherche SKIOPEN en fonction de l'accès ou pas d'internet
+- Lien sur le github mais aussi sur la page de téléchargement
+
 ### 4.0d : 2021/11/10
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40d.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40d.exe) 
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40d.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40d.exe) 

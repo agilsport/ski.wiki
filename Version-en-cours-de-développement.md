@@ -1,7 +1,8 @@
 ### 4.0g : 2021/11/12
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe) 
 - Permet le filtrage 'Epreuve' ou 'Concurrents' depuis une édition "LUA" (mot clé filter="before" ...)
-- (par exemple pour les éditions de Couloirs en Fond ...)
+<br>
+(par exemple pour les éditions de Couloirs en Fond ...)
 
 ### 4.0f : 2021/11/12
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe) 

@@ -1,3 +1,13 @@
+### 4.0f : 2021/11/12
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40f.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40f.exe) 
+- Disponible aussi en autoUpdate 
+- Table Regroupement zone "Libelle_Impression" accepte les champs "Null"
+- Amélioration ergonomie sauvegarde des impulsions et correction erreur à la fermeture
+- Amélioration Live pour la prise en compte des lives multiples alternées (Filles et Garçons)
+- Re-Rehomologation en place (idem FFSSKI)
+- Possibilité de rentrer une piste alpine manuellement (si pas dans la liste des Pistes fournies ...)
+
 ### 4.0e : 2021/11/10
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe) 
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40e.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40e.exe) 

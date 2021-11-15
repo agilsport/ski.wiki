@@ -1,3 +1,8 @@
+### 4.0h : 2021/11/15
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe) 
+- correction Collage - Spécial si première colonne vide
+- Homologation : Ajout Information Rapport d'accident
+
 ### 4.0g : 2021/11/12
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe) 
 - Permet le filtrage 'Epreuves' ou 'Concurrents' depuis une édition "LUA" : mot clé filter="before" 

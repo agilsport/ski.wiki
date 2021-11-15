@@ -1,6 +1,6 @@
 ### 4.0h : 2021/11/15
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe) 
-- correction Collage - Spécial si première colonne vide
+- Correction Collage-Spécial si première colonne vide ou partiellement vide
 - Homologation : Ajout Information Rapport d'accident
 
 ### 4.0g : 2021/11/12

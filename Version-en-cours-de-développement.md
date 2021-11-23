@@ -1,3 +1,9 @@
+### 4.0i : 2021/11/23
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe) 
+- Correction Bug Transfert des Concurrents
+- Amélioration Fenêtre Chrono des Annulations Départ, Inter, Arrivée en présentant le dossard ayant le Rang de départ le plus petit
+- Amélioration Chrono "Laps" pour les Inters ... 
+
 ### 4.0h : 2021/11/15
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe) 
 - Correction Collage-Spécial si première colonne vide ou partiellement vide

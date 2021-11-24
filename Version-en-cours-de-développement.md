@@ -1,3 +1,8 @@
+### 4.0j : 2021/11/24
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe) 
+- Correction recherche coureur en autocompletion avec l'affichage des points FIS ou FFS pas toujours ok
+- Transfert FTP sur le site de la FFS autorisé que si tous les codex sont Ok 
+
 ### 4.0i : 2021/11/23
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe) 
 - Correction Bug Transfert des Concurrents

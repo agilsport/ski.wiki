@@ -17,6 +17,10 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)
 
+## Fare Un Comité de Course en ligne sur le site de la FIS (exemple d'une course de niveau Championnat de France Elite)
+
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](http://188.165.236.85/maj_pg/tuto/D%C3%A9mo_live_draw_FIS.mp4) (Philippe Guérindon)
+
 ## Les périphériques
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)

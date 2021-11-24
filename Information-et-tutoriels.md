@@ -19,7 +19,7 @@
 
 ## Faire Un Comité de Course en ligne sur le site de la FIS (exemple d'une course de niveau Championnat de France Elite)
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](http://188.165.236.85/maj_pg/tuto/D%C3%A9mo_live_draw_FIS.mp4) (Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Comité de Course en ligne sur le site de la FIS](http://188.165.236.85/maj_pg/tuto/D%C3%A9mo_live_draw_FIS.mp4) (Philippe Guérindon)
 
 ## Les périphériques
 

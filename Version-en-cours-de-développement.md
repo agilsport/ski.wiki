@@ -1,7 +1,7 @@
 ### 4.0k : 2021/11/25
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe) 
 - Transfert FTP sur le site de la FFS autorisé que si tous les codex épreuve sont renseignés (peu importe le Codex_obligatoire ...)
-- Import ZIP (fonctionne y compris avec des noms de fichiers dans le zip incohérents) 
+- Import ZIP (fonctionne y compris avec des noms de fichiers dans le zip incorrectes) 
 
 ### 4.0j : 2021/11/24
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe) 

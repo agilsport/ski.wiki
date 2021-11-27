@@ -1,3 +1,10 @@
+### 4.0n : 2021/11/27
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40n.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40n.exe) 
+- Disponible aussi en autoUpdate 
+- Gestion complète des Etoile d'Or, Argent et Bronze ...
+- Amélioration TV Club ESF
+- Amélioration des parallèles
+
 ### 4.0k : 2021/11/25
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe) 
 - Transfert FTP sur le site de la FFS autorisé que si tous les codex épreuve sont renseignés (peu importe le Codex_obligatoire ...)

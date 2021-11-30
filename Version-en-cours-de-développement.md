@@ -1,3 +1,10 @@
+### 4.0m : 2021/11/30
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40m.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40m.exe) 
+- Disponible aussi en autoUpdate 
+- Chronométrage Commun Etoile d'Or et Argent (avec Medaille pour 50% Acquis Or et 70% Acquis Argent)
+- Liste de Départ par ordre Alpha
+- Fenêtre des concurrents bouton "Outils" avant bouton "Dossard"
+
 ### 4.0n : 2021/11/27
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40n.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40n.exe) 
 - Disponible aussi en autoUpdate 

@@ -1,3 +1,7 @@
+### 4.0o : 2021/12/01
+- Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40o.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40o.exe) 
+- Ski-Alpinisme saison 2021-2022
+
 ### 4.0o : 2021/11/30
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40o.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40o.exe) 
 - Disponible aussi en autoUpdate 

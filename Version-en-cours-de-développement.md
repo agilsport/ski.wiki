@@ -1,3 +1,11 @@
+### 4.0o : 2021/12/02
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe) 
+- correction bug Transformation code FFS - FIS
+- correction bug changement de liste dans la fenêtre des concurrents
+- chrono : Mise en place d'un "Re-Run" 
+- chrono : Mise en place d'un temps maxi (Si temps tournant > temps maxi alors mise en Abandon automatiquement)
+- chrono : Mise en place d'import de point de passage (par exemple import les départs d'une course en Inter1 d'une autre course)
+
 ### 4.0o : 2021/12/01
 - Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40o.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40o.exe) 
 - Ski-Alpinisme saison 2021-2022

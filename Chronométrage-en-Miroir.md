@@ -10,7 +10,7 @@ Pour réaliser cela il faut :
 2) Activer le "Réseau" pour que les informations entre PC se transmettent en temps réel.
 
 Il y a 1 Serveur et x Clients : 
-- sur le Serveur : cocher Serveur de Notification en indiquant votre IP et le Port (
+- sur le Serveur : cocher Serveur de Notification en indiquant votre IP et le Port
 - sur le ou les Client(s) : cocher Client de Notification avec IP et Port et "Uniquement les notifications d'impulsions"
 
 Dans la barre de status du PC serveur le nombre de Clients s'affiche. 

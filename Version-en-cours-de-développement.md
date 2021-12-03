@@ -1,4 +1,4 @@
-### 4.0o : 2021/12/02
+### 4.0p : 2021/12/02
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe) 
 - correction bug transformation code FFS - FIS
 - correction bug changement de liste dans la fenêtre des concurrents

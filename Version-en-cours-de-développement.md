@@ -1,3 +1,9 @@
+### 4.0q : 2021/12/04
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe) 
+- Amélioration Collage Spécial pour l'importation des temps
+- Fenêtre des concurrents : Transformation de la zone Critère (Pts) en Temps
+- Fenêtre des concurrents : Transformation de la zone Critère (Tps) en Temps
+
 ### 4.0p : 2021/12/02
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe) 
 - correction bug transformation code FFS - FIS

@@ -2,6 +2,7 @@
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe) 
 - Fenêtre des concurrents : Transformation de la zone Critère en Pts, Temps et Classement
 - Fenêtre des concurrents : Modification Colonne : Ajout Sexe et Catégorie
+- Mode Multi Passages : Correction Dossard à l'arrivée plus juste 
 
 ### 4.0q : 2021/12/04
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe) 

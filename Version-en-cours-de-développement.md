@@ -1,3 +1,10 @@
+### 4.0s : 2021/12/10
+- Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe) 
+- Nouvelle Image d’accueil
+- Amélioration des éditions avec Ordre des Catégorie et Libellé des Catégories 
+- Remise en Place Départ en Masse classique
+- Gestion des Clubs des Licenciés 
+
 ### 4.0s : 2021/12/06
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe) 
 - Fenêtre des concurrents : Transformation de la zone Critère en Pts, Temps et Classement

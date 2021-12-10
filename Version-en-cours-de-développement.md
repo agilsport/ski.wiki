@@ -1,4 +1,4 @@
-### 4.0s : 2021/12/10
+### 4.0u : 2021/12/10
 - Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe) 
 - Nouvelle Image d’accueil
 - Amélioration des éditions avec Ordre des Catégorie et Libellé des Catégories 

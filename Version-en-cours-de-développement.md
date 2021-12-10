@@ -1,3 +1,8 @@
+### 4.0v : 2021/12/10
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe) 
+- Disponible aussi en autoUpdate 
+- Re-validation et amélioration de tous les formats de Parallèle (écart simple, total, règles FFS ou ESF, KO-SYSTEM)
+
 ### 4.0u : 2021/12/10
 - Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe) 
 - Nouvelle Image d’accueil

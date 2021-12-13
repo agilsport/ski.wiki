@@ -1,3 +1,8 @@
+### 4.0w : 2021/12/13
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe) 
+- Disponible aussi en autoUpdate 
+- Validation FreeStyle et Snowboard 
+
 ### 4.0v : 2021/12/10
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe) 
 - Disponible aussi en autoUpdate 

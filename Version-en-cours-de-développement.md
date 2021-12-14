@@ -1,3 +1,9 @@
+### 4.0z : 2021/12/14
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40z.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40z.exe) 
+- Device Matrix_board : en ESF affichage des Informations Ouvreurs complète
+- SX, SBX et KO : Ajout option affichage Chasuble et Nation
+
 ### 4.0y : 2021/12/14
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe) 
 - SX , SBX : Gestion des Couleurs de Chasuble

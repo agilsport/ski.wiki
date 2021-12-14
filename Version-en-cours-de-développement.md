@@ -2,6 +2,7 @@
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe) 
 - SX , SBX : Gestion des Couleurs de Chasuble
 - SX , SBX : Amélioration des Editions
+- Export XML FIS pour KO et SX
 
 ### 4.0w : 2021/12/13
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe) 

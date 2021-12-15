@@ -1,3 +1,8 @@
+### 4.1a : 2021/12/15
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41a.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41a.exe) 
+- Améliorations Editions et Officiels en FreeStyle
+- Améliorations Affichage des Fenêtres en Multi-Ecran
+
 ### 4.0z : 2021/12/14
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe) 
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40z.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40z.exe) 

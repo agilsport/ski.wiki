@@ -1,7 +1,7 @@
 ### 4.1b : 2021/12/15
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41b.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41b.exe) 
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe) 
-- Protection des calques perso (gestion des espaces et accents remplacés pour le code du calque)
+- Protection des calques perso (gestion des espaces et accents pour un code calque standard)
 - Matrix-Board : Temps Ouvreur à l'arrivée ne s'affichait pas assez longtemps
 - EditionESF.xml : Ajout d'une liste de Départ par Ordre Alpha
 

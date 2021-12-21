@@ -1,6 +1,3 @@
 # Installation sur macOS Catalina ou supérieur
 
-
-e
-e
-e
+### Etape 1 : Installation MySQL

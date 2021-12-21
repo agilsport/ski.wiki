@@ -1,4 +1,4 @@
-Installation sur macOS Catalina ou supérieur
+# Installation sur macOS Catalina ou supérieur
 
 
 e

@@ -24,9 +24,9 @@ avec :
 ## Remarques 
 - il est quelquefois nécessaire de configurer le pare feu ... (port 3306 MySQL)
 - il est parfois nécessaire de passer le script SQL suivant pour forcer le MySQL
+   Exécuter la requête suivante dans la base Mysql de laragon
 
-`use mysql;
-update user set host='%' where User= 'root';
+`use mysql; update user set host='%' where User= 'root';
 `
 
  

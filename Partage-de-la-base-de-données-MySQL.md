@@ -26,9 +26,8 @@ avec :
 - il est parfois nécessaire de passer le script SQL suivant pour forcer le MySQL
 
 `use mysql;
-GRANT ALL ON *.* TO 'root'@localhost;
 update user set host='%' where User= 'root';
-FLUSH PRIVILEGES;`
+`
 
  
 

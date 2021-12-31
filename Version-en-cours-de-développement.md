@@ -1,3 +1,11 @@
+### 4.1e : 2021/12/31
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41e.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41e.exe) 
+- Ajout dans les éditions ESF de 2 éditions : Liste de Départ Ordre Alpha et Résultats Médaille par Moniteur
+- Fenêtre des Concurrents : Création Code Ski Open automatique si création manuelle d'un nouvel adhérent
+- Fenêtre des Concurrents : Saisie en mode tableur des zones Critere,Groupe,Equipe,Moniteur,Ordre_niveau,Niveau,Centre
+- Recherche des Coureurs : Recherche possible par la catégorie
+
+
 ### 4.1b : 2021/12/15
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41b.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41b.exe) 
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe) 

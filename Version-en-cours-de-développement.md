@@ -2,6 +2,7 @@
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiESF_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_4ge.exe) 
 - Amélioration Live Timing FIS (Rétablissement de la connexion en restant dans la fenêtre de chrono)
 - Nouvelle Gestion des regroupements de Coureurs (P.Guérindon)
+- Amélioration des progressions (KO et SX) (S.Sandrin)
 - Correction bug Collage Spécial sur des temps en 9h59.59.9
 
 ### 4.1e : 2021/12/31

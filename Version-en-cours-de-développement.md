@@ -1,5 +1,5 @@
 ### 4.1g : 2021/12/31
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiESF_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_4ge.exe) 
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe) 
 - Amélioration Live Timing FIS (Rétablissement de la connexion en restant dans la fenêtre de chrono)
 - Nouvelle Gestion des regroupements de Coureurs (P.Guérindon)
 - Amélioration des progressions (KO et SX) (S.Sandrin)

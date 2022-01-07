@@ -1,4 +1,10 @@
-### 4.1g : 2021/12/31
+### 4.1h : 2022/01/07
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41h.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41h.exe) 
+- Élimination des messages CURL de tests de connexions WEB
+- Prise en compte "Bib Next" et "Bib Cancel" pour les chronos IMHP
+
+### 4.1g : 2022/01/06
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe) 
 - Amélioration Live Timing FIS (Rétablissement de la connexion en restant dans la fenêtre de chrono)
 - Nouvelle Gestion des regroupements de Coureurs (P.Guérindon)

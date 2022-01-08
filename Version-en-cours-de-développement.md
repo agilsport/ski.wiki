@@ -1,3 +1,9 @@
+### 4.1i : 2022/01/08
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe) 
+- Mode Chrono : Stabilisation du Passage Mode Vertical / Mode Horizontal 
+- Chronométrage en Miroir : Correction des Abs en Fond 
+- Correction Device tv_list_alpin.lua pour le coureur en course  
+
 ### 4.1h : 2022/01/07
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe) 
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41h.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41h.exe) 

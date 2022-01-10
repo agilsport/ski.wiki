@@ -1,3 +1,7 @@
+### 4.1j : 2022/01/10
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe) 
+- Revalidation complète du Télémark
+
 ### 4.1i : 2022/01/08
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe) 
 - Mode Chrono : Stabilisation du Passage Mode Vertical / Mode Horizontal 

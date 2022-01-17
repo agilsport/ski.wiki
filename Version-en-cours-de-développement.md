@@ -1,6 +1,6 @@
 ### 4.1k : 2022/01/10
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe) 
-- correction calcul pénalité en Alpin sur l'application des notes forfaitaires
+- Correction du calcul de la pénalité alpine sur l'application des notes forfaitaires
 
 ### 4.1j : 2022/01/10
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe) 

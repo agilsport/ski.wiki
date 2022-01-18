@@ -1,3 +1,9 @@
+### 4.1l : 2022/01/18
+- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe) 
+- Amélioration Collage Spécial : Si le Code Coureur est uniquement numérique alors on prend l'origine coureur en cours
+- Amélioration Chronométrage : Meilleure stratégie lors de la prise en compte de dossard non présent dans la liste de départ 
+(Création d'un coureur '???' que s'il n'est pas présent dans les participants)
+
 ### 4.1k : 2022/01/17
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe) 
 - Correction du calcul de la pénalité alpine sur l'application des notes forfaitaires

@@ -1,6 +1,8 @@
 ### 4.1n : 2022/01/18
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe) 
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41n.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41n.exe) 
 - Fenêtre de Chronométrage : meilleur ergonomie des délais des points de passages
+- Correction bug sur les ouvreurs ESF avec coeff eurotest
 
 ### 4.1l : 2022/01/18
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe) 

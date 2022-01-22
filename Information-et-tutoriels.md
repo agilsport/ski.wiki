@@ -34,6 +34,7 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Pénalités en biathlon ](https://www.agilsport.fr/btn_nordique/tuto/saisie-penalite-biathlon-2020-11-04_22-26-07.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Passage des qualifications aux phases finales ](https://www.agilsport.fr/btn_nordique/tuto/Passage_de_Qualif_en_Finale.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des phases finales des KO ](https://www.agilsport.fr/btn_nordique/tuto/Gestion_KO_Final.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Tableaux A et B ](https://www.agilsport.fr/btn_nordique/tuto/Gestion-des-Tableau-A_et_B.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ La discipline Multi Passages en Alpin ](https://www.agilsport.fr/bta_alpin/tuto/SkiFFS_Entrainement_multi_passages.mp4) (Alain DESCHILDRE)
 
 ## Les éditions

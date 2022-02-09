@@ -4,8 +4,8 @@
 - Paramétrage Saut de Page à chaque rupture depuis l'interface
 - Gestion complète des paramètres "série" en LUA (Nombre de Bits, Parité, protocole ...)
 - Correction Bug Dé-fixation des tickets courses
-
-
+- Correction Outils Maj des Points ne marchait pas en BA (Big Air)
+- Gestion des Challenge et Combines : On peut ajouter des courses FS, OU SB dans les challenges et Combinés 
 
 ### 4.1n : 2022/01/18
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe) 

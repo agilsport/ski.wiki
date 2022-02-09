@@ -1,3 +1,12 @@
+### 4.1r : 2022/02/09
+- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41r.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41r.exe) 
+- Amélioration des Editions ESF avec Liste de Départ avec Dossard Vide et Rupture Par Moniteur
+- Paramétrage Saut de Page à chaque rupture depuis l'interface
+- Gestion complète des paramètres "série" en LUA (Nombre de Bits, Parité, protocole ...)
+- Correction Bug Dé-fixation des tickets courses
+
+
+
 ### 4.1n : 2022/01/18
 - Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe) 
 - Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41n.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41n.exe) 

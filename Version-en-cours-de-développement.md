@@ -1,5 +1,5 @@
 ### 4.1r : 2022/02/09
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41r.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41r.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41r.exe) 
 - Amélioration des Editions ESF avec Liste de Départ avec Dossard Vide et Rupture Par Moniteur
 - Paramétrage Saut de Page à chaque rupture depuis l'interface
 - Gestion complète des paramètres "série" en LUA (Nombre de Bits, Parité, protocole ...)
@@ -8,8 +8,8 @@
 - Gestion des Challenge et Combines : On peut ajouter des courses FS, OU SB dans les challenges et Combinés 
 
 ### 4.1n : 2022/01/18
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe) 
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41n.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41n.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41n.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41n.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41n.exe) 
 - Fenêtre de Chronométrage : meilleur ergonomie des délais des points de passages
 - Correction bug sur les ouvreurs ESF avec coeff eurotest
 - Régression saisie pénalité biathlon

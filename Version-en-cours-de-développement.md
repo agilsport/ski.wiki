@@ -15,28 +15,28 @@
 - Régression saisie pénalité biathlon
 
 ### 4.1l : 2022/01/18
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41l.exe) 
 - Amélioration Collage Spécial : Si le Code Coureur est uniquement numérique alors on ajoute l'origine du coureur en cours 
 - Amélioration Chronométrage : Meilleure stratégie lors de la prise en compte de dossard non présent dans la liste de départ 
 (Création d'un coureur '???' que s'il n'est pas présent dans les participants)
 
 ### 4.1k : 2022/01/17
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41k.exe) 
 - Correction du calcul de la pénalité alpine sur l'application des notes forfaitaires
 
 ### 4.1j : 2022/01/10
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41j.exe) 
 - Revalidation complète du Télémark
 
 ### 4.1i : 2022/01/08
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41i.exe) 
 - Mode Chrono : Stabilisation du Passage Mode Vertical / Mode Horizontal 
 - Chronométrage en Miroir : Correction des Abs en Fond 
 - Correction Device tv_list_alpin.lua pour le coureur en course  
 
 ### 4.1h : 2022/01/07
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe) 
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41h.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41h.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41h.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41h.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41h.exe) 
 - Élimination des messages CURL de tests de connexions WEB
 - Prise en compte "Bib Next" et "Bib Cancel" pour les chronos IMHP
 

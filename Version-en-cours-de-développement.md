@@ -1,3 +1,7 @@
+### 4.1s : 2022/02/10
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41s.exe) 
+- Correction bug Télémark pour les compétitions multi-épreuves
+
 ### 4.1r : 2022/02/09
 - Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41r.exe) 
 - Amélioration des Editions ESF avec Liste de Départ avec Dossard Vide et Rupture Par Moniteur

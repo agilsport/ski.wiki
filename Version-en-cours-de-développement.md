@@ -45,7 +45,7 @@
 - Prise en compte "Bib Next" et "Bib Cancel" pour les chronos IMHP
 
 ### 4.1g : 2022/01/06
-- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe) 
 - Amélioration Live Timing FIS (Rétablissement de la connexion en restant dans la fenêtre de chrono)
 - Nouvelle Gestion des regroupements de Coureurs (P.Guérindon)
 - Amélioration des progressions (KO et SX) (S.Sandrin)
@@ -124,48 +124,48 @@
 - Ski-Alpinisme saison 2021-2022
 
 ### 4.0o : 2021/11/30
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40o.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40o.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_40o.exe](https://www.agil.fr/autoUpdate/Data/skiESF_40o.exe) 
 - Disponible aussi en autoUpdate 
 - Chronométrage Commun Etoile d'Or et Argent (avec Medaille pour 50% Acquis Or et 70% Acquis Argent)
 - Liste de Départ par ordre Alpha
 - Fenêtre des concurrents bouton "Outils" avant bouton "Dossard"
 
 ### 4.0n : 2021/11/27
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40n.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40n.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_40n.exe](https://www.agil.fr/autoUpdate/Data/skiESF_40n.exe) 
 - Disponible aussi en autoUpdate 
 - Gestion complète des Etoile d'Or, Argent et Bronze ...
 - Amélioration TV Club ESF
 - Amélioration des parallèles
 
 ### 4.0k : 2021/11/25
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40k.exe) 
 - Transfert FTP sur le site de la FFS autorisé que si tous les codex épreuve sont renseignés (peu importe le Codex_obligatoire ...)
 - Import ZIP (fonctionne y compris avec des noms de fichiers dans le zip incorrectes) 
 
 ### 4.0j : 2021/11/24
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40j.exe) 
 - Correction recherche coureur en autocompletion avec l'affichage des points FIS ou FFS pas toujours ok
 - Transfert FTP sur le site de la FFS autorisé que si tous les codex sont Ok 
 
 ### 4.0i : 2021/11/23
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40i.exe) 
 - Correction Bug Transfert des Concurrents
 - Amélioration Fenêtre Chrono des Annulations Départ, Inter, Arrivée en présentant le dossard ayant le Rang de départ le plus petit
 - Amélioration Chrono "Laps" pour les Inters ... 
 
 ### 4.0h : 2021/11/15
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40h.exe) 
 - Correction Collage-Spécial si première colonne vide ou partiellement vide
 - Homologation : Ajout Information Rapport d'accident
 
 ### 4.0g : 2021/11/12
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40g.exe) 
 - Permet le filtrage 'Epreuves' ou 'Concurrents' depuis une édition "LUA" : mot clé filter="before" 
 (par exemple pour les éditions de Couloirs en Fond ...)
 
 ### 4.0f : 2021/11/12
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe) 
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40f.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40f.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40f.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_40f.exe](https://www.agil.fr/autoUpdate/Data/skiESF_40f.exe) 
 - Disponible aussi en autoUpdate 
 - Table Regroupement zone "Libelle_Impression" accepte les champs "Null"
 - Amélioration ergonomie sauvegarde des impulsions et correction erreur à la fermeture

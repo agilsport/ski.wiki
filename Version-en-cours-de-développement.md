@@ -45,14 +45,14 @@
 - Prise en compte "Bib Next" et "Bib Cancel" pour les chronos IMHP
 
 ### 4.1g : 2022/01/06
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41g.exe) 
 - Amélioration Live Timing FIS (Rétablissement de la connexion en restant dans la fenêtre de chrono)
 - Nouvelle Gestion des regroupements de Coureurs (P.Guérindon)
 - Amélioration des progressions (KO et SX) (S.Sandrin)
 - Correction bug Collage Spécial sur des temps en 9h59.59.9
 
 ### 4.1e : 2021/12/31
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41e.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41e.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41e.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41e.exe) 
 - Ajout dans les éditions ESF de 2 éditions : Liste de Départ Ordre Alpha et Résultats Médaille par Moniteur
 - Fenêtre des Concurrents : Création Code Ski Open automatique si création manuelle d'un nouvel adhérent
 - Fenêtre des Concurrents : Saisie en mode tableur des zones Critere,Groupe,Equipe,Moniteur,Ordre_niveau,Niveau,Centre
@@ -60,59 +60,59 @@
 
 
 ### 4.1b : 2021/12/15
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_41b.exe](http://www.agil.fr/autoUpdate/Data/skiESF_41b.exe) 
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41b.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41b.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41b.exe) 
 - Protection des calques perso (gestion des espaces et accents pour un code calque standard)
 - Matrix-Board : Temps Ouvreur à l'arrivée ne s'affichait pas assez longtemps
 - EditionESF.xml : Ajout d'une liste de Départ par Ordre Alpha
 
 ### 4.1a : 2021/12/15
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_41a.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_41a.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41a.exe) 
 - Améliorations Editions et Officiels en FreeStyle
 - Améliorations Affichage des Fenêtres en Multi-Ecran
 
 ### 4.0z : 2021/12/14
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe) 
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40z.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40z.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40z.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_40z.exe](https://www.agil.fr/autoUpdate/Data/skiESF_40z.exe) 
 - Device Matrix_board : en ESF affichage des Informations Ouvreurs complète
 - SX, SBX et KO : Ajout option affichage Chasuble et Nation
 
 ### 4.0y : 2021/12/14
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40y.exe) 
 - SX , SBX : Gestion des Couleurs de Chasuble
 - SX , SBX : Amélioration des Editions
 - Export XML FIS pour KO et SX
 
 ### 4.0w : 2021/12/13
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40w.exe) 
 - Validation FreeStyle et Snowboard 
 
 ### 4.0v : 2021/12/10
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40v.exe) 
 - Disponible aussi en autoUpdate 
 - Re-validation et amélioration de tous les formats de Parallèle (écart simple, total, règles FFS ou ESF, KO-SYSTEM)
 
 ### 4.0u : 2021/12/10
-- Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40u.exe) 
+- Téléchargement classCimes: [https://www.agil.fr/autoUpdate/Data/classCimes_40u.exe](https://www.agil.fr/autoUpdate/Data/classCimes_40u.exe) 
 - Nouvelle Image d’accueil
 - Amélioration des éditions avec Ordre des Catégorie et Libellé des Catégories 
 - Remise en Place Départ en Masse classique
 - Gestion des Clubs des Licenciés 
 
 ### 4.0s : 2021/12/06
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40s.exe) 
 - Fenêtre des concurrents : Transformation de la zone Critère en Pts, Temps et Classement
 - Fenêtre des concurrents : Modification Colonne : Ajout Sexe et Catégorie
 - Mode Multi Passages : Correction Dossard à l'arrivée plus juste 
 
 ### 4.0q : 2021/12/04
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40q.exe) 
 - Amélioration Collage Spécial pour l'importation des temps
 - Fenêtre des concurrents : Transformation de la zone Critère (Pts) en Temps
 - Fenêtre des concurrents : Transformation de la zone Critère (Tps) en Temps
 
 ### 4.0p : 2021/12/02
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40p.exe) 
 - correction bug transformation code FFS - FIS
 - correction bug changement de liste dans la fenêtre des concurrents
 - chrono : Mise en place d'un "Re-Run" 
@@ -120,7 +120,7 @@
 - chrono : Mise en place d'import de point de passage (par exemple import les départs d'une course en Inter1 d'une autre course)
 
 ### 4.0o : 2021/12/01
-- Téléchargement classCimes: [http://www.agil.fr/autoUpdate/Data/classCimes_40o.exe](http://www.agil.fr/autoUpdate/Data/classCimes_40o.exe) 
+- Téléchargement classCimes: [https://www.agil.fr/autoUpdate/Data/classCimes_40o.exe](https://www.agil.fr/autoUpdate/Data/classCimes_40o.exe) 
 - Ski-Alpinisme saison 2021-2022
 
 ### 4.0o : 2021/11/30

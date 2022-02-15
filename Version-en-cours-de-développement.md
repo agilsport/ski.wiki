@@ -174,8 +174,8 @@
 - Possibilité de rentrer une piste alpine manuellement (si pas dans la liste des Pistes fournies ...)
 
 ### 4.0e : 2021/11/10
-- Téléchargement skiFFS : [http://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe](http://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe) 
-- Téléchargement skiESF : [http://www.agil.fr/autoUpdate/Data/skiESF_40e.exe](http://www.agil.fr/autoUpdate/Data/skiESF_40e.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_40e.exe) 
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_40e.exe](https://www.agil.fr/autoUpdate/Data/skiESF_40e.exe) 
 - Disponible aussi en autoUpdate 
 - Suppression des messages d'erreurs quand l'ordinateur n'a aucun accès internet
 - Prise meilleure stratégie dans la recherche SKIOPEN en fonction de l'accès ou pas d'internet

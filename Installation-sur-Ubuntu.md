@@ -1,10 +1,8 @@
-# Installation sur Ubuntu 
+# Installation sur Ubuntu, Debian ...
 
-### Etape 1 : Installation MySQL
-Suivre les instructions de la page : https://dev.mysql.com/doc/refman/8.0/en/macos-installation-pkg.html
+### Etape 1 : Installation MariaDB 
+    sudo apt update
+    sudo apt install mariadb-server
+    sudo mysql_secure_installation
 
-### Etape 2 : Installation de l'outils MySQL Workbench (pas obligatoire mais conseillé ...)
-Suivre les instructions de la page : https://www.mysql.com/fr/products/workbench/
 
-### Etape 3 : Installation du logiciel skiFFS ou skiESF
-à finir ...

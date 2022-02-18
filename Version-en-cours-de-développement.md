@@ -4,7 +4,7 @@
 - Mise en place en Chronométrage du Mode "Double Tracé"
 - Pour le Ko-Sprint (ou le SkierCross ...) Mise en place de progression dynamique 
 - Export XML FIS pour le Snowboard
-
+- Correction bug sur l'enregistrement de tous les paramètres des ports COM 
 
 ### 4.1s : 2022/02/10
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41s.exe) 

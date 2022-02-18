@@ -1,4 +1,4 @@
-### 4.1u : 2022/02/10
+### 4.1u : 2022/02/18
 - Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41u.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41u.exe) 
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41u.exe) 
 - Mise en place en Chronométrage du Mode "Double Tracé"

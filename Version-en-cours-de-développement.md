@@ -1,3 +1,11 @@
+### 4.1u : 2022/02/10
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_41u.exe](https://www.agil.fr/autoUpdate/Data/skiESF_41u.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41u.exe) 
+- Mise en place en Chronométrage du Mode "Double Tracé"
+- Pour le Ko-Sprint (ou le SkierCross ...) Mise en place de progression dynamique 
+- Export XML FIS pour le Snowboard
+
+
 ### 4.1s : 2022/02/10
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41s.exe) 
 - Correction bug Télémark pour les compétitions multi-épreuves

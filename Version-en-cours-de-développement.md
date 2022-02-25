@@ -1,7 +1,7 @@
 ### 4.1y : 2022/02/25
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41y.exe) 
-- Edition du calcul de pénalité en FS et SB
-- Web-FFS : on affiche toutes les compétitions par ordre de Date (plus de courses masquées)
+- Edition du calcul de pénalité en FS et SB 
+- Web-FFS : on affiche toutes les compétitions par ordre de date (plus de courses masquées)
 - Correction en Big-Air FFS de la Mise à jour des Points 
 - Correction bug en Relais (Effacement de la Catégorie de l'Equipe)
 

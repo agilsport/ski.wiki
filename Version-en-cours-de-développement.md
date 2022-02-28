@@ -1,3 +1,7 @@
+### 4.2a : 2022/02/28
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42a.exe) 
+- Export XML FIS en Télémark 
+
 ### 4.1y : 2022/02/25
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_41y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_41y.exe) 
 - Edition du calcul de pénalité en FS et SB 

@@ -1,3 +1,9 @@
+### 4.2b : 2022/03/02
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42b.exe) 
+- Fenêtre de Chrono : protection de la fenêtre des éditions (n'autorise plus les appels multiples)
+- Fenêtre de Chrono : meilleurs raccourcis pour les Absents et Abandons
+- Mode Parallèle : En snowboard les 2 disciplines PGS et PSL sont prises en compte
+
 ### 4.2a : 2022/02/28
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42a.exe) 
 - Export XML FIS en Télémark 

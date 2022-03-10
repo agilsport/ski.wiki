@@ -4,6 +4,10 @@
 * [Installation skiFFS complète Windows 64bits version 4.0f](https://www.agilsport.fr/download/install_skiFFS_64bits_40f.exe)
 * [Installation skiESF complète Windows 64bits version 4.0f](https://www.agilsport.fr/download/install_skiESF_64bits_40f.exe)
 
+## Gestion des courses
+
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion des courses](https://www.agilsport.fr/bta_alpin/tuto/skiFFS_gestion_courses.pdf) (Credit Roger Clarino - BTR Mont-Blanc)
+
 ## Le paramétrage
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Paramètres et entêtes](https://www.agilsport.fr/btn_nordique/tuto/Fenetre_parametres_entetes_2020-12-13_09-01-33.mp4) (Stéphane SANDRIN)

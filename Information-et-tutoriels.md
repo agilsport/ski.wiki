@@ -6,7 +6,7 @@
 
 ## Gestion des courses
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion des courses](https://www.agilsport.fr/bta_alpin/tuto/skiFFS_gestion_courses.pdf) (Credit Roger Clarino - BTR Mont-Blanc)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Aperçu général de la gestion des courses](https://www.agilsport.fr/bta_alpin/tuto/skiFFS_gestion_courses.pdf) (Credit Roger Clarino - BTR Mont-Blanc)
 
 ## Le paramétrage
 

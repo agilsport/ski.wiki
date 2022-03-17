@@ -1,3 +1,8 @@
+### 4.2k : 2022/03/17
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42k.exe) 
+- Mode Parallèle : édition mode Tableau ok
+- Mode Chronométrage : Correction bug annulation dossard qui n'effaçait pas le coureur en course
+
 ### 4.2b : 2022/03/02
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42b.exe) 
 - Fenêtre de Chrono : protection de la fenêtre des éditions (n'autorise plus les appels multiples)

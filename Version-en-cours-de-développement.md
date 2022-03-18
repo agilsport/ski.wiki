@@ -1,4 +1,5 @@
 ### 4.2l : 2022/03/18
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_42l.exe](https://www.agil.fr/autoUpdate/Data/skiESF_42l.exe) 
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42l.exe) 
 - Mode Parallèle : amélioration édition mode Tableau 
 - Handi-Sport : Gestion en FFS et ESF

@@ -1,4 +1,5 @@
-### 4.2m : 2022/03/18
+### 4.2m : 2022/03/21
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_42m.exe](https://www.agil.fr/autoUpdate/Data/skiESF_42m.exe) 
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42m.exe) 
 - Périphérique matrix_board.lua : Gestion des Scrolling
 - Correction Bug Focus Message 

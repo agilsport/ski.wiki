@@ -1,3 +1,8 @@
+### 4.2n : 2022/03/23
+- Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_42n.exe](https://www.agil.fr/autoUpdate/Data/skiESF_42n.exe) 
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42n.exe) 
+- Course HandiSport : Edition liste de départ en Manche 2 prenant en compte le Bibo sur les temps compensés 
+
 ### 4.2m : 2022/03/21
 - Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_42m.exe](https://www.agil.fr/autoUpdate/Data/skiESF_42m.exe) 
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42m.exe) 

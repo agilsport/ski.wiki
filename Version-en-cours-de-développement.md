@@ -1,3 +1,10 @@
+### 4.2q : 2022/03/30
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42q.exe) 
+- Team Event : Correction Bug départage avec le plus mauvais temps + 1 Seconde ...
+- Horloge Fenêtre Chrono : Rouge si Horloge PC non synchronisée avec le chrono, Verte si synchronisée avec le chrono
+- Device Matrix_board : correction bug scrolling et sécurisation en cas de coupure réseau ou autre 
+
+
 ### 4.2n : 2022/03/23
 - Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_42n.exe](https://www.agil.fr/autoUpdate/Data/skiESF_42n.exe) 
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42n.exe) 

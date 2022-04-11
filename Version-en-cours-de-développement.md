@@ -1,9 +1,13 @@
+### 4.2t : 2022/04/11
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42t.exe) 
+- Team Event : Evolution pour les incrustations TV
+- Bosse : Envoi des Epreuves de Bosses vers le site de la FFS ok
+
 ### 4.2q : 2022/03/30
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42q.exe) 
 - Team Event : Correction Bug départage avec le plus mauvais temps + 1 Seconde ...
 - Horloge Fenêtre Chrono : Rouge si Horloge PC non synchronisée avec le chrono, Verte si synchronisée avec le chrono
 - Device Matrix_board : correction bug scrolling et sécurisation en cas de coupure réseau ou autre 
-
 
 ### 4.2n : 2022/03/23
 - Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_42n.exe](https://www.agil.fr/autoUpdate/Data/skiESF_42n.exe) 

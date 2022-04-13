@@ -1,6 +1,8 @@
 ### 4.2v : 2022/04/13
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42v.exe) 
-
+- Annulation Dossard Arrivée : replace le Dossard aussi aux inter ...
+- Possibilité de mettre un "Abd" aux inter
+- Meilleure gestion <bib_next> phone_passage 
 
 ### 4.2t : 2022/04/11
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42t.exe) 

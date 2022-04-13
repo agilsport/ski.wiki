@@ -1,3 +1,7 @@
+### 4.2v : 2022/04/13
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42v.exe) 
+
+
 ### 4.2t : 2022/04/11
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42t.exe) 
 - Team Event : Evolution pour les incrustations TV

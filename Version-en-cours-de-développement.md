@@ -1,3 +1,7 @@
+### 4.2w : 2022/04/16
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42w.exe) 
+- matrix_board : sécurisation 
+
 ### 4.2v : 2022/04/13
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42v.exe) 
 - Annulation Dossard Arrivée : replace le Dossard aussi aux inter ...

@@ -26,7 +26,7 @@ avec :
 - il est parfois nécessaire de passer le script SQL suivant pour forcer le MySQL.
    Exécuter la requête ci dessous dans la base Mysql de laragon
 
-`use mysql; update user set host='%' where User= 'root';
+`use mysql; update user set Host='%' where User= 'root';
 `
 
  

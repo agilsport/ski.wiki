@@ -1,7 +1,7 @@
 ### 4.2z : 2022/06/17
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42z.exe) 
 - Réciprocité des points Saut et Combiné Nordique
-- Amélioration Chronométrage en miroir (Abs, Abdà
+- Amélioration Chronométrage en miroir (Abs, Abd)
 - Passage en wxWidgets 3.1.7 en static (sans les dll wx3*.dll)
 
 ### 4.2w : 2022/04/16

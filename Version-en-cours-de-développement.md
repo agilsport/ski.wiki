@@ -1,3 +1,9 @@
+### 4.3 : 2022/06/20
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43.exe) 
+- Disponible aussi en autoUpdate 
+- Réciprocité des points Saut et Combiné Nordique
+- Amélioration fenêtres des messages
+
 ### 4.2z : 2022/06/17
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_42z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_42z.exe) 
 - Réciprocité des points Saut et Combiné Nordique

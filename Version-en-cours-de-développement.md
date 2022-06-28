@@ -1,3 +1,10 @@
+### 4.3a : 2022/06/28
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43a.exe) 
+- Amélioration ergonomie chrono IMHP et puces RaceResult
+- correction bugs d'affichage toolbar trop petite
+- correction Saut à Ski du bouton fermeture 
+- correction et amélioration de la vitesse de chargement pour les KO-Sprint avec des dimensions >= 100
+
 ### 4.3 : 2022/06/20
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43.exe) 
 - Disponible aussi en autoUpdate 

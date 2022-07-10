@@ -1,3 +1,7 @@
+### 4.3b : 2022/07/10
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43b.exe) 
+- Evolutions majeures basées sur les web-sockets
+
 ### 4.3a : 2022/06/28
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43a.exe) 
 - Amélioration ergonomie chrono IMHP et puces RaceResult 

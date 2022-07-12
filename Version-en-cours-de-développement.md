@@ -1,3 +1,7 @@
+### 4.3c : 2022/07/12
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43c.exe) 
+- Correction et Amélioration prise des Adresses et Email des concurrents
+
 ### 4.3b : 2022/07/10
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43b.exe) 
 - Evolutions majeures basées sur les web-sockets

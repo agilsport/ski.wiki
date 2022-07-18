@@ -1,3 +1,7 @@
+### 4.3f : 2022/07/18
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43f.exe) 
+- Gestion complète du Slopestyle, Halfpipe
+
 ### 4.3d : 2022/07/13
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43d.exe) 
 - Correction Web-Sockets Ranking multi-epreuves

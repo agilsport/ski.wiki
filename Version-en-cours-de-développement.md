@@ -1,5 +1,5 @@
-### 4.3j : 2022/07/27
-- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43j.exe) 
+### 4.3k : 2022/07/28
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43k.exe) 
 - Prise en compte des nouvelles catégories pour le Roller-Ski
 
 ### 4.3i : 2022/07/25

@@ -1,4 +1,4 @@
-### 4.3l : 2022/08/24
+### 4.3m : 2022/08/24
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43m.exe) 
 - Fenêtre des concurrents : Modification Colonne => Ajout de la Distance
 - Edition Challenge - Combiné (RollerSki)

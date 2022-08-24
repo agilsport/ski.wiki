@@ -1,6 +1,7 @@
-### 4.3l : 2022/08/23
-- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43l2.exe) 
+### 4.3l : 2022/08/24
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43m.exe) 
 - Fenêtre des concurrents : Modification Colonne => Ajout de la Distance
+- Edition Challenge - Combiné (RollerSki)
 - Mise à jours des dépendances (wxWidgets, lua, openSSL, libCurl ...)
 
 ### 4.3k : 2022/07/28

@@ -1,3 +1,9 @@
+### 4.3s : 2022/09/06
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43s.exe) 
+- Nouvelle adresse pour le serveur FFS des compétitions
+- Meilleure prise en compte des basses ou très hautes résolution
+- Prise en compte des Clubs pour les coureurs FIS
+
 ### 4.3p : 2022/09/06
 - Téléchargement skiESF : [https://www.agil.fr/autoUpdate/Data/skiESF_43p.exe](https://www.agil.fr/autoUpdate/Data/skiESF_43p.exe) 
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43p.exe) 

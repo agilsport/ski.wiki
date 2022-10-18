@@ -1,3 +1,8 @@
+### 4.3v : 2022/10/18
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43v.exe) 
+- Amélioration Passage : Duplication Multiple par Epreuve
+- Scénario Tirage des Dossards (Esprit Racing)
+
 ### 4.3t : 2022/09/28
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43t.exe) 
 - Evolutions pour le Live "Saut à Ski"

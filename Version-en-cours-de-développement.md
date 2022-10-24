@@ -1,6 +1,6 @@
 ### 4.3w : 2022/10/24
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43w.exe) 
-- Correction issue #51
+- Correction issue #52: Récupération de "title_filter"
 
 ### 4.3v : 2022/10/18
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43v.exe) 

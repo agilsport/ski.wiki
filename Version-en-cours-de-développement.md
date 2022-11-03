@@ -1,3 +1,10 @@
+### 4.3z : 2022/11/03
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43z.exe) 
+- Pré-version 2022 - 2023
+- Chronométrage Relais 
+- Photo-Finish OpenCV
+
+
 ### 4.3w : 2022/10/24
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43w.exe) 
 - Correction issue #52: Récupération de "title_filter"

@@ -1,8 +1,9 @@
-### 4.4a : 2022/11/04
-- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_44a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_44a.exe) 
+### 4.4b : 2022/11/04
+- Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_44b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_44b.exe) 
 - Pré-version 2022 - 2023
 - Chronométrage Relais : Correction Vérification des Dossards Vides (uniquement pour les Equipes)
 - Concurrent Outils Mise à Jour des Clubs (Prise en compte des Clubs pour les coureurs FIS)
+- Amélioration tableau de Progression (KO-SPRINT, SX ...)
 
 ### 4.3z : 2022/11/03
 - Téléchargement skiFFS : [https://www.agil.fr/autoUpdate/Data/skiFFS_43z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_43z.exe) 

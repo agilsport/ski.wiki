@@ -1,7 +1,7 @@
 # Installation sur macOS Catalina ou supérieur
 
 ### Etape 1 : Installation MySQL
-Suivre les instructions de la page : https://dev.mysql.com/doc/refman/8.0/en/macos-installation-pkg.html
+Suivre les instructions de la page : https://dev.mysql.com/downloads/mysql
 
 ### Etape 2 : Installation de l'outils MySQL Workbench (pas obligatoire mais conseillé ...)
 Suivre les instructions de la page : https://www.mysql.com/fr/products/workbench/

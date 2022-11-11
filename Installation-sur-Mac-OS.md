@@ -2,6 +2,7 @@
 
 ### Etape 1 : Installation MySQL
 Suivre les instructions de la page : https://dev.mysql.com/downloads/mysql
+avec un mot de passe standard (et pas "strong")
 
 ### Etape 2 : Installation de l'outils MySQL Workbench (pas obligatoire mais conseillé ...)
 Suivre les instructions de la page : https://www.mysql.com/fr/products/workbench/

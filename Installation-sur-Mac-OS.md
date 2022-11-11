@@ -7,10 +7,9 @@ Suivre les instructions de la page : https://dev.mysql.com/downloads/mysql
 Suivre les instructions de la page : https://www.mysql.com/fr/products/workbench/
 
 ### Etape 3 : Installation du logiciel skiFFS ou skiESF
-https://agil.fr/mac/skiFFS.zip
-https://agil.fr/mac/ski.app.zip
-https://agil.fr/mac/base_ski.sql
+https://agil.fr/mac/skiFFS.zip<br>
+https://agil.fr/mac/ski.app.zip<br>
+https://agil.fr/mac/base_ski.sql<br>
 
 
-à finir ...
 

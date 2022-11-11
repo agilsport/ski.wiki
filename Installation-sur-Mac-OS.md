@@ -21,11 +21,6 @@ https://agil.fr/mac/ski.app.zip<br>
 drag and drop dans "Applications"
 
 
- 
-
-
-https://agil.fr/mac/ski.app.zip<br>
-
 
 
 

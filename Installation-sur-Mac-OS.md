@@ -13,8 +13,19 @@ https://agil.fr/mac/base_ski.sql<br>
 Lancer sur le script base_ski.sql
 
 https://agil.fr/mac/skiFFS.zip<br>
+placer dans le dossier Macintosh HD/Utilisateurs/utilisateur Nom/Applications le dossier skiFFS 
+
+Ouvrir le fichier Macintosh HD/Utilisateurs/utilisateur Nom/Applications/skiFFS/skiFFS.xml et rentrer le bon mot de passe<br>
+<br>
 https://agil.fr/mac/ski.app.zip<br>
-https://agil.fr/mac/base_ski.sql<br>
+drag and drop dans "Applications"
+
+
+ 
+
+
+https://agil.fr/mac/ski.app.zip<br>
+
 
 
 

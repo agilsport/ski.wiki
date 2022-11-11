@@ -1,8 +1,8 @@
 # Installation sur macOS Catalina ou supérieur
 
 ### Etape 1 : Installation MySQL
-Suivre les instructions de la page : https://dev.mysql.com/downloads/mysql
-avec un mot de passe standard (et pas "strong")
+Suivre les instructions de la page : https://dev.mysql.com/downloads/mysql<br>
+(avec un mot de passe standard et pas "strong" ...)
 
 ### Etape 2 : Installation de l'outils MySQL Workbench (pas obligatoire mais conseillé ...)
 Suivre les instructions de la page : https://www.mysql.com/fr/products/workbench/
@@ -20,9 +20,4 @@ Ouvrir le fichier Macintosh HD/Utilisateurs/utilisateur Nom/Applications/skiFFS/
 <br>
 https://agil.fr/mac/ski.app.zip<br>
 drag and drop dans "Applications"
-
-
-
-
-
 

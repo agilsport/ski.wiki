@@ -21,3 +21,6 @@ Ouvrir le fichier Macintosh HD/Utilisateurs/utilisateur Nom/Applications/skiFFS/
 https://agil.fr/mac/ski.app.zip<br>
 drag and drop dans "Applications"
 
+pour la version MacOS 10.x
+https://agil.fr/mac/v10/ski.app.zip<br>
+

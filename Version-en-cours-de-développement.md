@@ -1,6 +1,6 @@
 ### 5.0 : 2022/11/18
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50](https://www.agil.fr/autoUpdate/Data/skiFFS_50.exe) 
-- Téléchargement skiFFS (Mac): [https://www.agil.fr/autoUpdate/Data/mac_ffs50/ski.app.zip](https://www.agil.fr/autoUpdate/Data/mac_ffs50/ski.app.zip)
+- Téléchargement skiFFS (Mac): [https://www.agil.fr/autoUpdate/Data/mac_ffs_50/ski.app.zip](https://www.agil.fr/autoUpdate/Data/mac_ffs_50/ski.app.zip)
 - (sur Mac une fois téléchargé faire un drag and drop du ski.app dans "Applications")
 - Version Officielle 2022 - 2023
 

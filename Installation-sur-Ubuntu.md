@@ -17,6 +17,7 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
 
 ### Etape 3 : Installation de PHP
  - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-php-8-1-and-set-up-a-local-development-environment-on-ubuntu-22-04
+
 et en français : https://fr.linuxcapable.com/comment-installer-php-8-1-sur-ubuntu-20-04/
 
 ### Etape 4 : Installation de phpMyAdmin

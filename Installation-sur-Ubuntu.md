@@ -1,11 +1,31 @@
 # Installation sur Ubuntu, Debian ...
+Si vous voulez installer skiFFS sur la distribution Ubuntu de Linux par exemple, c'est que vous maîtrisez assez bien les commandes via le terminal.
 
-### Etape 1 : Installation MariaDB 
-- Passer les commandes suivantes
-- `sudo apt update`
-- `sudo apt install mariadb-server`
-- `sudo mysql_secure_installation`
-- cf : https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-20-04-quickstart-fr
+Vous allez devoir installer les éléments suivants de préférence dans l'ordre.
+1. Installation de MariaDB : C'est le système de base de données préconisée ici mais vous pouvez en choisir un autre.
+2. Installation de Apache : l'installation d'un serveur web vous permettra d'afficher des pages web notamment. Apache (apache2) est préconisé mais n'est pas le seul choix possible.
+3. Installation de PHP : ce sera indispensable si vous voulez par exemple afficher le chronométrage en direct sur un écran déporté.
+4. Installation de phpMyAdmin : cette installation bien que non indispensable est fortement recommandée afin de pouvoir administrer la base de données.
+
+En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détaillés. Vous pouvez les suivre même si votre distribution de Ubuntu n'est pas la version 20.04. cette version est la dernière version LTS long time support) stable.
+
+### Etape 1 : Installation de MariaDB 
+- Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-20-04-quickstart-fr
+
+### Etape 2 : Installation de Apache 
+ - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-20-04-fr
+
+### Etape 3 : Installation de PHP
+ - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-php-8-1-and-set-up-a-local-development-environment-on-ubuntu-22-04
+et en français : https://fr.linuxcapable.com/comment-installer-php-8-1-sur-ubuntu-20-04/
+
+### Etape 4 : Installation de phpMyAdmin
+ - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-20-04-fr
+
+
+Une fois ces étapes franchies, vous pouvez installer skiFFS de la façon suivante : 
+
+Le tutoriel sera mis à jour avant début décembre.
 
 
 

@@ -7,7 +7,7 @@ Vous allez devoir installer les éléments suivants de préférence dans l'ordre
 3. Installation de PHP : ce sera indispensable si vous voulez par exemple afficher le chronométrage en direct sur un écran déporté.
 4. Installation de phpMyAdmin : cette installation bien que non indispensable est fortement recommandée afin de pouvoir administrer la base de données.
 
-En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détaillés. Vous pouvez les suivre même si votre distribution de Ubuntu n'est pas la version 20.04. laquelle est la dernière version LTS long time support) stable.
+En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détaillés. Vous pouvez les suivre même si votre distribution de Ubuntu n'est pas la version 20.04. laquelle est la dernière version LTS (long time support) stable.
 
 ### Etape 1 : Installation de MariaDB 
 - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-mariadb-on-ubuntu-20-04-quickstart-fr

@@ -1,3 +1,9 @@
+### 5.0d : 2022/11/27
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50d.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50d.exe) 
+- Version ESF Officielle 2022 - 2023
+- Rapport des courses
+- TV Club ESF amélioré
+
 ### 5.0 : 2022/11/18
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50.exe) 
 - Téléchargement skiFFS (Mac): [https://www.agil.fr/autoUpdate/Data/mac_ffs_50/ski.app.zip](https://www.agil.fr/autoUpdate/Data/mac_ffs_50/ski.app.zip)

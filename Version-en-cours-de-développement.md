@@ -1,7 +1,12 @@
+### 5.0g : 2022/12/01
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50g.exe) 
+- Slopestyle : Nombre de Heat paramétrables de 1 à N 
+- Slopestyle : Grille Notation avec tracking de la cellule active
+
+
 ### 5.0f : 2022/11/30
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50f.exe) 
 - Mise à Jour des Resources Philippe Guerindon 
-- Slopestyle : gestion du nombre de Heat 
 
 ### 5.0d : 2022/11/27
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50d.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50d.exe) 

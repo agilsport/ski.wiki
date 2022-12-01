@@ -24,7 +24,7 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
 
 Une fois ces étapes franchies, vous pouvez installer skiFFS de la façon suivante : 
 
-Le tutoriel sera mis à jour avant début décembre.
+Le tutoriel sera mis à jour courant décembre.
 
 
 

@@ -1,8 +1,9 @@
 ### 5.0g : 2022/12/01
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50g.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50g.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50g.exe) 
 - Slopestyle : Nombre de Heat paramétrables de 1 à N 
 - Slopestyle : Grille Notation avec tracking de la cellule active
-
+- En ESF non blocage des envois de course si rapport de course avec des erreurs
 
 ### 5.0f : 2022/11/30
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50f.exe) 

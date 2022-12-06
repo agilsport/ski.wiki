@@ -1,3 +1,8 @@
+### 5.0i : 2022/12/06
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50i.exe) 
+- Amélioration Relais et mise en place des éditions - Stéphane Sandrin
+- Reprise des Resources pour Matrice - Philippe-Gueridon
+
 ### 5.0g : 2022/12/01
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50g.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50g.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50g.exe) 

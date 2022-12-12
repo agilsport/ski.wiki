@@ -1,3 +1,9 @@
+### 5.0j : 2022/12/12
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe) 
+- Slopestyle : correction bug enregistrement des Paramètres de Notation et Application Cut
+- Slopestyle : Grille Notation amélioration des réorganisations colonnes
+- Device IMHPV3 : Amélioration de la Toolbar 
+
 ### 5.0i : 2022/12/06
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50i.exe) 
 - Amélioration Relais et mise en place des éditions - Stéphane Sandrin

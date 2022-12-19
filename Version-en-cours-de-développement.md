@@ -7,7 +7,7 @@
 - Téléchargement liste FIS : on impose aussi le téléchargement des licences FFS
 - Gestion des Equipes : Prise en compte dans les disciplines du type "R" = Relais, 'P" = Patrouille, "E" = Equipe
 - Gestion du chrono ok pour les Team-Sprint (avec type 'E')
-
+- Gesttion des Equipe : Lors de l'enregistrement des équipiers, vérification de l'unicité des equipiers à une seule équipe
 
 ### 5.0j : 2022/12/12
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe) 

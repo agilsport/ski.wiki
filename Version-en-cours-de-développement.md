@@ -1,7 +1,16 @@
-### 5.0j : 2022/12/12
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe) 
+### 5.0k : 2022/12/19
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50k.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50k.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50k.exe) 
+- Correction bug filtrage concurrents (Caractère d'échappement quote et double quote dans les zones textes)
 - Slopestyle : correction bug enregistrement des Paramètres de Notation et Application Cut
 - Slopestyle : Grille Notation amélioration des réorganisations colonnes
+- Téléchargement liste FIS : on impose aussi le téléchargement des licences FFS
+- Gestion des Equipes : Prise en compte dans les disciplines du type "R" = Relais, 'P" = Patrouille, "E" = Equipe
+- Gestion du chrono ok pour les Team-Sprint (avec type 'E')
+
+
+### 5.0j : 2022/12/12
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50j.exe) 
 - Device IMHPV3 : Amélioration de la Toolbar 
 
 ### 5.0i : 2022/12/06

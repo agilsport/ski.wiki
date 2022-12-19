@@ -1,6 +1,6 @@
 ### 5.0l : 2022/12/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50l.exe) 
-- Correction bug catégories FreeStyle Junior
+- Correction bug catégories FreeStyle JUN1 = Juniors 1
 
 ### 5.0k : 2022/12/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50k.exe) 

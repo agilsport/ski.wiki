@@ -21,12 +21,12 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)
 
-## Les Outils pratique
-* La totalité des développements spécifiques au ski alpin se trouve dans un seul fichier zippé.
-Une fois téléchargé, le contenu du <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ fichier UpdateScripts.zip ](https://www.agilsport.fr/bta_alpin/tuto/LiveDrawHelp.pdf) doit être extrait à la racine de skiFFS.
-Tous les développements seront alors synchronisés avec les dernières versions des différents scripts.
-(Philippe Guérindon)
+## Développements propre au Ski Alpin (Philippe Guérindon)
 
+* La totalité des développements spécifiques au ski alpin se trouve dans un seul fichier zippé.
+(matrices, scénarios de tirage des dossards, regroupements de coureurs etc.)
+Une fois téléchargé, le contenu du <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ fichier UpdateScripts.zip ](https://www.agilsport.fr/bta_alpin/UpdateScript.zip) doit être extrait à la racine de skiFFS.
+Tous les développements seront alors synchronisés avec les dernières versions existantes des différents scripts.
 
 ## Comité de Course en ligne sur le site de la FIS
 

@@ -23,7 +23,7 @@
 
 ## Développements propre au Ski Alpin (Philippe Guérindon)
 
-[lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin) 
+> [lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin) 
 
 ## Comité de Course en ligne sur le site de la FIS
 

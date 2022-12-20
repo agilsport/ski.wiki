@@ -23,10 +23,7 @@
 
 ## Développements propre au Ski Alpin (Philippe Guérindon)
 
-* La totalité des développements spécifiques au ski alpin se trouve dans un seul fichier zippé.
-(matrices, scénarios de tirage des dossards, regroupements de coureurs etc.).
-* Une fois téléchargé, le contenu du fichier <img src="https://github.com/agilsport/ski/blob/main/img/ICO-ZIP.png" width="16" height="16" /> [ UpdateScripts.zip ](https://www.agilsport.fr/bta_alpin/UpdateScript.zip) doit être extrait à la racine de skiFFS.
-Tous les développements seront alors synchronisés avec les dernières versions existantes des différents scripts.
+[lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin) 
 
 ## Comité de Course en ligne sur le site de la FIS
 

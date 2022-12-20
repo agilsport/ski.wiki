@@ -15,5 +15,6 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 **2. Installation automatique (à partir de la version 5.0i de skiFFS)**
 
 * Au lancement de chaque script, si vous être connecté à Internet, l'existence d'une version plus récente vous sera notifiée et vous sera proposée au téléchargement. Dans ce cas, la mise à jour des scripts se fait automatiquement.
+> La mise à jour d'un script entraîne la mise à jour de tous les autres de façon concomitante.
 
 **_N.B. Si pour une raison ou une autre, l'installation automatique ne fonctionnait pas, vous pourriez toujours faire la mise à jour manuellement en procédant comme indiqué au début._**

@@ -1,3 +1,9 @@
+### 5.0o : 2022/12/22
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50o.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50o.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50o.exe) 
+- Correction bouton "Abd-Droit" Parallèle LNT
+- Correction Arrondie Calcul Point Open
+
 ### 5.0m : 2022/12/21
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50m.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50m.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50m.exe) 

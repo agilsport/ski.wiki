@@ -21,7 +21,7 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 ***
 
-### Liste des développements inclus :(nécessite le fichier ./edition/functionPG.lua) 
+### Liste des développements inclus (nécessitent le fichier ./edition/functionPG.lua) :
 1. Matrices de calcul des résultats d'un circuit.
 2. Edition des deux pages du formulaire d'inscription en FIS avec gestion des officiels (à l'usage des responsables des inscriptions à l'étranger) 
 3. Calcul d'un temps manuel avec reprise des données existantes du chronométrage.

@@ -18,3 +18,24 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 > La mise à jour d'un script entraîne la mise à jour de tous les autres de façon concomitante.
 
 **_N.B. Si pour une raison ou une autre, l'installation automatique ne fonctionnait pas, vous pourriez toujours faire la mise à jour manuellement en procédant comme indiqué au début._**
+
+***
+
+### Liste des développements inclus :(nécessite le fichier ./edition/functionPG.lua) 
+1. Matrices de calcul des résultats d'un circuit.
+2. Edition des deux pages du formulaire d'inscription en FIS avec gestion des officiels (à l'usage des responsables des inscriptions à l'étranger) 
+3. Calcul d'un temps manuel avec reprise des données existantes du chronométrage.
+4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe)
+5. Scénario de tirage des dossards et des rangs de départ avec options de tirage (avec back office)
+6. Scénario de tirage au sort spécifique aux courses Esprit Racing (avec back office)
+7. Gestion du Kandahar Junior (pour les Houches)
+8. Construction et édition des Listes ministérielles haut-niveau (avec back office)
+9. Tirage des dossards selon le RIS (double tirage du BIBO)
+10. Edition du Timing Report pour la FIS (à reprendre par le logiciel FIS)
+11. Edition des performances sur une manche avec gestion des secteurs (Idem WC)
+12. Gestion des regroupements de coureurs
+13. Gestion des éditions alpines
+
+[LiveDrawHelp.pdf](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp.pdf)
+
+[Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)

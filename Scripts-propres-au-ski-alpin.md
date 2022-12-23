@@ -22,10 +22,10 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 ***
 
 ### Liste des développements inclus (nécessitent le fichier ./edition/functionPG.lua) :
-1. Matrices de calcul des résultats d'un circuit.
+1. Matrices de calcul des résultats d'un circuit avec analyse des performances pour les entrées en pôle
 2. Edition des deux pages du formulaire d'inscription en FIS avec gestion des officiels (à l'usage des responsables des inscriptions à l'étranger) 
 3. Calcul d'un temps manuel avec reprise des données existantes du chronométrage.
-4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe)
+4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe : gestion de tous les particularismes)
 5. Scénario de tirage des dossards et des rangs de départ avec options de tirage (avec back office)
 6. Scénario de tirage au sort spécifique aux courses Esprit Racing (avec back office)
 7. Gestion du Kandahar Junior (pour les Houches)

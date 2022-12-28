@@ -1,3 +1,9 @@
+### 5.0q : 2022/12/28
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50q.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50q.exe) 
+- skiESF Soap 4807 : prise en compte des balises XML supplémentaires PaysAdresse pour FindElevesHoraires et NumeroTelephone et Courriel pour FindEleves
+- Génération PDF : Meilleure prise en compte de la transparence des images
+- Amélioration Chronométrage en mode double tracé
+
 ### 5.0p : 2022/12/23
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50p.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50p.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50p.exe) 

@@ -1,3 +1,7 @@
+### 5.0r : 2023/01/06
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50r.exe) 
+- skiESF Soap 4807 : prise en compte des balises XML supplémentaires PaysAdresse pour FindElevesHoraires et NumeroTelephone et Courriel pour FindEleves et activation par défaut de cette évolution
+
 ### 5.0q : 2022/12/28
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50q.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50q.exe) 
 - skiESF Soap 4807 : prise en compte des balises XML supplémentaires PaysAdresse pour FindElevesHoraires et NumeroTelephone et Courriel pour FindEleves

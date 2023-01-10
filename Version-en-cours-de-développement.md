@@ -1,3 +1,10 @@
+### 5.0s : 2023/01/10
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50s.exe) 
+- Par défaut activation de la nouvelle fenêtre des concurrents pour les Relais-Patrouille
+- Panel "Equipiers" Gestion des concurrents : F3 recherche par Matric ou Nom possible ...
+- Export XML FIS pour le Snowboard SBX corrigé
+
+
 ### 5.0r : 2023/01/06
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_50r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_50r.exe) 
 - skiESF Soap 4807 : prise en compte des balises XML supplémentaires PaysAdresse pour FindElevesHoraires et NumeroTelephone et Courriel pour FindEleves et activation par défaut de cette évolution

@@ -1,3 +1,10 @@
+### 5.0t : 2023/01/12
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50t.exe) 
+- Fenêtre des Concurrents : Correction Bug Filtrage et Ajout qui pouvait fermer la fenêtre
+- Relais et Patrouille : Fenêtre des concurrents , Recherche F3 permet si le volet Equipier est actif de pouvoir ajouter directement les equipiers
+- Amélioration Sécurité sur le Web-FFS
+
+
 ### 5.0s : 2023/01/10
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50s.exe) 
 - Par défaut activation de la nouvelle fenêtre des concurrents pour les Relais-Patrouille

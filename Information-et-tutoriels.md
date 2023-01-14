@@ -6,9 +6,9 @@
 * [Installation skiFFS complète Windows 64bits version 4.0f](https://www.agilsport.fr/download/install_skiFFS_64bits_40f.exe)
 * [Installation skiESF complète Windows 64bits version 4.0f](https://www.agilsport.fr/download/install_skiESF_64bits_40f.exe)
 
-## Gestion des courses
+## Création d'un évènement depuis le calendrier 
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Aperçu général de la gestion des courses](https://www.agilsport.fr/bta_alpin/tuto/skiFFS_gestion_courses.pdf) (Credit Roger Clarino - BTR Mont-Blanc)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Aperçu général de la gestion des courses](https://www.agilsport.fr/btn_nordique/tuto/Instalation/Création_Compétition_depuis_le_calendrier.pdf) (Roland LECHER - BTR Vosges)
 
 ## Le paramétrage
 

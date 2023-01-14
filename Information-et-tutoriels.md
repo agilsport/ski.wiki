@@ -35,6 +35,7 @@
 ## Les périphériques
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Parametrage du Matrix-Board ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Parametrage_du_matrix-board.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
 ## Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)

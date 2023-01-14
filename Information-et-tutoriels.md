@@ -37,8 +37,10 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Chronomètres et autres périphériques](https://www.agilsport.fr/btn_nordique/tuto/devices_2020-10-31_14-31-46.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
-## Mise en réseau (Chronométrage en Miroir)
+## Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Mise en réseau ordinateurs et SKIFFS ](https://www.agilsport.fr/btn_nordique/tuto/Mise-en-reseau-2020-11-04_15-35-47.mp4) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Création d'une régles pour autoriser skiffs à utiliser le reseau](https://www.agilsport.fr/btn_nordique/tuto/Instalation/reseau/Creation_d_une_regle.pdf) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Comment créer d'un réseau](https://www.agilsport.fr/btn_nordique/tuto/Instalation/reseau/Creation_d_un_reseau.pdf) (Stéphane SANDRIN)
 
 ## L'interface de chronométrage
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des départs en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)

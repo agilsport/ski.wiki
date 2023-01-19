@@ -1,3 +1,8 @@
+### 5.0u : 2023/01/19
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50u.exe) 
+- Amélioration Ko-Print (progression et export XML)
+- Relais et Patrouille (Entête Nb Equipier)
+
 ### 5.0t : 2023/01/12
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50t.exe) 
 - Fenêtre des Concurrents : Correction Bug Filtrage et Ajout qui pouvait fermer la fenêtre

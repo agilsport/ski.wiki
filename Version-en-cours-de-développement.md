@@ -1,3 +1,9 @@
+### 5.0v : 2023/01/20
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50v.exe) 
+- Correction bug Tableau SX de 64 (progression.lua)
+- Slopestyle : correction classement total (Ne pas tenir compte des "heat" mais de la note de la course 1
+- Bosse : Correction classement total (exclusion des Classemments des abd, dsq et abd en niveau 1
+
 ### 5.0u : 2023/01/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50u.exe) 
 - Amélioration Ko-Print (progression et export XML)

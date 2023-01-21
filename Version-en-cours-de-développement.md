@@ -1,6 +1,7 @@
-### 5.0w : 2023/01/21
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50w.exe) 
+### 5.0x : 2023/01/21
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50x.exe) 
 - Correction bug Tableau SX de 16 (progression.lua : ambiguite entre le Tab20FIS et le FS_16)
+- Amélioration des éditions Tableaux (Chasuble, Club ...)
 
 ### 5.0v : 2023/01/20
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50v.exe) 

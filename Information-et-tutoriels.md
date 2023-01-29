@@ -19,6 +19,10 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Préparation Gestion des Compétitions de Saut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Spécificités pour la gestion des compétitions Combiné Nordique](https://www.agilsport.fr/btn_saut/tuto/TutorielSpecifiqueCN.pdf) (Karine DIDIER)
 
+## Les courses par équipe
+
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage et Création des équipes ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Création_des_equipes_skiFFS.pdf) (Stéphane SANDRIN)
+
 ## Identification FIS & FFS
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)

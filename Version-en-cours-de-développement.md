@@ -1,5 +1,5 @@
-### 5.1c : 2023/02/06
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51c.exe) 
+### 5.1d : 2023/02/06
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51d.exe) 
 - Améliorations et Corrections Tableaux de progressions pour les KO-SPRINT et FS ...
 - Améliorations Editions (Alpines, FreeStyle)
 - Gestion Complète des Equipes (Relais, Patrouille, ...)

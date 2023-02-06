@@ -3,6 +3,7 @@
 - Améliorations et Corrections Tableaux de progressions pour les KO-SPRINT et FS ...
 - Améliorations Editions (Alpines, FreeStyle)
 - Gestion Complète des Equipes (Relais, Patrouille, ...)
+- Parallèle Totale : Ajout Bouton "Nq = Non Qualifiée" pour départager 2 Abandons
 
 ### 5.0y : 2023/01/23
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_50y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_50y.exe) 

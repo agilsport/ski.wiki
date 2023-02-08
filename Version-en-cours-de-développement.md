@@ -1,3 +1,7 @@
+### 5.1g : 2023/02/08
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51g.exe) 
+- Finalisation Nordique Relais et Patrouille 
+
 ### 5.1d : 2023/02/06
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51d.exe) 
 - Améliorations et Corrections Tableaux de progressions pour les KO-SPRINT et FS ...

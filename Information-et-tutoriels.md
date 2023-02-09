@@ -23,6 +23,8 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage et Création des équipes ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Création_des_equipes_skiFFS.pdf) (Stéphane SANDRIN)
 
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Inscription des équipes ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Inscription_des_relais_par_le_webFFS.pdf) (Stéphane SANDRIN)
+
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création des équipes ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Inscription_des_relais_par_le_webFFS.pdf) (Stéphane SANDRIN)
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion d'un team-sprint ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Gerer_un_team-sprint_skiFFS.pdf) (Roland LECHER - BTR Vosges)

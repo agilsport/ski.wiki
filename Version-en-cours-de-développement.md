@@ -1,3 +1,9 @@
+### 5.1i : 2023/02/14
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51i.exe) 
+- Edition Supplémentaire Nordique Relais et Patrouille 
+- Gestion des Equipiers en TE=Team Event idem Relais et Patrouille 
+- Parallèle Totale et LNT (Bouton Recalcul dans la fenêtre de chronométrage)
+
 ### 5.1h : 2023/02/09
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51h.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_51h.exe](https://www.agil.fr/autoUpdate/Data/skiESF_51h.exe) 

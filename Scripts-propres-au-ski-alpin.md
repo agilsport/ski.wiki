@@ -40,5 +40,5 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 [Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)
 
-** Calculatrice horaire téléchargeable (fichier exécutable Windows)
+**Calculatrice horaire téléchargeable (fichier exécutable Windows)
 > [Calculatrice.exe](http://www.agil.fr/bta_alpin/BTN/Calculatrice.exe) 

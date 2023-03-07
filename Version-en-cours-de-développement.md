@@ -1,5 +1,5 @@
-### 5.1o : 2023/03/06
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51o.exe) 
+### 5.1p : 2023/03/07
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51p.exe) 
 - Live Timing (mise des libellés différents pour l'Alpin et le Nordique 
 - Amélioration Sauvegarde des Impulsions en continue (Insert remplacé par Replace)
 - Fénêtre de chronométrage Ordre d'Arrivée : Amélioration de la zone "Heure_arrive_reelle" pour les Abd pour respecter l'ordre

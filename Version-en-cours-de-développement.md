@@ -1,3 +1,8 @@
+### 5.1s : 2023/03/13
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51s.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_51s.exe](https://www.agil.fr/autoUpdate/Data/skiESF_51s.exe) 
+- Live Timing : Correction des Urls pour éliminer les problèmes de lenteur du live.ffs.fr
+
 ### 5.1p : 2023/03/07
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51p.exe) 
 - Live Timing (mise des libellés différents pour l'Alpin et le Nordique) 

@@ -1,5 +1,5 @@
-### 5.1t : 2023/03/16
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51t.exe) 
+### 5.1u : 2023/03/17
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51u.exe) 
 - Améliorations et extensions des éditions Alpines et Nordiques
 
 ### 5.1s : 2023/03/13

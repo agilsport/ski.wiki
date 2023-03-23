@@ -1,3 +1,9 @@
+### 5.1v : 2023/03/23
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51v.exe) 
+- Challenge et Combiné : Calcul et Edition avec le nouveau module pour le Snowboard
+- Ski Alpin Team-Event : Edition Liste de Départ avec Equipe et Equipiers (P.Guérindon)
+- Live Alpin et Nordique : Meilleure gestion des ack (S.Sandrin)
+
 ### 5.1u : 2023/03/17
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51u.exe) 
 - Améliorations et extensions des éditions Alpines et Nordiques

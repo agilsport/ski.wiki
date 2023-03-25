@@ -1,3 +1,8 @@
+### 5.1w : 2023/03/25
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51w.exe) 
+- Challenge et Combiné : Calcul et Edition avec le nouveau module pour le Snowboard 
+- Incrustation TV : Web Socket amélioration
+
 ### 5.1v : 2023/03/23
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51v.exe) 
 - Challenge et Combiné : Calcul et Edition avec le nouveau module pour le Snowboard

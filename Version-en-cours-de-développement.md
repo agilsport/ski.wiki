@@ -1,3 +1,7 @@
+### 5.2b : 2023/03/30
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52b.exe) 
+- Web Socket : nouvelles notifications en chrono std, ko , parallèle et ko-system
+
 ### 5.1w : 2023/03/25
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_51w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_51w.exe) 
 - Challenge et Combiné : Calcul et Edition avec le nouveau module pour le Snowboard 

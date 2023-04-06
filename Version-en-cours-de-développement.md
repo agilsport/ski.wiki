@@ -1,3 +1,7 @@
+### 5.2e : 2023/04/06
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52e.exe) 
+- Web Socket : première version pour les "live" duel (ko , parallèle, ko-system ...)
+
 ### 5.2b : 2023/03/30
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52b.exe) 
 - Web Socket : nouvelles notifications en chrono std, ko , parallèle et ko-system

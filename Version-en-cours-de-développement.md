@@ -1,5 +1,5 @@
-### 5.2i : 2023/04/08
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52i.exe) 
+### 5.2j : 2023/04/08
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52j.exe) 
 - Amélioration KO-SYSTEM
 
 ### 5.2g : 2023/04/07

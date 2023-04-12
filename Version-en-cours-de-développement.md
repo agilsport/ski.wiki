@@ -1,5 +1,5 @@
 ### 5.2l : 2023/04/12
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52.exe) 
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52l.exe) 
 - Amélioration KO-SYSTEM, PARALLELLE LNT 
 
 ### 5.2k : 2023/04/08

@@ -35,7 +35,7 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 11. Edition des performances sur une manche avec gestion des secteurs (Idem WC)
 12. Gestion des regroupements de coureurs
 13. Gestion des éditions alpines
-14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est à destination des gestionnaires des circuits nationaux.  [Fonctionnement : ](www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
+14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est à destination des gestionnaires des circuits nationaux.  [Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
 
 [LiveDrawHelp.pdf](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp.pdf)
 

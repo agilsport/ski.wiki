@@ -1,3 +1,7 @@
+### 5.2r : 2023/06/21
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52r.exe) 
+- Mise à Jour Niveau SAUT et CN pour été 2023
+
 ### 5.2l : 2023/04/12
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52l.exe) 
 - Amélioration KO-SYSTEM, PARALLELLE LNT 

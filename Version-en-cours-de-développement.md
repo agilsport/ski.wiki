@@ -1,3 +1,9 @@
+### 5.2t : 2023/06/23
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52t.exe) 
+- Gestion des Disqualifiés : Zone plus grande pour indiquer l'information liée à cette disqualification
+- Fond - Photo Finish : Dans la Grille "Classement" la zone "Info" permet de saisir un classement pour départager les ex-aequo
+- Nouveau périphérique led_display.lua (Tableau Led) pour les tableaux et horloges Agil 
+
 ### 5.2r : 2023/06/21
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52r.exe) 
 - Mise à Jour Niveau SAUT et CN pour été 2023

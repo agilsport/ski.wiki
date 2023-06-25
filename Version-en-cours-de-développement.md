@@ -1,3 +1,7 @@
+### 5.2v : 2023/06/25
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52v.exe) 
+- Chronométrage Base de Temps : gestion des passages en Mode Tableur (pour trier et modifier plus facilement les données et le départage des ex-aequo suite à la photo-finish )
+
 ### 5.2t : 2023/06/23
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52t.exe) 
 - Gestion des Disqualifiés : Zone plus grande pour indiquer l'information liée à cette disqualification

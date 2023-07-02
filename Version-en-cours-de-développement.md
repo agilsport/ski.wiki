@@ -1,7 +1,7 @@
 ### 5.2y : 2023/07/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52y.exe) 
 - Création, Modification et Suppression des Editions "Perso" 
-- Amélioration Interface Impression
+- Amélioration Interface Impression : Modification à la volée d'un très grand nombre de paramètres ... (tri, données ...)
 - Correction bug dossard en "Multi-Tours"  
 
 ### 5.2v : 2023/06/25

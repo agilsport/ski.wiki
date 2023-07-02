@@ -1,3 +1,9 @@
+### 5.2y : 2023/07/02
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52y.exe) 
+- Création, Modification et Suppression des Editions "Perso" 
+- Amélioration Interface Impression
+- Correction bug dossard en "Multi-Tours"  
+
 ### 5.2v : 2023/06/25
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52v.exe) 
 - Chronométrage Base de Temps : gestion des passages en Mode Tableur (pour trier et modifier plus facilement les données et le départage des ex-aequo suite à la photo-finish )

@@ -1,3 +1,7 @@
+### 5.2z : 2023/07/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52z.exe) 
+- Amélioration Edition Perso : plusieurs éditions possibles par fichier 
+
 ### 5.2y : 2023/07/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52y.exe) 
 - Création, Modification et Suppression des Editions "Perso" 

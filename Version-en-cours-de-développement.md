@@ -1,3 +1,7 @@
+### 5.3b : 2023/07/13
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53b.exe) 
+- Amélioration des Devices 
+
 ### 5.2z : 2023/07/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_52z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_52z.exe) 
 - Amélioration Edition Perso : plusieurs éditions possibles par fichier 

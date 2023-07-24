@@ -1,3 +1,8 @@
+### 5.3i : 2023/07/24
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53i.exe) 
+- Challenge et Combiné : Nouveau Module
+- Amélioration Gestion des Officiels
+
 ### 5.3b : 2023/07/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53b.exe) 
 - Amélioration des Devices 

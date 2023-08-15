@@ -27,6 +27,10 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion d'un team-sprint ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Gerer_un_team-sprint_skiFFS.pdf) (Roland LECHER - BTR Vosges)
 
+## Les Challenges et combiné
+
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création et Gestion des challenges ](https://www.agilsport.fr/btn_nordique/tuto/Challenge/Creation_d_un_Challenge.pdf) (Stéphane SANDRIN)
+
 ## Identification FIS & FFS
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)

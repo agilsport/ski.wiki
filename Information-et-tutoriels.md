@@ -79,6 +79,10 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Affichage des Résultats sur un Ecran](https://www.agilsport.fr/tuto/affichage_tv_alpin.pdf) (Nicolas EYNARD MACHET)
 
+## Les Trucs & Astuces
+
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Les Trucs & Astuces](https://www.agilsport.fr/btn_nordique/tuto/Les_Trucs_Astuces/trucs_et_astuces.pdf) (Stéphane SANDRIN).
+
 ## Les ressources
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png" width="16" height="16" /> [ Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)

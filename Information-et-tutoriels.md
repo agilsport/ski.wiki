@@ -81,7 +81,7 @@
 
 ## Les Trucs & Astuces
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Les Trucs & Astuces](https://www.agilsport.fr/btn_nordique/tuto/Les_Trucs_Astuces/trucs_et_astuces.pdf) (Stéphane SANDRIN).
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Les Trucs & Astuces](https://www.agilsport.fr/btn_nordique/tuto/Les_Trucs_Astuces/Fixation_totale.pdf) (Stéphane SANDRIN).
 
 ## Les ressources
 

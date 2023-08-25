@@ -44,7 +44,7 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 ## Calculatrice horaire téléchargeable (fichier exécutable Windows)
 > [Calculatrice.exe](http://www.agil.fr/bta_alpin/BTN/Calculatrice.exe) 
 
-## Outils de calcul d'un temps manuel (fichier Excel avec macros)
+## Outil de calcul d'un temps manuel (fichier Excel avec macros)
 
 Il a été conçu pour répondre aux besoins des DT FIS et il est téléchargeable sur le site de la FIS.
 

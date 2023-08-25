@@ -43,3 +43,13 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 ## Calculatrice horaire téléchargeable (fichier exécutable Windows)
 > [Calculatrice.exe](http://www.agil.fr/bta_alpin/BTN/Calculatrice.exe) 
+
+## Outils de calcul d'un temps manuel (fichier Excel avec macros)
+
+Il a été conçu pour répondre aux besoins des DT FIS et il est téléchargeable sur le site de la FIS.
+
+> [EET-calculator-made-by-FFS-V2.xlsm](https://assets.fis-ski.com/raw/upload/v1605888681/fis-prod/assets/EET-calculator-made-by-FFS-V2.xlsm) 
+
+si le lien venait à être brisé, le fichier se trouve au milieu de la page Timing and Data dans la rubrique Alpine : 
+
+https://www.fis-ski.com/en/inside-fis/document-library/timing-data

@@ -27,6 +27,9 @@ avec :
    Exécuter la requête ci dessous dans la base Mysql de laragon
 
 `use mysql; update user set Host='%' where User= 'root';
+
+A la suite de quoi, vous devrez arrêter MySQL dans Laragon puis le relancer afin que la requête soit prise en compte.
+Il sera alors possible de se connecter à la base locale depuis un ordinateur distant sur le réseau.
 `
 
  

@@ -1,3 +1,7 @@
+### 5.3s : 2023/10/02
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53s.exe) 
+- Amélioration Edition Fond et Rollerski
+
 ### 5.3l : 2023/08/01
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53l.exe) 
 - Challenge et Combiné : Nouveau Module et Nouvelles Editions

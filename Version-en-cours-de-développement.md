@@ -1,3 +1,7 @@
+### 5.3t : 2023/10/05
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53t.exe) 
+- Permet le live pour les Ko-Sprint, SkierCross ...
+
 ### 5.3s : 2023/10/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53s.exe) 
 - Amélioration Edition Fond et Rollerski

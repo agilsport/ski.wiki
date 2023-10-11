@@ -70,7 +70,7 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux et des sponsors dans les listes](https://www.agilsport.fr/btn_saut/tuto/TutorielInsertionBandeauxEtSponsors.pdf) (Karine DIDIER)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux Nordique ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Inserer_un_bandeau.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Personnalisation des éditions ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Personnalisation_edition.pdf) (Stéphane SANDRIN)
-
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création des éditions Perso ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Creer_une_edition_Personnalisable.pdf) (Stéphane SANDRIN)
 
 ## Les Matrices de calcul
 * <img src="https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png" width="16" height="16" /> [ Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)

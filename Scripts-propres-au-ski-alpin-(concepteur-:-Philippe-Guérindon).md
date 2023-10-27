@@ -5,7 +5,7 @@ Les mises à jour des scripts interviennent indépendamment de celles de skiFFS.
 **1. Installation manuelle**
 
 * Vous pouvez télécharger le fichier zippé en cliquant sur le lien ci-dessous :
-> [UpdateScript.zip](http://www.agil.fr/bta_alpin/UpdateScript.zip) 
+> [UpdateScript.zip](https://www.agil.fr/bta_alpin/UpdateScript.zip) 
 
 
 * Une fois téléchargé, il faut en extraire le contenu à la racine de skiFFS.

@@ -1,3 +1,8 @@
+### 5.3z : 2023/10/31
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53z.exe) 
+- Basculement Saison 2023-2024
+- Fixation => la colonne "Clt" fixe le Classement par Epreuve
+
 ### 5.3t : 2023/10/05
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53t.exe) 
 - Permet le live pour les Ko-Sprint, SkierCross ...

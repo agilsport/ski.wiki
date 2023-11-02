@@ -1,3 +1,8 @@
+### 5.4b : 2023/11/02
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_54b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_54b.exe) 
+- 2ème pré-version Saison 2023-2024
+- Amélioration et Sécurisation accès Web-FFS
+
 ### 5.3z : 2023/10/31
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_53z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_53z.exe) 
 - Basculement Saison 2023-2024

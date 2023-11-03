@@ -1,3 +1,8 @@
+### 6.0a : 2023/11/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60a.exe) 
+(disponible aussi en autoUpdate)
+- Première version Saison 2023-2024
+
 ### 5.4b : 2023/11/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_54b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_54b.exe) 
 - 2ème pré-version Saison 2023-2024

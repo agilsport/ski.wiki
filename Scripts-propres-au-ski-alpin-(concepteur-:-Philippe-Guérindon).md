@@ -2,6 +2,8 @@
 
 Les mises à jour des scripts interviennent indépendamment de celles de skiFFS. Les dernières versions sont regroupées dans un fichier appelé : UpdateScript.zip. 
 
+**Ils sont compatibles Windows, Mac et Linux.**
+
 **1. Installation manuelle**
 
 * Vous pouvez télécharger le fichier zippé en cliquant sur le lien ci-dessous :
@@ -38,7 +40,9 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 11. Edition des performances sur une manche avec gestion des secteurs (Idem WC)
 12. Gestion des regroupements de coureurs
 13. Gestion des éditions alpines
-14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est à destination des gestionnaires des circuits nationaux.  [Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
+14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est réservé aux gestionnaires des circuits nationaux.  
+
+[Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
 
 [LiveDrawHelp.pdf](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp.pdf)
 

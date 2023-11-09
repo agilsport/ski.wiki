@@ -1,3 +1,7 @@
+### 6.0c : 2023/11/09
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60c.exe) 
+- Amélioration Sécurite Web-FFS
+
 ### 6.0a : 2023/11/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60a.exe) 
 (disponible aussi en autoUpdate)

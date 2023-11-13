@@ -1,3 +1,7 @@
+### 6.0f : 2023/11/13
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60f.exe) 
+- Amélioration Freestyle slopestyle - réseau - application mobile
+
 ### 6.0c : 2023/11/09
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60c.exe) 
 - Amélioration Sécurite Web-FFS

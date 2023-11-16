@@ -1,7 +1,9 @@
 ### 6.0g : 2023/11/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60g.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60g.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60g.exe) 
 - Amélioration Freestyle slopestyle - réseau - application mobile
 - Correction Backup Chrono 
+- skiESF : revalidation Soap4807
 
 ### 6.0c : 2023/11/09
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60c.exe) 

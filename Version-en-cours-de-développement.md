@@ -1,3 +1,8 @@
+### 6.0h : 2023/11/18
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60h.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60h.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60h.exe) 
+- Amélioration pour le multi-langues 
+
 ### 6.0g : 2023/11/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60g.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60g.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60g.exe) 

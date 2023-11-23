@@ -1,3 +1,7 @@
+### 6.0j : 2023/11/23
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60j.exe) 
+- Amélioration des Editions Alpines et Nordiques
+
 ### 6.0h : 2023/11/18
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60h.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60h.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60h.exe) 

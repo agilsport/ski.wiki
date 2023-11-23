@@ -44,9 +44,9 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 [Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
 
-[LiveDrawHelp_fr.pdf - version française](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp_fr.pdf)
+[LiveDrawHelp_fr.pdf - version française](http://www.agil.fr/bta_alpin/LiveDrawHelp_fr.pdf)
 
-[LiveDrawHelp_en.pdf - English version](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp_en.pdf)
+[LiveDrawHelp_en.pdf - English version](http://www.agil.fr/bta_alpin/LiveDrawHelp_en.pdf)
 
 [Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)
 

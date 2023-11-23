@@ -30,7 +30,7 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 1. Matrices de calcul des résultats d'un circuit avec analyse des performances pour les entrées en pôle
 2. Edition des deux pages du formulaire d'inscription en FIS avec gestion des officiels (à l'usage des responsables des inscriptions à l'étranger) 
 3. Calcul d'un temps manuel avec reprise des données existantes du chronométrage.
-4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe : gestion de tous les particularismes)
+4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe : gestion de tous les particularismes) - Script multilingue
 5. Scénario de tirage des dossards et des rangs de départ avec options de tirage (avec back office)
 6. Scénario de tirage au sort spécifique aux courses Esprit Racing (avec back office)
 7. Gestion du Kandahar Junior (pour les Houches)
@@ -44,7 +44,9 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 [Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
 
-[LiveDrawHelp.pdf](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp.pdf)
+[LiveDrawHelp_fr.pdf - version française](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp.pdf)
+
+[LiveDrawHelp_en.pdf - English version](https://github.com/agilsport/ski/files/10294087/LiveDrawHelp.pdf)
 
 [Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)
 

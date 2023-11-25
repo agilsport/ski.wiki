@@ -37,7 +37,7 @@
 
 ## Développements propre au Ski Alpin (Philippe Guérindon)
 
-* <img src="https://www.agilsport.fr/btn_nordique/tuto/Lien.png" width="20" height="20" /> [lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin) 
+* <img src="https://www.agilsport.fr/btn_nordique/tuto/Lien.png" width="20" height="20" /> [lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin-(concepteur-:-Philippe-Guérindon)) 
 
 ## Comité de Course en ligne sur le site de la FIS
 

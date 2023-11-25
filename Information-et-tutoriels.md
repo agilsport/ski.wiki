@@ -42,7 +42,7 @@
 ## Comité de Course en ligne sur le site de la FIS
 
 * Ce tutoriel est accessible depuis le scénario du Tirage des dossards en ligne sur le site de la FIS
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Comité de Course en ligne sur le site de la FIS ](https://www.agilsport.fr/bta_alpin/tuto/LiveDrawHelp.pdf) (Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Comité de Course en ligne sur le site de la FIS ](https://www.agilsport.fr/bta_alpin/tuto/LiveDrawHelp_fr.pdf) (Philippe Guérindon)
 
 ## Les périphériques
 
@@ -73,9 +73,6 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux Nordique ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Inserer_un_bandeau.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Personnalisation des éditions ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Personnalisation_edition.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création des éditions Perso ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Creer_une_edition_Personnalisable.pdf) (Stéphane SANDRIN)
-
-## Les Matrices de calcul
-* <img src="https://github.com/agilsport/ski/blob/main/img/ICO-RTF.png" width="16" height="16" /> [ Les Matrices de calcul](https://www.agilsport.fr/bta_alpin/tuto/matrice_versions.rtf) (Philippe Guérindon)
 
 ## Les affichages
 

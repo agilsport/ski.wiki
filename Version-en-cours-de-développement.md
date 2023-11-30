@@ -1,3 +1,7 @@
+### 6.0l : 2023/11/30
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60l.exe) 
+- Corrections de Catégories et de niveaux FFS
+
 ### 6.0k : 2023/11/28
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60k.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60k.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60k.exe) 

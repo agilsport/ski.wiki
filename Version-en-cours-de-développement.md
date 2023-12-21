@@ -1,3 +1,9 @@
+### 6.0r : 2023/12/21
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60r.exe) 
+- Ajout racourcis claviers pour le parallèle
+- Amélioration progression.lua (KO-Sprint)
+- Augmentation de la zone DSQ de la table Resultat_Manche (char(60)) 
+
 ### 6.0p : 2023/12/15
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60p.exe) 
 - Amélioration Editions 

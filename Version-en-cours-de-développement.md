@@ -1,3 +1,7 @@
+### 6.0t : 2023/12/26
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60t.exe) 
+- Slopestyle - big Air : Option Gestion Style - Jump
+
 ### 6.0r : 2023/12/21
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60r.exe) 
 - Ajout racourcis claviers pour le parallèle

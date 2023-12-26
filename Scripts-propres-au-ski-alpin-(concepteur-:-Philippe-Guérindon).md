@@ -15,7 +15,7 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 **2. Installation semi-automatique**
 
-* Dans le menu Outils de la barre supérieure de skiFFS, vous cliquez sur Script LUA et vous recherchez le ficier qui s'appelle maj_ressources.lua que se trouve dans le répertoire process de skiFFS. En l'ouvrant, vous forcerez la mise à jour de la totalité des développements spécifiques.
+* Dans le menu Outils de la barre supérieure de skiFFS, vous cliquez sur Script LUA et vous recherchez le fichier qui s'appelle maj_ressources.lua que se trouve dans le répertoire process de skiFFS. En l'ouvrant, vous forcerez la mise à jour de la totalité des développements spécifiques.
 
 **3. Installation automatique (à partir de la version 5.0i de skiFFS)**
 

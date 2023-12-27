@@ -1,3 +1,7 @@
+### 6.0u : 2023/12/27
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60u.exe) 
+- Slopestyle - big Air : Option Gestion Style - Jump - Gestion Full-Web pour Chef Juge et Juge Std ...
+
 ### 6.0t : 2023/12/26
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60t.exe) 
 - Slopestyle - big Air : Option Gestion Style - Jump

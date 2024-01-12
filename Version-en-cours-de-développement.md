@@ -1,3 +1,11 @@
+### 6.0x : 2024/01/12
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60x.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60x.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60x.exe) 
+- Amélioration gestion des Abandons avec les temps inter
+- Amélioration Edition Alpine (Stat DNS1 ...)
+- Amélioration Device Inscrustation.lua et Live_timing_cce.lua
+
+
 ### 6.0w : 2024/01/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60w.exe) 
 - Slopestyle - big Air : Option Gestion Style - Jump - Gestion Full-Web pour Chef Juge et Juge Std ...

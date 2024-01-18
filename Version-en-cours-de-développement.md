@@ -1,3 +1,10 @@
+### 6.0y : 2024/01/18
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60y.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60y.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60y.exe) 
+- Correction Bug Ladies Night Tour Abandon Droit
+- Correction Grille Catégories 'CHA/ALP' en ESF 
+- Amélioration EditionALP.xml
+
 ### 6.0x : 2024/01/12
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60x.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60x.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60x.exe) 

@@ -1,3 +1,7 @@
+### 6.1a : 2024/01/26
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61a.exe) 
+- KO-Sprint : Amélioration Edition des Tableaux 
+
 ### 6.0y : 2024/01/18
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_60y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_60y.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_60y.exe](https://www.agil.fr/autoUpdate/Data/skiESF_60y.exe) 

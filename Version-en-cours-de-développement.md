@@ -1,3 +1,7 @@
+### 6.1b : 2024/01/31
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61b.exe) 
+- Challenge et Combiné : Correction bug sur la bonne prise en compte des Epreuves 
+
 ### 6.1a : 2024/01/26
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61a.exe) 
 - KO-Sprint : Amélioration Edition des Tableaux 

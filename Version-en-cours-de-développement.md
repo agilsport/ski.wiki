@@ -1,3 +1,8 @@
+### 6.1d : 2024/02/04
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61d.exe) 
+- Challenge et Combiné : Correction bug sur la bonne prise en compte des Epreuves et possibilité de modifier les disciplines
+- Amélioration Live et Edition FreeStyle : (Edition Perso editionFS.perso.cosandco)
+
 ### 6.1b : 2024/01/31
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61b.exe) 
 - Challenge et Combiné : Correction bug sur la bonne prise en compte des Epreuves 

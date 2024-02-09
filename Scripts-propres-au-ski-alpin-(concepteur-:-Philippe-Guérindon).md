@@ -28,9 +28,12 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 
 ### Liste des développements inclus (nécessitent le fichier ./edition/functionPG.lua) :
 1. Matrices de calcul des résultats d'un circuit avec analyse des performances pour les entrées en pôle
+   * [Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)
 2. Edition des deux pages du formulaire d'inscription en FIS avec gestion des officiels (à l'usage des responsables des inscriptions à l'étranger) 
 3. Calcul d'un temps manuel avec reprise des données existantes du chronométrage.
 4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe : gestion de tous les particularismes) - Script multilingue
+   * [LiveDrawHelp_fr.pdf - version française](http://www.agil.fr/bta_alpin/tuto/LiveDrawHelp_fr.pdf)
+   * [LiveDrawHelp_en.pdf - English version](http://www.agil.fr/bta_alpin/tuto/LiveDrawHelp_en.pdf)
 5. Scénario de tirage des dossards et des rangs de départ avec options de tirage (avec back office)
 6. Scénario de tirage au sort spécifique aux courses Esprit Racing (avec back office)
 7. Gestion du Kandahar Junior (pour les Houches)
@@ -41,21 +44,12 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 12. Gestion des regroupements de coureurs
 13. Gestion des éditions alpines
 14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est réservé aux gestionnaires des circuits nationaux.
+     * [Fonctionnement du script de calcul des quotas en FIS](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
 15. Double tirage des dossards pour des courses internationales jeunes U14 et U16 avec des groupes de tirage devant chacun être tirés au sort à la mêlée  
-
-[Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
-
-[LiveDrawHelp_fr.pdf - version française](http://www.agil.fr/bta_alpin/tuto/LiveDrawHelp_fr.pdf)
-
-[LiveDrawHelp_en.pdf - English version](http://www.agil.fr/bta_alpin/tuto/LiveDrawHelp_en.pdf)
-
-[Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)
-
+     * [Présentation du tirage des dossards pour les courses internationales jeunes](http://www.agil.fr/bta_alpin/Double_tirage_des_dossards_pour_les_courses_internationales_jeunes.pdf)
 ## Calculatrice horaire téléchargeable (fichier exécutable Windows, programme écrit en Pascal)
 > [Calculatrice.exe](http://www.agil.fr/bta_alpin/BTN/Calculatrice.exe) 
-
 ## Outil de calcul d'un temps manuel (fichier Excel avec macros)
-
 Il a été conçu pour répondre aux besoins des DT FIS et il est téléchargeable sur le site de la FIS.
 
 > [EET-calculator-made-by-FFS-V2.xlsm](https://assets.fis-ski.com/raw/upload/v1605888681/fis-prod/assets/EET-calculator-made-by-FFS-V2.xlsm) 

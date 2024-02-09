@@ -40,7 +40,8 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 11. Edition des performances sur une manche avec gestion des secteurs (Idem WC)
 12. Gestion des regroupements de coureurs
 13. Gestion des éditions alpines
-14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est réservé aux gestionnaires des circuits nationaux.  
+14. Gestion des Quotas en FIS soit à partir d'une course (base locale ou web FFS) soit comme une calculette. Ce développement est réservé aux gestionnaires des circuits nationaux.
+15. Double tirage des dossards pour des courses internationales jeunes U14 et U16 avec des groupes de tirage devant chacun être tirés au sort à la mêlée  
 
 [Fonctionnement du script](http://www.agil.fr/bta_alpin/Outils_de_calculs_de_Quota_en_FIS.pdf)
 

@@ -1,3 +1,7 @@
+### 6.1f : 2024/02/12
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61f.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61f.exe) 
+- Re-Run : en mode "ESF" simplification du process 
+
 ### 6.1d : 2024/02/04
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61d.exe) 
 - Challenge et Combiné : Correction bug sur la bonne prise en compte des Epreuves et possibilité de modifier les disciplines

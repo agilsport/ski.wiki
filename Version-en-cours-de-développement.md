@@ -1,3 +1,7 @@
+### 6.1i : 2024/02/19
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61i.exe) 
+- Mode Parallèle Total : prise en compte correcte des "Nq" (Non Qualifié) dans la progression
+
 ### 6.1f : 2024/02/12
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61f.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61f.exe) 
 - Re-Run : en mode "ESF" simplification du process 

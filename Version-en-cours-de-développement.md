@@ -1,3 +1,8 @@
+### 6.1j : 2024/02/27
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61j.exe) 
+- Amélioration du Chargement des Elèves provenant du logiciel 4807 avec la meilleure prise en compte des volumes importants ..
+- Lors du Chargement affichage des différents compteurs et étapes ...
+
 ### 6.1i : 2024/02/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61i.exe) 
 - Mode Parallèle Total : prise en compte correcte des "Nq" (Non Qualifié) dans la progression

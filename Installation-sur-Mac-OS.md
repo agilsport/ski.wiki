@@ -2,22 +2,23 @@
 
 ### Etape 1 : Installation XAMPP (Apache + MariaDB + PHP)
 Sur la page https://www.apachefriends.org/fr/index.html télécharger la version pour MacOS et l'installer ...
+Comment installer XAMPP sur Mac OS X? => https://www.apachefriends.org/fr/faq_osx.html
+Pour lancer XAMPP, ouvrez le Contrôle XAMPP et lancez Apache, MySQL. Le nom du Contrôle XAMPP est "manager-osx".
+...
 
+### Etape 2 : Installation des ressources du logiciel skiFFS
+Télécharger le fichier  https://www.agil.fr/autoUpdate/macOS/skiFFS_res.zip
+Dézipper le dossier skiFFS et le copier-coller dans votre dossier /Utilisateurs/votre_nom_utilisateur/Applications
 
-### Etape 3 : Installation du logiciel skiFFS ou skiESF
-https://agil.fr/mac/base_ski.sql<br>
-Lancer sur le script base_ski.sql (avec le petit éclair jaune ...)
+### Etape 3 : Installation de l'Application skiFFS
+Télécharger le fichier  https://www.agil.fr/autoUpdate/macOS/app_61k/skiFFS.app.zip
+Décompresser le fichier et placer le skiFFS.app dans votre dossier /Applications
 
-https://agil.fr/mac/skiFFS.zip<br>
-placer dans le dossier Macintosh HD/Utilisateurs/<mon utilisateur>/Applications le dossier skiFFS 
+Lancer le skiFFS dans votre dossier /Applications 
+(si la base de données n'existe pas, elle va se créer et le logiciel va se lancer ensuite ...)
 
-Ouvrir le fichier Macintosh HD/Utilisateurs/utilisateur Nom/Applications/skiFFS/skiFFS.xml et rentrer le mot de passe de MySQL <br>
-<br>
-https://agil.fr/mac/ski.app.zip<br>
-drag and drop dans "Applications"
+Remarque : Les étapes sont assez simples mais vous devez au niveau sécurité demander au MAC d'accepter les installations 
+(Préférences Systèmes / Sécurité et confidentialité / click sur le Cadena pour autoriser ...)
 
-Pour la version MacOS skiESF<br>
-https://agil.fr/mac/esf/skiESF.zip<br>
-https://agil.fr/mac/esf/ski.app.zip<br>
 
 

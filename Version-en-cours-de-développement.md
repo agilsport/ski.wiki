@@ -1,3 +1,9 @@
+### 6.1r : 2024/03/27
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61r.exe) 
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61r.exe) 
+- Prise en compte des Temps Compensés (Par Exemple pour les compétitions Handi-Sports)
+
+- Lors du chargement, affichage plus riche sur les différents compteurs et étapes ...
 ### 6.1j : 2024/02/27
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61j.exe) 
 - Amélioration du Chargement des Elèves provenant du logiciel 4807 avec la meilleure prise en compte des volumes importants ..

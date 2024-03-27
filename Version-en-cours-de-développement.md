@@ -2,8 +2,9 @@
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61r.exe) 
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61r.exe) 
 - Prise en compte des Temps Compensés (Par Exemple pour les compétitions Handi-Sports)
+- Dans la boite de dialogue sur le Mode de chronométrage, dans les paramètres avancées il y a une coche "Temps Compensé"
+- si la coche est activée alors par exemple la colonne Tps_chrono1 affiche les temps secs de chrono en Manche 1, et Tps1 les Temps compensés 
 
-- Lors du chargement, affichage plus riche sur les différents compteurs et étapes ...
 ### 6.1j : 2024/02/27
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61j.exe) 
 - Amélioration du Chargement des Elèves provenant du logiciel 4807 avec la meilleure prise en compte des volumes importants ..

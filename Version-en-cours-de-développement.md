@@ -1,3 +1,7 @@
+### 6.1s : 2024/04/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61s.exe) 
+- Amélioration Live WS pour le KO-SYSTEM
+
 ### 6.1r : 2024/03/27
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61r.exe) 
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61r.exe) 

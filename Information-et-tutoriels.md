@@ -1,4 +1,4 @@
-### Tutoriels sur les logiciels skiFFS  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)
+### Tutoriels sur les logiciels skiFFS  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF  ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />   L'installation (Version 4.0 pour la Saison 2022)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Instalation de SKIFFS](https://www.agilsport.fr/btn_nordique/tuto/Installation/Instalation_skiFFS.pdf) (Nicolas BERNARD (SN Chartrousin) et Patrick THENOT (SN Oisans) )

@@ -10,7 +10,7 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Depuis le calendrier](https://www.agilsport.fr/btn_nordique/tuto/Installation/Création_Compétition_depuis_le_calendrier.pdf) (Roland LEICHER - BTR Vosges)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Le paramétrage
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Le paramétrage
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Paramètres et entêtes](https://www.agilsport.fr/btn_nordique/tuto/Fenetre_parametres_entetes_2020-12-13_09-01-33.mp4) (Stéphane SANDRIN)
 
@@ -19,7 +19,7 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Préparation Gestion des Compétitions de Saut](https://www.agilsport.fr/btn_saut/tuto/TutorielPreparationGestionCompetitionSautCN202108.pdf) (Karine DIDIER)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Spécificités pour la gestion des compétitions Combiné Nordique](https://www.agilsport.fr/btn_saut/tuto/TutorielSpecifiqueCN.pdf) (Karine DIDIER)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les courses par équipe
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les courses par équipe
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage et Création des équipes ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Gestion_des_equipes.pdf) (Stéphane SANDRIN)
 
@@ -27,24 +27,24 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion d'un team-sprint ](https://www.agilsport.fr/btn_nordique/tuto/Equipe/Gerer_un_team-sprint_skiFFS.pdf) (Roland LEICHER - BTR Vosges)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les Challenges et combiné
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les Challenges et combiné
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création et Gestion des challenges ](https://www.agilsport.fr/btn_nordique/tuto/Challenge/Creation_d_un_Challenge.pdf) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Identification FIS & FFS
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Identification FIS & FFS
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Développements propre au Ski Alpin (Philippe Guérindon)
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Développements propre au Ski Alpin (Philippe Guérindon)
 
 * <img src="https://www.agilsport.fr/btn_nordique/tuto/Lien.png" width="20" height="20" /> [lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin-(concepteur-:-Philippe-Guérindon)) 
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Comité de Course en ligne sur le site de la FIS
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Comité de Course en ligne sur le site de la FIS
 
 * Ce tutoriel est accessible depuis le scénario du Tirage des dossards en ligne sur le site de la FIS
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Comité de Course en ligne sur le site de la FIS ](https://www.agilsport.fr/bta_alpin/tuto/LiveDrawHelp_fr.pdf) (Philippe Guérindon)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les périphériques
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les périphériques
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Présentation fenêtre Chrono ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Decouverte_de_la_fenetre_Chrono.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Ajout ou paramétrage d'un device (Chronomètre) ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Ajout_et_parametrage_d-un_device.pdf) (Stéphane SANDRIN)
@@ -52,16 +52,16 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Parametrage du Matrix-Board ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Parametrage_du_matrix-board.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Paramétrage et utilisations des lives 
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Paramétrage et utilisations des lives 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage des Live FFS et FIS ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_live.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage du Live Web_Socket ( Tableau parallele, Ko-Systeme, Ko-Sprint ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live_WebSocket.pdf) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Mise en réseau ordinateurs et SKIFFS ](https://www.agilsport.fr/btn_nordique/tuto/Mise-en-reseau-2020-11-04_15-35-47.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Création d'une régles pour autoriser skiffs à utiliser le reseau](https://www.agilsport.fr/btn_nordique/tuto/reseau/Creation_d_une_regle.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Comment créer d'un réseau](https://www.agilsport.fr/btn_nordique/tuto/reseau/Creation_d_un_reseau.pdf) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    L'interface de chronométrage
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    L'interface de chronométrage
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des départs en vagues et duplication séquence ](https://www.agilsport.fr/btn_nordique/tuto/Duplication-sequence_Depart-vague.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Pénalités en biathlon ](https://www.agilsport.fr/btn_nordique/tuto/saisie-penalite-biathlon-2020-11-04_22-26-07.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Passage des qualifications aux phases finales ](https://www.agilsport.fr/btn_nordique/tuto/Passage_de_Qualif_en_Finale.mp4) (Stéphane SANDRIN)
@@ -70,31 +70,31 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ La discipline Multi Passages en Alpin ](https://www.agilsport.fr/bta_alpin/tuto/SkiFFS_Entrainement_multi_passages.mp4) (Alain DESCHILDRE)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Mode Tableur d'un passage](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_mode_tableur.pdf) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les éditions
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les éditions
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux et des sponsors dans les listes](https://www.agilsport.fr/btn_saut/tuto/TutorielInsertionBandeauxEtSponsors.pdf) (Karine DIDIER)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Insertion des bandeaux Nordique ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Inserer_un_bandeau.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Personnalisation des éditions ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Personnalisation_edition.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création des éditions Perso ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Creer_une_edition_Personnalisable.pdf) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les affichages
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les affichages
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Affichage des Résultats sur un Ecran](https://www.agilsport.fr/tuto/affichage_tv_alpin.pdf) (Nicolas EYNARD MACHET)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les Trucs & Astuces
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les Trucs & Astuces
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Fixation Totale](https://www.agilsport.fr/btn_nordique/tuto/Les_Trucs_Astuces/Fixation_totale.pdf) (Stéphane SANDRIN).
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les ressources
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les ressources
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png" width="16" height="16" /> [ Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
 * <img src="https://www.agilsport.fr/btn_nordique/tuto/Logo/Zip.png" width="16" height="16" /> [  Bandeaux FOND hiver 2023 ]() (Stéphane SANDRIN)
 (https://www.agilsport.fr/btn_nordique/tuto/Logo/Nord_2023.zip) (Stéphane SANDRIN)
 
-##<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF).
 
-###<img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />     ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 
+### <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />     ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 

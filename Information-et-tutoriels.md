@@ -89,8 +89,7 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png" width="16" height="16" /> [ Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
-* <img src="https://www.agilsport.fr/btn_nordique/tuto/Logo/Zip.png" width="16" height="16" /> [  Bandeaux FOND hiver 2023 ]() (Stéphane SANDRIN)
-(https://www.agilsport.fr/btn_nordique/tuto/Logo/Nord_2023.zip) (Stéphane SANDRIN)
+* <img src="https://www.agilsport.fr/btn_nordique/tuto/Logo/Zip.png" width="16" height="16" /> [  Bandeaux FOND hiver 2023 ] https://www.agilsport.fr/btn_nordique/tuto/Logo/Nord_2023.zip) (Stéphane SANDRIN)
 
 ##  ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
 

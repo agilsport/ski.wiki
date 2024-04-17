@@ -92,9 +92,9 @@
 * <img src="https://www.agilsport.fr/btn_nordique/tuto/Logo/Zip.png" width="16" height="16" /> [  Bandeaux FOND hiver 2023 ]() (Stéphane SANDRIN)
 (https://www.agilsport.fr/btn_nordique/tuto/Logo/Nord_2023.zip) (Stéphane SANDRIN)
 
-## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
+##  ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF).
 
-### <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />     ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 
+###  ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 

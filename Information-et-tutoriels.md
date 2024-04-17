@@ -1,4 +1,4 @@
-# Tutoriels sur les logiciels skiFFS  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)
+# <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" />Tutoriels sur les logiciels skiFFS  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)  et skiESF  ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)
 
 ## L'installation (Version 4.0 pour la Saison 2022)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Instalation de SKIFFS](https://www.agilsport.fr/btn_nordique/tuto/Installation/Instalation_skiFFS.pdf) (Nicolas BERNARD (SN Chartrousin) et Patrick THENOT (SN Oisans) )
@@ -52,7 +52,7 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Parametrage du Matrix-Board ](https://www.agilsport.fr/btn_nordique/tuto/Edition/Parametrage_du_matrix-board.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
-## Les périphériques
+## Paramétrage et utilisations des lives 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage des Live FFS et FIS ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_live.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage du Live Web_Socket ( Tableau parallele, Ko-Systeme, Ko-Sprint ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live_WebSocket.pdf) (Stéphane SANDRIN)
 

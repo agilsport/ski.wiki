@@ -1,3 +1,8 @@
+### 6.1x : 2024/05/31
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61x.exe) 
+- Vérification des compétitions FFS : (Menu Export / Vérification Résultat)
+- Amélioration création PDF : meilleure gestion du texte en cas de débordement 
+
 ### 6.1s : 2024/04/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61s.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_61s.exe](https://www.agil.fr/autoUpdate/Data/skiESF_61s.exe) 

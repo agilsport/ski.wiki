@@ -1,3 +1,7 @@
+### 6.1y : 2024/06/04
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61y.exe) 
+- Vérification des compétitions FFS : (Menu Export / Vérification Résultat) : Meilleure prise en compte des Evénements multi-épreuves
+
 ### 6.1x : 2024/05/31
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61x.exe) 
 - Vérification des compétitions FFS : (Menu Export / Vérification Résultat)

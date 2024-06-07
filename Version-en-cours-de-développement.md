@@ -1,3 +1,8 @@
+### 6.1z : 2024/06/07
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61z.exe) 
+- Vérification des compétitions FFS : Améliorations ...
+- Améliorations Edition Fond et Biathlon et device live_timing_cce.lua
+
 ### 6.1y : 2024/06/04
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_61y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_61y.exe) 
 - Vérification des compétitions FFS : (Menu Export / Vérification Résultat) : Meilleure prise en compte des Evénements multi-épreuves

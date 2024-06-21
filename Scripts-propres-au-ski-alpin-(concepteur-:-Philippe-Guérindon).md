@@ -52,7 +52,7 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 ## Outil de calcul d'un temps manuel (fichier Excel avec macros)
 Il a été conçu pour répondre aux besoins des DT FIS et il est téléchargeable sur le site de la FIS.
 
-> [EET-calculator-made-by-FFS-V2.xlsm](https://assets.fis-ski.com/raw/upload/v1605888681/fis-prod/assets/EET-calculator-made-by-FFS-V2.xlsm) 
+> [EET-calculator-made-by-FFS-V4.xlsm](https://assets.fis-ski.com/f/252177/x/44f7ef561d/eet-calculator-made-by-ffs-v4.xlsm) 
 
 si le lien venait à être brisé, le fichier se trouve au milieu de la page Timing and Data dans la rubrique Alpine : 
 

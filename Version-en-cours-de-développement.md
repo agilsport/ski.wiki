@@ -1,3 +1,7 @@
+## 6.2f : 2024/07/02
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62f.exe) 
+- Paiement des Inscriptions FIS : Mode Test en place pour les premiers essais ...
+
 ### 6.2e : 2024/06/28
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62e.exe) 
 - Saut à Ski : Gestion Compensation Vent disponible

@@ -1,3 +1,7 @@
+## 6.2g : 2024/07/05
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62g.exe) 
+- Paiement des Inscriptions FIS : Correction bug sur les inscriptions gratuites ...
+
 ## 6.2f : 2024/07/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62f.exe) 
 - Paiement des Inscriptions FIS : Mode Test en place pour les premiers essais ...

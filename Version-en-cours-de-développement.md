@@ -1,3 +1,7 @@
+## 6.2k : 2024/07/22
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62k.exe) 
+- Paiement des Inscriptions FIS : PC = Paiement Coureur, PE = Paiement Entraineur / Suppression Concurent non permise si paiement en cours ...
+
 ## 6.2g : 2024/07/05
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62g.exe) 
 - Paiement des Inscriptions FIS : Correction bug sur les inscriptions gratuites ...

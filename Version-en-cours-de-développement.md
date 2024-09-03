@@ -1,5 +1,5 @@
-## 6.2n : 2024/08/27
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62n.exe) 
+## 6.2p : 2024/09/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62p.exe) 
 - Mise à jour des dépendances (OpenSSL, wxWidgets, libCurl ...)
 
 ## 6.2k : 2024/07/22

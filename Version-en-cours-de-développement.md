@@ -1,3 +1,8 @@
+## 6.2s : 2024/09/09
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62s.exe) 
+- Mise à jour des dépendances (OpenSSL, wxWidgets, libCurl ...)
+- Gestion du Multi-Epreuves / Multi-Dates
+
 ## 6.2p : 2024/09/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62p.exe) 
 - Mise à jour des dépendances (OpenSSL, wxWidgets, libCurl ...)

@@ -1,8 +1,8 @@
-## 6.2u : 2024/09/13
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62u.exe) 
+## 6.2v : 2024/09/13
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62v.exe) 
 - Mise à jour des dépendances (OpenSSL, wxWidgets, libCurl ...)
 - Gestion du Multi-Epreuves / Multi-Dates
-- Correction Bug Cloud FFS Transfert des compétitions
+- Correction Bug Cloud FFS Transfert des compétitions et droit utilisateur
 
 ## 6.2p : 2024/09/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62p.exe) 

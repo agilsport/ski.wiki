@@ -1,3 +1,10 @@
+## 6.2w : 2024/09/17
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62w.exe) 
+- Amélioration Menu Contextuel pour le Calendrier
+- Vérification supplémentaire Date(s) Epreuve(s) / Date Evenement
+- Mode Paiement Coureur : Amélioration du Caption de la fenêtre des concurrents 
+- Mode Paiement Coureur : Règles idem avec le site inscription.ffs.fr
+
 ## 6.2v : 2024/09/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62v.exe) 
 - Mise à jour des dépendances (OpenSSL, wxWidgets, libCurl ...)

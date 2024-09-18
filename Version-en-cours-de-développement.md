@@ -1,3 +1,9 @@
+## 6.2x : 2024/09/18
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62x.exe) 
+- barre de statut : plus d'espace pour afficher le login / profil 
+- correction bug saisie du codex pour courses FIS Alpine avec épreuve unique
+- transfert FTPS vers le serveur FFS ok avec la nouvelle version du libcurl
+
 ## 6.2w : 2024/09/17
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62w.exe) 
 - Amélioration Menu Contextuel pour le Calendrier

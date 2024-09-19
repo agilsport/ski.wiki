@@ -1,4 +1,4 @@
-## 6.2x : 2024/09/18
+## 6.2y : 2024/09/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_62x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_62x.exe) 
 - barre de statut : plus d'espace pour afficher le login / profil 
 - correction bug saisie du codex pour courses FIS Alpine avec épreuve unique

@@ -1,5 +1,5 @@
-## 6.3a : 2024/09/20
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63a.exe) 
+## 6.3b : 2024/09/21
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63b.exe) 
 - barre de statut : plus d'espace pour afficher le login / profil 
 - correction bug saisie du codex pour courses FIS Alpine avec épreuve unique
 - transfert FTPS vers le serveur FFS ok avec la nouvelle version du libcurl

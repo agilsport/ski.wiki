@@ -1,3 +1,9 @@
+## 6.3d : 2024/10/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63d.exe) 
+- Nouveau périphérique Photo_finish Vola
+- Améliorations périphériques Puce Race Result
+- Amélioration Gestion et Live des KO-Sprint
+
 ## 6.3b : 2024/09/21
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63b.exe) 
 - barre de statut : plus d'espace pour afficher le login / profil 

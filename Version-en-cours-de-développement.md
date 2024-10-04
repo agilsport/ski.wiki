@@ -1,5 +1,5 @@
-## 6.3e : 2024/10/04
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63e.exe) 
+## 6.3f : 2024/10/04
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63f.exe) 
 - Correction bug Ko-Sprint en mode Chrono intégral 
 
 ## 6.3d : 2024/10/03

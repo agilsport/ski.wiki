@@ -1,3 +1,8 @@
+## 6.3h : 2024/10/07
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63h.exe) 
+- Amélioration Reload Device
+- Amélioration Droit sur les compétitions FIS avec paiement 
+
 ## 6.3f : 2024/10/04
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63f.exe) 
 - Correction bug Ko-Sprint en mode Chrono intégral 

@@ -1,3 +1,7 @@
+## 6.3i : 2024/10/11
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63i.exe) 
+- Correction Regression Live Saut à Ski
+
 ## 6.3h : 2024/10/07
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63h.exe) 
 - Amélioration Reload Device

@@ -1,3 +1,8 @@
+## 6.3j : 2024/10/14
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63j.exe) 
+- Amélioration Inscription Paiement 
+- Nouvelle interface Attribution des Rangs de départ
+
 ## 6.3i : 2024/10/11
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63i.exe) 
 - Correction Regression Live Saut à Ski

@@ -1,3 +1,9 @@
+## 6.3k : 2024/10/16
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63k.exe) 
+- Amélioration Saut à Ski (Edition et live avec la gestion Compensation Vent)
+- Nouvelle interface Attribution des Rangs de départ (Bibo - Départ Individuel - Départ Poursuite ...)
+- Module d'Edition (Séparateur CSV paramétrable)
+  
 ## 6.3j : 2024/10/14
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63j.exe) 
 - Amélioration Inscription Paiement 

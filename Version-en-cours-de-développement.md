@@ -1,3 +1,7 @@
+## 6.3l : 2024/10/17
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63l.exe) 
+- Amélioration inscription Coureur Paiement
+
 ## 6.3k : 2024/10/16
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63k.exe) 
 - Amélioration Saut à Ski (Edition et live avec la gestion Compensation Vent)

@@ -1,3 +1,7 @@
+## 6.3m : 2024/10/21
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63m.exe) 
+- Finalisation nouvelle interface sur les Rangs de Départ
+
 ## 6.3l : 2024/10/17
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63l.exe) 
 - Amélioration inscription Coureur Paiement

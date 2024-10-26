@@ -54,6 +54,15 @@ Il a été conçu pour répondre aux besoins des DT FIS et il est téléchargeab
 
 > [EET-calculator-made-by-FFS-V4.xlsm](https://assets.fis-ski.com/f/252177/x/44f7ef561d/eet-calculator-made-by-ffs-v4.xlsm) 
 
+Ce fichier excel ne fonctionne qu'avec Excel 64 bits.
+
 si le lien venait à être brisé, le fichier se trouve au milieu de la page Timing and Data dans la rubrique Alpine : 
 
 https://www.fis-ski.com/en/inside-fis/document-library/timing-data
+
+## Application de calcul d'un temps manuel (exécutable pour Windows 64 bits et Windows 32 bits, fonctionnera à terme sur Android et MacOS)
+La version livrée en standard est la 1.2.1 mais l'application détectera automatiquement l'existence d'une version plus récente.
+
+Application multilingue français, anglais et allemand
+> [ETT_calculator_install_2.1.1.exe](http://agilsport.fr/bta_alpin/EET_Calculator_install_1.2.1.exe) 
+

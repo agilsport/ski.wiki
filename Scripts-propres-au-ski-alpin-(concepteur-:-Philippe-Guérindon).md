@@ -64,5 +64,5 @@ https://www.fis-ski.com/en/inside-fis/document-library/timing-data
 La version livrée en standard est la 1.2.1 mais l'application détectera automatiquement l'existence d'une version plus récente.
 
 Application multilingue français, anglais et allemand
-> [ETT_calculator_install_2.1.1.exe](http://agilsport.fr/bta_alpin/EET_Calculator_install_1.2.1.exe) 
+> [ETT_calculator_install_1.2.2.exe](http://agilsport.fr/bta_alpin/EET_Calculator_install_1.2.2.exe) 
 

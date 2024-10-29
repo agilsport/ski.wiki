@@ -2,7 +2,7 @@
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63q.exe) 
 - Nouvelle interface sur les Rangs de Départ (avec les nouvelles options Copier Cellule et Copier Colonne ...
 - Restauration backup chrono - backup pénalité avec la possibilité d'imposer la compétition de destination
-- Les "live" permettent aussi la sauvegarde de la compétition (avec le live interne, on peut chosir le répertoire du cache)
+- Les "live" permettent aussi la sauvegarde de la compétition (avec le live interne, on peut choisir le répertoire du cache)
 - Nouvelles progressions (pour les Ko-Sprint)
 - Dupli/Fusion , Import/Export toutes les tables commençant par "Evenement_", "Epreuve" et "Resultat" sont systématiquement prises en compte
 

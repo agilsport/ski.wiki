@@ -1,3 +1,11 @@
+## 6.3q : 2024/10/29
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63q.exe) 
+- Nouvelle interface sur les Rangs de Départ (avec les nouvelles options Copier Cellule et Copier Colonne ...
+- Restauration backup chrono - backup pénalité avec la possibilité d'imposer la compétition de destination
+- Les "live" permettent aussi la sauvegarde de la compétition (avec le live interne, on peut chosir le répertoire du cache)
+- Nouvelles progressions (pour les Ko-Sprint)
+- Dupli/Fusion , Import/Export toutes les tables commençant par "Evenement_", "Epreuve" et "Resultat" sont systématiquement prises en compte
+
 ## 6.3o : 2024/10/24
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63o.exe) 
 - Finalisation nouvelle interface sur les Rangs de Départ 

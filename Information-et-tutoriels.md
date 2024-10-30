@@ -20,9 +20,9 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Spécificités pour la gestion des compétitions Combiné Nordique](https://www.agilsport.fr/btn_saut/tuto/TutorielSpecifiqueCN.pdf) (Karine DIDIER)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    La gestion des concurrents
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion des concurrents](https://www.agilsport.fr/btn_nordique/tuto (à venir)
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Attribution des Dossards](https://www.agilsport.fr/btn_nordique/tuto (à venir)
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Génération des Rangs et heures de départ](https://www.agilsport.fr/btn_nordique/tuto/Les_Listes_de_depart_(skiFFS).pdf (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Gestion des concurrents](https://www.agilsport.fr/btn_nordique/tuto) (à venir)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Attribution des Dossards](https://www.agilsport.fr/btn_nordique/tuto) (à venir)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Génération des Rangs et heures de départ](https://www.agilsport.fr/btn_nordique/tuto/Les_Listes_de_depart_(skiFFS).pdf) (Stéphane SANDRIN)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les courses par équipe
 

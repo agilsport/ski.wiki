@@ -1,3 +1,7 @@
+## 6.3s : 2024/11/01
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63s.exe) 
+- Préversion saison 2024-2025
+
 ## 6.3q : 2024/10/29
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63q.exe) 
 - Nouvelle interface sur les Rangs de Départ (avec les nouvelles options Copier Cellule et Copier Colonne ...

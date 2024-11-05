@@ -1,5 +1,5 @@
-## 6.3s : 2024/11/05
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63s.exe) 
+## 6.3t : 2024/11/05
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_63t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_63t.exe) 
 - Préversion 2 - saison 2024-2025
 
 ## 6.3r : 2024/11/01

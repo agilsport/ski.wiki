@@ -54,7 +54,7 @@ Il a été conçu pour répondre aux besoins des DT FIS et il est téléchargeab
 
 > [EET-calculator-made-by-FFS-V4.xlsm](https://assets.fis-ski.com/f/252177/x/44f7ef561d/eet-calculator-made-by-ffs-v4.xlsm) 
 
-Ce fichier excel ne fonctionne qu'avec Excel 64 bits.
+**Ce fichier excel ne fonctionne qu'avec Excel 64 bits**.
 
 si le lien venait à être brisé, le fichier se trouve au milieu de la page Timing and Data dans la rubrique Alpine : 
 

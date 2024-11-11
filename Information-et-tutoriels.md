@@ -58,7 +58,7 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Chronomètres Raceresult](https://www.agilsport.fr/btn_nordique/tuto/Chronometre-raceresult.mp4) (Stéphane SANDRIN)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Paramétrage et utilisations des lives 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage des Live FFS et FIS ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_live.pdf) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage des Live FFS et FIS ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live.pdf) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage du Live Web_Socket ( Tableau parallele, Ko-Systeme, Ko-Sprint ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live_WebSocket.pdf) (Stéphane SANDRIN)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)

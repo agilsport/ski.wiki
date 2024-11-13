@@ -1,4 +1,8 @@
 ## 7.0 : 2024/11/08
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70a.exe) 
+- Calcul Pénalité Poursuite et Biathlon 2 phases
+
+## 7.0 : 2024/11/08
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70.exe)
 - Première version officielle saison 2025

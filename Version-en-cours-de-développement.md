@@ -1,3 +1,7 @@
+## 7.0d : 2024/11/15
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70d.exe) 
+- Gestion des Bosses en Freestyle
+
 ## 7.0a : 2024/11/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70a.exe) 
 - Calcul Pénalité Poursuite et Biathlon 2 phases

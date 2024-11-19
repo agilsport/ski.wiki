@@ -1,3 +1,8 @@
+## 7.0e : 2024/11/19
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70e.exe) 
+- Correction Editions Nordiques 
+- Correction Bibo Alpin en multi-épreuves
+
 ## 7.0d : 2024/11/15
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70d.exe) 
 - Gestion des Bosses en Freestyle

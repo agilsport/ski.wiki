@@ -1,3 +1,8 @@
+## 7.0f : 2024/11/24
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70f.exe) 
+- Correction bug inscription FFS pour profil CR et compétition FFS
+- Fenêtre des concurrents : prise du mode de selection grille adapté en fonction du contexte (dossard, rang de départ ou standard)
+
 ## 7.0e : 2024/11/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70e.exe) 
 - Correction Editions Nordiques 

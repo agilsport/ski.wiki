@@ -1,3 +1,7 @@
+## 7.0g : 2024/11/27
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70g.exe) 
+- Correction Edition KO-LISTE Totale avec les Temps de Qualification
+
 ## 7.0f : 2024/11/24
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70f.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70f.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70f.exe) 

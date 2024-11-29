@@ -1,9 +1,9 @@
 # Installation sur macOS Catalina ou supérieur
 
 ### Etape 1 : Installation XAMPP (Apache + MariaDB + PHP)
--Sur la page https://www.apachefriends.org/fr/index.html télécharger la version pour MacOS et l'installer ...
--Comment installer XAMPP sur Mac OS X? => https://www.apachefriends.org/fr/faq_osx.html
--Pour lancer XAMPP, ouvrez le Contrôle XAMPP et lancez Apache, MySQL. Le nom du Contrôle XAMPP est "manager-osx".
+#Sur la page https://www.apachefriends.org/fr/index.html télécharger la version pour MacOS et l'installer ...
+#Comment installer XAMPP sur Mac OS X? => https://www.apachefriends.org/fr/faq_osx.html
+#Pour lancer XAMPP, ouvrez le Contrôle XAMPP et lancez Apache, MySQL. Le nom du Contrôle XAMPP est "manager-osx".
 ...
 
 ### Etape 2 : Installation des ressources du logiciel skiFFS

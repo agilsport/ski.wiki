@@ -1,3 +1,8 @@
+## 7.0h : 2024/11/29
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70h.exe) 
+- Correction Sécurité sur les Cloud FFS et ESF
+- Correction bug Affichage sur les informations Epreuve lors du Copie vers la base locale des Epreuves Alpines FIS
+
 ## 7.0g : 2024/11/27
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70g.exe) 
 - Correction Edition KO-LISTE Totale avec les Temps de Qualification

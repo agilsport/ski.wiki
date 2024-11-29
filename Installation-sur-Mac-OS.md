@@ -11,7 +11,7 @@ Télécharger le fichier  https://www.agil.fr/autoUpdate/macOS/skiFFS_res.zip
 Dézipper le dossier skiFFS et le copier-coller dans votre dossier /Utilisateurs/votre_nom_utilisateur/Applications
 
 ### Etape 3 : Installation de l'Application skiFFS
-Télécharger le fichier  https://www.agil.fr/autoUpdate/macOS/app_61k/skiFFS.app.zip
+Télécharger le fichier  https://www.agil.fr//autoUpdate/macOS/skiFFS.app.zip?v70f'
 Décompresser le fichier et placer le skiFFS.app dans votre dossier /Applications
 
 Lancer le skiFFS dans votre dossier /Applications 

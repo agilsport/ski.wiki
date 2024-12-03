@@ -59,6 +59,7 @@
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Paramétrage et utilisations des lives 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage des Live FFS et FIS ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live.pdf) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Sauvegarde en continue ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Skiffs_sauvegarde_local_ou_sur_site_FFS.pdf) (Alain DELCHIRE)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage du Live Web_Socket ( Tableau parallele, Ko-Systeme, Ko-Sprint ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live_WebSocket.pdf) (Stéphane SANDRIN)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)
@@ -93,9 +94,7 @@
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les ressources
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/ICO_EXE.png" width="16" height="16" /> [ Bandeaux Saut et Combiné Nordique Saison été 2021 ](http://www.agilsport.fr/btn_saut/tuto/RE__Bandeaux_Samse_2021_2022.zip) (par F SALVI)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
-* <img src="https://www.agilsport.fr/btn_nordique/tuto/Logo/Zip.png" width="16" height="16" /> [  Bandeaux FOND hiver 2024 ](https://www.agilsport.fr/btn_nordique/tuto/Logo/Nord_2024.zip) (Stéphane SANDRIN)
 
 ##  ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
 

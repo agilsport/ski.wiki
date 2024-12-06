@@ -1,3 +1,9 @@
+## 7.0i : 2024/12/06
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70i.exe) 
+- Fenêtre des concurrents : Correction affichage du Banner de selection
+- Vérifications supplémentaire lors des transferts Cloud
+- Mise en place d'un autoUpdate Resource pour les addons
+
 ## 7.0h : 2024/11/29
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70h.exe) 
 - Correction Sécurité sur les Cloud FFS et ESF

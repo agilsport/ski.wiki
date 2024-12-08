@@ -59,7 +59,7 @@
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Paramétrage et utilisations des lives 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage des Live FFS et FIS ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live.pdf) (Stéphane SANDRIN)
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Sauvegarde en continue ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Skiffs_sauvegarde_local_ou_sur_site_FFS.pdf) (Alain DELCHIRE)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Sauvegarde en continue ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Skiffs_sauvegarde_local_ou_sur_site_FFS.pdf) (Alain DESCHILDRE)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage du Live Web_Socket ( Tableau parallele, Ko-Systeme, Ko-Sprint ](https://www.agilsport.fr/btn_nordique/tuto/ws_live/Le_live_WebSocket.pdf) (Stéphane SANDRIN)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Mise en réseau (Chronométrage en Miroir, impression, saisie de pénalité ou ordi speaker)
@@ -101,6 +101,6 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF).
 
-###  ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les instalations skiFFS et drivers Alge: [https://agil.fr/ski](https://agil.fr/ski) 
+###  ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les installations skiFFS et drivers Alge: [https://agil.fr/ski](https://agil.fr/ski) 
 
 ###  ![](https://github.com/agilsport/ski/blob/main/img/32x32_agil.png)  Les anciens tutoriels en ligne : [https://www.agil.fr/tuto.php](https://agil.fr/tuto.php) 

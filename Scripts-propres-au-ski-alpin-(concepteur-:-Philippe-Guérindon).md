@@ -6,16 +6,20 @@ Les mises à jour des scripts interviennent indépendamment de celles de skiFFS.
 
 **1. Installation manuelle**
 
-* Vous pouvez télécharger le fichier zippé en cliquant sur le lien ci-dessous :
-> [UpdateScript.zip](https://www.agil.fr/bta_alpin/UpdateScript.zip) 
+* a) **A partir de la version 7.0i de skiFFS**, vous pouvez mettre à jour en une seule opération la totalité des scripts. Aller dans les "Outils" puis en cliquant sur Mise à jour AutoUpdate Ressource. L'ID à indiquer est "PG" et tout se fait alors automatiquement.
 
-* Une fois téléchargé, il faut en extraire le contenu à la racine de skiFFS.
+* b) avec une version plus ancienne de skiFFS :
+
+      1.  vous pouvez télécharger le fichier zippé en cliquant sur le lien ci-dessous : 
+> [UpdateScript.zip](https://www.agil.fr/bta_alpin/UpdateScript.zip)
+
+      2.  Une fois téléchargé, il faut en extraire le contenu à la racine de skiFFS.
 Les nouveaux fichiers plus récent écraseront les anciens dans différents répertoires.
 Une fois cette opération terminée, vous serez à jour pour la totalité des développements spécifiques pour le ski alpin.
 
 **2. Installation semi-automatique**
 
-* Dans le menu Outils de la barre supérieure de skiFFS, vous cliquez sur Script LUA et vous recherchez le fichier qui s'appelle maj_ressources.lua que se trouve dans le répertoire process de skiFFS. En l'ouvrant, vous forcerez la mise à jour de la totalité des développements spécifiques.
+* Dans le menu Outils de la barre supérieure de skiFFS, vous cliquez sur Script LUA et vous recherchez le fichier qui s'appelle "maj_ressources.lua" qui se trouve dans le répertoire process de skiFFS. En l'ouvrant, vous forcerez la mise à jour de la totalité des développements spécifiques.
 
 **3. Installation automatique (à partir de la version 5.0i de skiFFS)**
 

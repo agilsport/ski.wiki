@@ -1,5 +1,6 @@
 ## 7.0j : 2024/12/09
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70j.exe) 
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70j.exe)
 - Mise à jour re-fonctionnant sur Windows 7 (y compris les plus anciennes versions)
 - Correction format de Temps pour les KO-QLF
 - Ajout des statuts de temps RAL et LAP (pour le Ko-Sprint) et amélioration des Editions en KO

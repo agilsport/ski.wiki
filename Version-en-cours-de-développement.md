@@ -1,3 +1,7 @@
+## 7.0k : 2024/12/10
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70k.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70k.exe)
+- Augmentation du CircularBuffer pour charger toutes les prestations du soap 4807
+
 ## 7.0j : 2024/12/09
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70j.exe) 
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70j.exe)

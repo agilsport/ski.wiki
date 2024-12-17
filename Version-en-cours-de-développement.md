@@ -1,3 +1,7 @@
+## 7.0l : 2024/12/17
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70l.exe)
+- Bosse : Finalisation du Paramétrage
+
 ## 7.0k : 2024/12/10
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70k.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70k.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70k.exe)

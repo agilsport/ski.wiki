@@ -1,3 +1,9 @@
+## 7.0m : 2024/12/18
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70m.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70m.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70m.exe)
+- Bosse : Finalisation du Paramétrage - Correction bug sur le PaceTime
+- ESF : Chamois : Correction du Facteur F à 0.75 / Fusée : Correction du Facteur F à 1.20
+
 ## 7.0l : 2024/12/17
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70l.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70l.exe)
 - Bosse : Finalisation du Paramétrage

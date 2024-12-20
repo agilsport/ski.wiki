@@ -1,5 +1,5 @@
-## 7.0n : 2024/12/20
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70n.exe)
+## 7.0o : 2024/12/20
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70o.exe)
 - Bosse : Finalisation ...
 
 ## 7.0m : 2024/12/18

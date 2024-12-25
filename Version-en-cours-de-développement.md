@@ -1,3 +1,8 @@
+## 7.0p : 2024/12/24
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70p.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70p.exe)
+- Amélioration Scénario Tirage Skiopen
+- Amélioration Import/Export XML en ESF 
+
 ## 7.0o : 2024/12/20
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70o.exe)
 - Bosse : Finalisation ...

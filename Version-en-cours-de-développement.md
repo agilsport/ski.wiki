@@ -1,3 +1,7 @@
+## 7.0q : 2024/12/27
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70q.exe)
+- Freestyle Bosse : Mise en place des notes de base et déductions pour les "Turn"
+
 ## 7.0p : 2024/12/24
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70p.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70p.exe)
 - Amélioration Scénario Tirage Skiopen

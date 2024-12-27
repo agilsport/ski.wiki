@@ -65,8 +65,8 @@ si le lien venait à être brisé, le fichier se trouve au milieu de la page Tim
 https://www.fis-ski.com/en/inside-fis/document-library/timing-data
 
 ## Application de calcul d'un temps manuel (exécutable pour Windows 64 bits et Windows 32 bits, fonctionnera à terme sur Android et Mac OS)
-La version livrée en standard est la 1.3.1 mais l'application détectera automatiquement l'existence d'une version plus récente.
+La version livrée en standard est la 1.3.2 mais l'application détectera automatiquement l'existence d'une version plus récente.
 
 Application multilingue français, anglais et allemand
-> [ETT_calculator_install_1.3.1.exe](http://agilsport.fr/bta_alpin/EET_Calculator_install_1.3.1.exe) 
+> [ETT_calculator_install_1.3.2.exe](http://agilsport.fr/bta_alpin/EET_Calculator_install_1.3.2.exe) 
 

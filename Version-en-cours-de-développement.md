@@ -1,3 +1,7 @@
+## 7.0r : 2024/12/28
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70r.exe)
+- Freestyle Bosse : Mise en place des notes de base et déductions pour les "Turn" et amélioration des editions 
+
 ## 7.0q : 2024/12/27
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70q.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70q.exe)
 - Freestyle Bosse : Mise en place des notes de base et déductions pour les "Turn"

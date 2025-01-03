@@ -1,3 +1,8 @@
+## 7.0s : 2025/01/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70s.exe)
+- Correction Edition Alpine 
+- Correction Inscription ALP-FIS Mode Admin
+
 ## 7.0r : 2024/12/28
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70r.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70r.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70r.exe)

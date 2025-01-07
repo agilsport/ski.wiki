@@ -1,3 +1,9 @@
+## 7.0t : 2025/01/07
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70t.exe)
+- Correction Discipline "TE" pour meilleure prise en compte des Equipiers dans la fenêtre des concurrents
+- Amélioration Challenge et Combiné basé sur les Points Open
+- Navigation ESF améliorée
+
 ## 7.0s : 2025/01/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70s.exe)
 - Correction Edition Alpine 

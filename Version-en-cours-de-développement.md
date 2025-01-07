@@ -4,6 +4,7 @@
 - Correction Discipline "TE" pour meilleure prise en compte des Equipiers dans la fenêtre des concurrents
 - Amélioration Challenge et Combiné basé sur les Points Open
 - Navigation ESF améliorée
+- Amélioration des Status "RAL","DNS" et "DNF" en KO-Sprint
 
 ## 7.0s : 2025/01/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70s.exe)

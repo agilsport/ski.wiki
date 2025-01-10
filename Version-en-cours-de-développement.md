@@ -1,3 +1,7 @@
+## 7.0u : 2025/01/09
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70u.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70u.exe)
+- Amélioration Handisport Alpin
+
 ## 7.0t : 2025/01/07
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70t.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70t.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70t.exe)

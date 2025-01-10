@@ -1,3 +1,8 @@
+## 7.0v : 2025/01/10
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70v.exe)
+- Amélioration Jugement Slopestyle
+- Amélioration Edition Bosse
+
 ## 7.0u : 2025/01/09
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_70u.exe](https://www.agil.fr/autoUpdate/Data/skiESF_70u.exe)
 - Amélioration Handisport Alpin

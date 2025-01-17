@@ -1,3 +1,7 @@
+## 7.0w : 2025/01/16
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70w.exe)
+- Amélioration Gestion des pistes pour le Freestyle et Snowboard
+
 ## 7.0v : 2025/01/10
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70v.exe)
 - Amélioration Jugement Slopestyle

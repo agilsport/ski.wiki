@@ -1,3 +1,9 @@
+## 7.0y : 2025/01/24
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70y.exe)
+- Nouvelles progressions pour les Duels (KO-Sprint , Skiercross, SnowboardCross)
+- Amélioration des Editions
+- Amélioration Export XML FS-SX
+
 ## 7.0x : 2025/01/21
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70x.exe)
 - Correction Bug Slopestyle multi heat

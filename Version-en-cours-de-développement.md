@@ -1,3 +1,8 @@
+## 7.0z : 2025/01/27
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70z.exe)
+- Liste de Départ Bibo Alpin : (choix possible d'utilisation du Classement Epreuve ou Scratch)
+- Ko-Sprint : Correction Ranking Classement final en Liste
+
 ## 7.0y : 2025/01/24
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70y.exe)
 - Nouvelles progressions pour les Duels (KO-Sprint , Skiercross, SnowboardCross)

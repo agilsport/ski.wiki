@@ -1,3 +1,7 @@
+## 7.1a : 2025/01/29
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71a.exe)
+- SX : Correction Classement pour les Status DNS,DNF, DSQ et RAL
+
 ## 7.0z : 2025/01/27
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_70z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_70z.exe)
 - Liste de Départ Bibo Alpin : (choix possible d'utilisation du Classement Epreuve ou Scratch)

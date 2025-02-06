@@ -1,3 +1,7 @@
+## 7.1b : 2025/02/06
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_7b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71b.exe)
+- SX : Correction Classement pour les Non Qualifiés 
+
 ## 7.1a : 2025/01/29
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71a.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71a.exe)
 - SX : Correction Classement pour les Status DNS,DNF, DSQ et RAL

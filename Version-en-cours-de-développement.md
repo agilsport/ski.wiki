@@ -1,3 +1,9 @@
+## 7.1d : 2025/02/24
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71d.exe)
+- Amélioration Tirage au sort des dossards
+- Amélioration Rang de Départ Poursuite 
+- Amélioration Vérification des Codes Epreuves
+
 ## 7.1b : 2025/02/06
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_7b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71b.exe)
 - SX : Correction Classement pour les Non Qualifiés 

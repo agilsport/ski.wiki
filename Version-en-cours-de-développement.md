@@ -1,3 +1,8 @@
+## 7.1f : 2025/03/06
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71f.exe)
+- Prise en compte du Regroupement "CHI = Children" pour les paiements inscriptions Alpin
+- Collage spécial des concurrents : ajout des colonnes Rang et Ordre_niveau
+
 ## 7.1d : 2025/02/24
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71d.exe)
 - Amélioration Tirage au sort des dossards

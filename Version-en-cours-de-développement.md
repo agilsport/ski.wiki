@@ -1,3 +1,7 @@
+## 7.1i : 2025/03/20
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71i.exe)
+- Amélioration pour les live "Relais"
+
 ## 7.1f : 2025/03/06
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71f.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71f.exe)
 - Prise en compte du Regroupement "CHI = Children" pour les paiements inscriptions Alpin

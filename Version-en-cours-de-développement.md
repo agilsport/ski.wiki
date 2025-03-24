@@ -1,3 +1,9 @@
+## 7.1j : 2025/03/24
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71j.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71j.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_71j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_71j.exe)
+- Amélioration gestion Ecart Max en parallèle 
+- Correction bug Affichage dossard en parallèle
+
 ## 7.1i : 2025/03/20
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71i.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71i.exe)
 - Amélioration pour les live "Relais"

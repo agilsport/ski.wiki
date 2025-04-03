@@ -1,7 +1,7 @@
-## 7.1n : 2025/04/01
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71n.exe)
-- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_71n.exe](https://www.agil.fr/autoUpdate/Data/skiESF_71n.exe)
-- Amélioration KOSYSTEM : Live et ABD1 ABD2
+## 7.1o : 2025/04/03
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71o.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_71o.exe](https://www.agil.fr/autoUpdate/Data/skiESF_71o.exe)
+- Amélioration KOSYSTEM : Live et gestion des ABD, DSQ en duel
 
 ## 7.1k : 2025/03/24
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71k.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71k.exe)

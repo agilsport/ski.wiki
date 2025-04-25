@@ -75,7 +75,8 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Gestion des Tableaux A et B ](https://www.agilsport.fr/btn_nordique/tuto/Gestion-des-Tableau-A_et_B.mp4) (Stéphane SANDRIN)
 * <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ La discipline Multi Passages en Alpin ](https://www.agilsport.fr/bta_alpin/tuto/SkiFFS_Entrainement_multi_passages.mp4) (Alain DESCHILDRE)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Mode Tableur d'un passage](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_mode_tableur.pdf) (Stéphane SANDRIN)
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Gestion du KO-Système](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_KO_systeme.pdf) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Création d'un KO-Systèm](https://www.agilsport.fr/btn_nordique/tuto/Chrono/GESTION_DU_KO_AVEC_skiFFS-2025.pdf) (Stéphane SANDRIN)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Gestion du KO-Systèm](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Le_KO_systeme.pdf) (Stéphane SANDRIN)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les éditions
 

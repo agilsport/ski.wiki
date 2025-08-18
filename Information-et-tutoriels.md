@@ -36,10 +36,6 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Création et Gestion des challenges ](https://www.agilsport.fr/btn_nordique/tuto/Challenge/Creation_d_un_Challenge.pdf) (Stéphane SANDRIN)
 
-## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Identification FIS & FFS
-
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Obtention des identifications](https://www.agilsport.fr/btn/tuto/identification.pdf) (Bernard RAMIERE)
-
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Développements propre au Ski Alpin (Philippe Guérindon)
 
 * <img src="https://www.agilsport.fr/btn_nordique/tuto/Lien.png" width="20" height="20" /> [lien vers la page dédiée](https://github.com/agilsport/ski/wiki/Scripts-propres-au-ski-alpin-(concepteur-:-Philippe-Guérindon)) 

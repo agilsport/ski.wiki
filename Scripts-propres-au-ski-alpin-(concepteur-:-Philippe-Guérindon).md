@@ -1,3 +1,5 @@
+# Les mises à jour de tous les outils sont interrompues. Seul le support des circuits FIS et des Coupes d'Europe est maintenu
+
 ## Dernières versions des scripts et développements spécifiques au Ski Alpin
 
 Les mises à jour des scripts interviennent indépendamment de celles de skiFFS. Les dernières versions sont regroupées dans un fichier appelé : UpdateScript.zip. 

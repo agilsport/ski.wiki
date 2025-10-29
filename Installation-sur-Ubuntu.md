@@ -22,10 +22,14 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
 ### Etape 4 : Installation de phpMyAdmin
  - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-20-04-fr
 
-### Etape 5 : Installation du logiciel skiESF
+### Etape 5 : Installation de la libraire libwebsockets
+ - sudo apt install libwebsockets-dev
+
+### Etape 6 : Installation du logiciel skiESF
  - Télécharger : https://www.agil.fr/autoUpdate/ubuntu/skiesfInstaller.run
  - Rendre le skiESF_Installer.run éxécutable : chmod +x skiESF_Installer.run et le lancer 
  - dans le dossier /opt/skiESF cliquer sur skiESF
+
 
 
 

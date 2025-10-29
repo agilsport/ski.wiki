@@ -22,9 +22,9 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
 ### Etape 4 : Installation de phpMyAdmin
  - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-20-04-fr
 
-Une fois ces étapes franchies, vous pouvez installer skiFFS de la façon suivante : 
+### Etape 5 : Installation du logiciel skiESF
+ - Télécharger : https://fr.linuxcapable.com/comment-installer-php-8-1-sur-ubuntu-20-04/
 
-Le tutoriel sera mis à jour courant décembre.
 
 
 

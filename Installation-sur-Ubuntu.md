@@ -23,7 +23,8 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
  - Tutoriel : https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-20-04-fr
 
 ### Etape 5 : Installation du logiciel skiESF
- - Télécharger : https://fr.linuxcapable.com/comment-installer-php-8-1-sur-ubuntu-20-04/
+ - Télécharger : https://www.agil.fr/autoUpdate/ubuntu/skiESF_Installer.run
+ - Rendre le skiESF_Installer.run éxécutable :
 
 
 

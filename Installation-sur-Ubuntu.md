@@ -24,7 +24,9 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
 
 ### Etape 5 : Installation du logiciel skiESF
  - Télécharger : https://www.agil.fr/autoUpdate/ubuntu/skiESF_Installer.run
- - Rendre le skiESF_Installer.run éxécutable :
+ - Rendre le skiESF_Installer.run éxécutable : chmod +x skiESF_Installer.run et le lancer 
+ - dans le dossier /opt/skiESF cliquer sur skiESF
+
 
 
 

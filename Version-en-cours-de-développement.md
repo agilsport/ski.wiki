@@ -1,3 +1,8 @@
+## 7.1x : 2025/10/30
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71x.exe)
+- Gestion des statuts "LAPPED"
+- Mise à jour des dépendances (DLL)
+
 ## 7.1o : 2025/04/03
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71o.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_71o.exe](https://www.agil.fr/autoUpdate/Data/skiESF_71o.exe)

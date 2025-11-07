@@ -1,3 +1,8 @@
+## 7.1z : 2025/11/07
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71z.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71z.exe)
+- Purge possible des Listes FFS - FIS
+
+- Mise à jour des dépendances (DLL)
 ## 7.1x : 2025/10/30
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_71x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_71x.exe)
 - Gestion des statuts "LAPPED"

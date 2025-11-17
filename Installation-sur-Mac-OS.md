@@ -4,6 +4,7 @@
 Sur la page https://www.apachefriends.org/fr/index.html télécharger la version pour MacOS et l'installer ...<br>
 Comment installer XAMPP sur Mac OS X? => https://www.apachefriends.org/fr/faq_osx.html<br>
 Pour lancer XAMPP, ouvrez le Contrôle XAMPP et lancez Apache, MySQL. Le nom du Contrôle XAMPP est "manager-osx".<br>
+Bien noter le mot de passe "root" pour accéder à la base ... 
 ...
 
 ### Etape 2 : Installation des ressources du logiciel skiFFS

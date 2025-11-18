@@ -1,6 +1,6 @@
 ## 8.0c : 2025/11/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80c.exe)
-- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80e.exe](https://www.agil.fr/autoUpdate/Data/skiESF_8ec.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80e.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80e.exe)
 - Première version pour la saison 2025-2026
 
 ## 7.1z : 2025/11/07

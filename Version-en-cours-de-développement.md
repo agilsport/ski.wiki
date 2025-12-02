@@ -1,3 +1,8 @@
+## 8.0g : 2025/12/02
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80g.exe)
+- Freestyle Bosse : Notation Full-Web
+- Dupli-Fusion (FFSSKI) - livraison des DLL manquantes
+
 ## 8.0c : 2025/11/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80c.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80e.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80e.exe)

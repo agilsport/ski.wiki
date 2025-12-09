@@ -10,6 +10,8 @@
 - `"C:\Program Files\Google\Chrome\Application\chrome.exe" --start-fullscreen http://localhost/live_ski/index.php?page=tv`
  
 - Matériel utile
+> Raspberry Pi ou Android TV pour embarqué un navigateur Web et afficher en HDMI
+> Point d'accès Wifi pour faire ces affichages sans fil 
 
 ***
 

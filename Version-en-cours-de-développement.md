@@ -1,3 +1,7 @@
+## 8.0j : 2025/12/09
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80j.exe)
+- Corection access WebESF Privé  
+
 ## 8.0g : 2025/12/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80g.exe)
 - Freestyle Bosse : Notation Full-Web

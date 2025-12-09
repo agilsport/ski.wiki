@@ -2,8 +2,11 @@
 - Téléchargement : [https://www.agil.fr/download/live_ski_v10.exe](https://www.agil.fr/download/live_ski_v10.exe)
 - utilisation du périphérique ws_live.lua en mode interne
 - Tout navigateur peut alors afficher ces pages :
-* http://localhost/live_ski ou http://192.168.1.10/live_ski si l'adresse IP du skiESF/skiFFS est bien en 192.168.1.10
+* http://localhost/live_ski ou http://x.x.x.x/live_ski si l'adresse IP du skiESF/skiFFS est en x.x.x.x
 * http://localhost/live_ski/index.php?page=tv => pour l'affichage TV Direct
+- Remarques : Exemple d'automatisation avec Chrome
+- 
+
 
 
 

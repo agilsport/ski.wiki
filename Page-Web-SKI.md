@@ -11,6 +11,6 @@
 * http://localhost/tv_esf => Pour les courses ESF
 * http://localhost/tv_alpin => Pour les courses Alpines FFS
 * http://localhost/tv_fond => Pour les courses de Fond
-(Utiliser le Périphérique tv_clubesf.lua ou tv_list_alpin.lua)
+* (Utiliser le Périphérique tv_clubesf.lua ou tv_list_alpin.lua)
 
 

@@ -7,7 +7,7 @@
 - Remarques : Exemple d'automatisation avec Chrome
 - `"C:\Program Files\Google\Chrome\Application\chrome.exe" --kiosk http://localhost/live_ski/index.php?page=tv` : Mode Plein Ecran direct
 - `"C:\Program Files\Google\Chrome\Application\chrome.exe" --window-position=200,200 --window-size=640,480 --app=http://localhost/live_ski/index.php?page=tv`
-- `"C:\Program Files\Google\Chrome\Application\chrome.exe" --start-fullscreen http://localhost/live_ski/index.php?page=tv'
+- `"C:\Program Files\Google\Chrome\Application\chrome.exe" --start-fullscreen http://localhost/live_ski/index.php?page=tv`
  
 - Matériel utile
 

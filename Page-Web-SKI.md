@@ -7,15 +7,10 @@
 - Remarques : Exemple d'automatisation avec Chrome
 - "C:\Program Files\Google\Chrome\Application\chrome.exe" --kiosk http://localhost/live_ski/index.php?page=tv : Mode Plein Ecran direct
 - "C:\Program Files\Google\Chrome\Application\chrome.exe" --window-position=200,200 --window-size=640,480 --app=http://localhost/live_ski/index.php?page=tv
-- "C:\Program Files\Google\Chrome\Application\chrome.exe" --start-fullscreen http://localhost/live_ski/index.php?page=tv
+- "C:\Program Files\Google\Chrome\Application\chrome.exe" --start-fullscreen http://localhost/live_ski/index.php?page=tv* * 
+- Matériel utile
 
-
-
-
-
-
-
-
+***
 
 ### 2025/11/14: Affichage TV (Saison précédente 2025)
 - Téléchargement des Affichages TV pour skiFFS - SkiESF : [https://www.agil.fr/download/TV_ski_v10.exe](https://www.agil.fr/download/TV_ski_v10.exe)
@@ -25,5 +20,4 @@
 * http://localhost/tv_alpin => Pour les courses Alpines FFS
 * http://localhost/tv_fond => Pour les courses de Fond
 * (Utiliser le Périphérique tv_clubesf.lua ou tv_list_alpin.lua)
-
 

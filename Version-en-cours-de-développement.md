@@ -1,7 +1,7 @@
 ## 8.0m : 2025/12/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80m.exe)
-- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80j.exe)
-- Corection access WebESF Privé  
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80m.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80m.exe)
+- Ajustements mineurs et améliorations des éditions   
 
 ## 8.0j : 2025/12/09
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80j.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80j.exe)

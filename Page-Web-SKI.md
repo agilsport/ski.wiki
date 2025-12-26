@@ -1,6 +1,6 @@
 ### 2025/12/21: Live Ski (Saison 2026) : Live et Affichage TV : Version 1.1
 - Téléchargement : [https://www.agil.fr/download/live_ski_v11.exe](https://www.agil.fr/download/live_ski_v11.exe)
-- Tutoriel : [tuto détaillé sur la mise en place des affichages TV](https://www.agil.fr/affichage_ws_live_25_12_25.pdf)
+- Tutoriel : [tuto détaillé sur la mise en place des affichages TV](https://www.agil.fr/download/affichage_ws_live_25_12_25.pdf)
 - utilisation du périphérique ws_live.lua en mode interne
 - Tout navigateur peut alors afficher ces pages :
 * http://localhost/live_ski ou http://x.x.x.x/live_ski si l'adresse IP du skiESF/skiFFS est en x.x.x.x

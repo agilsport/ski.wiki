@@ -84,7 +84,7 @@
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les affichages
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Lives et affichage en local (sans avoir besoin d'internet)](https://www.agil.fr/download/affichage_ws_live_25_12_25.pdf) (Nicolas EYNARD MACHET)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Lives et affichage en local avec le WS_Live (sans avoir besoin d'internet)](https://www.agil.fr/download/affichage_ws_live_25_12_25.pdf) (Nicolas EYNARD MACHET)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Affichage des Résultats sur un Ecran](https://www.agilsport.fr/tuto/affichage_tv_alpin.pdf) (Nicolas EYNARD MACHET)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les Trucs & Astuces

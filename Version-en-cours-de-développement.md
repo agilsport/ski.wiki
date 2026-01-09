@@ -1,3 +1,9 @@
+## 8.0p : 2026/01/09
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_8pm.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80p.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80p.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80p.exe)
+- Ajustements mineurs et améliorations des éditions   
+- Amélioration du périphérique incrustation.lua pour les tableaux d'affichage de résolution inférieur = 640x480
+
 ## 8.0m : 2025/12/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80m.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80m.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80m.exe)

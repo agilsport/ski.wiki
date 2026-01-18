@@ -1,6 +1,6 @@
-## 8.0r : 2026/01/16
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80r.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80r.exe)
-- Vérification de la validité des Officiels (API FFS)
+## 8.0s : 2026/01/18
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80s.exe)
+- Vérification de la validité des Officiels (API FFS) 
 - Correction bug simulateur led_display
 
 ## 8.0p : 2026/01/09

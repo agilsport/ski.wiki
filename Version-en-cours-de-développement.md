@@ -1,7 +1,7 @@
 ## 8.0t : 2026/01/22
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80t.exe)
 - Nouveaux raccoucis claviers pour les ABD et Feu aux Inter
-- amélioration périphérique Incrustation.lua et Tv_list_alpin.lua
+- amélioration périphérique incrustation.lua et tv_list_alpin.lua
 
 ## 8.0s : 2026/01/18
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80s.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80s.exe)

@@ -1,3 +1,11 @@
+## 8.0u : 2026/01/29
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80u.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80u.exe)
+- Vérification des Officiels ok aussi pour les traceurs alpins
+- En chronométrage manche 2 ou supp, possibilité d'afficher le temps tournant mais aussi le temps tournant cumulé (Colonne Cumul Tournant)
+- En chronométrage bouton "DQP" = Potentiellement Disqualifié
+- Device ws_live.lua : travaille avec les DNS ou les adresses IP : exemple : live.ffs.fr:7000
+
+
 ## 8.0t : 2026/01/22
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80t.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80t.exe)
 - Nouveaux raccoucis claviers pour les ABD et Feu aux Inter

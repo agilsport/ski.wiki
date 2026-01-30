@@ -1,5 +1,5 @@
 ## 8.0w : 2026/01/30
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80v.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80w.exe)
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80w.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80w.exe)
 - Chronométrage Base de Temps : Possibilité de repasser en Etat standard les impulsions fantômes dans le délai du passage
 
 ## 8.0u : 2026/01/29

@@ -1,3 +1,9 @@
+## 8.0y : 2026/02/10
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80y.exe)
+- Correction bug vérification doublon de dossards
+- Correction import xml télémark
+- Warning si dossard à l'arrivée et pourtant mis abs au départ
+
 ## 8.0x : 2026/01/30
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80x.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80x.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_80x.exe](https://www.agil.fr/autoUpdate/Data/skiESF_80x.exe)

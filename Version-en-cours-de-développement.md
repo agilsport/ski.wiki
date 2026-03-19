@@ -1,3 +1,10 @@
+## 8.1e : 2026/03/19
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81e.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_81e.exe](https://www.agil.fr/autoUpdate/Data/skiESF_81e.exe)
+- Amélioration Live_timing.lua (Statut DQP)
+- Recherche Dossard dans le menu contextuel des fenêtres de Classement
+- Correction Bug Bosse si 3 Juges 
+
 ## 8.0y : 2026/02/10
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_80y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_80y.exe)
 - Correction bug vérification doublon de dossards

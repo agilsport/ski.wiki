@@ -1,3 +1,9 @@
+## 8.1h : 2026/04/10
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81h.exe)
+- Amélioration Edition Alpine
+- Amélioration Team Event (mode TEAM EVENT TOTAL)
+- Amélioration device Race Result
+
 ## 8.1e : 2026/03/19
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81e.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81e.exe)
 - Amélioration Live_timing.lua (Statut DQP)

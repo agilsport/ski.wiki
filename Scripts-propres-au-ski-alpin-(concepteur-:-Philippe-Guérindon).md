@@ -1,8 +1,7 @@
-# Les mises à jour de tous les outils sont interrompues. Seul le support des circuits FIS et des Coupes d'Europe est maintenu
 
-## Certaines éditions de skiFFS comme par exemple l'analyse des performances d'une manche avec temps intermédiaires nécessitent de charger ces développements pour fonctionner.
+### Certaines éditions de skiFFS comme par exemple l'analyse des performances d'une manche avec temps intermédiaires nécessitent de charger ces développements pour fonctionner. Une version en anglais est également livré pour certaines.
 
-## Dernières versions des scripts et développements spécifiques au Ski Alpin
+### Dernières versions des scripts et développements spécifiques au Ski Alpin
 
 Les mises à jour des scripts interviennent indépendamment de celles de skiFFS. Les dernières versions sont regroupées dans un fichier appelé : UpdateScript.zip. 
 

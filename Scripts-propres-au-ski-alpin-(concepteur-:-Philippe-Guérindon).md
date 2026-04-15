@@ -33,6 +33,8 @@ Une fois cette opération terminée, vous serez à jour pour la totalité des d�
 ### Liste des développements inclus (nécessitent le fichier ./edition/functionPG.lua) :
 1. Matrices de calcul des résultats d'un circuit avec analyse des performances pour les entrées en pôle
    * [Matrice_aide.pdf](https://github.com/agilsport/ski/files/10294093/Matrice_aide.pdf)
+   * Un export en csv des "Données Complètes" compatible avec toutes les plateformes permet l'utilisation d'un autre outil Excel :
+     Matrices_par_equipe.xlsm. Il permet de combiner une matrice Dames et une Hommes pour faire un classement combiné avec quota et sans quota
 2. Edition des deux pages du formulaire d'inscription en FIS avec gestion des officiels (à l'usage des responsables des inscriptions à l'étranger) 
 3. Calcul d'un temps manuel avec reprise des données existantes du chronométrage.
 4. Tirage des dossards en ligne sur le site de la FIS (courses FIS et Coupes d'Europe : gestion de tous les particularismes) - Script multilingue

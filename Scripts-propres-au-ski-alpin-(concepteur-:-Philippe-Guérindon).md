@@ -7,9 +7,9 @@ Les mises à jour des scripts interviennent indépendamment de celles de skiFFS.
 
 **Ils sont compatibles Windows, Mac et Linux.**
 
-**1. Installation manuelle ou à faire après chaque mise à jour majeure de skiFFS**
+**1. Installation manuelle**
 
-* a) **A partir de la version 7.0i de skiFFS**, vous pouvez mettre à jour en une seule opération la totalité des scripts. Aller dans les "Outils" puis en cliquant sur Mise à jour AutoUpdate Ressource. L'ID à indiquer est "PG" et tout se fait alors automatiquement.
+* a) **A partir de la version 8.1 de skiFFS**, vous pouvez mettre à jour en une seule opération la totalité des scripts. Aller dans les "Outils" puis en cliquant sur Mise à jour suppléments alpins (Philippe Guérindon) tout se fait alors automatiquement.
 
 * b) avec une version plus ancienne de skiFFS :
 
@@ -20,7 +20,7 @@ Les mises à jour des scripts interviennent indépendamment de celles de skiFFS.
 Les nouveaux fichiers plus récent écraseront les anciens dans différents répertoires.
 Une fois cette opération terminée, vous serez à jour pour la totalité des développements spécifiques pour le ski alpin.
 
-**2. Installation automatique (à partir de la version 5.0i de skiFFS)**
+**2. Détection automatique d'une version plus récente (à partir de la version 5.0i de skiFFS)**
 
 * Au lancement de chaque script, si vous être connecté à Internet, l'existence d'une version plus récente pourra vous sera notifiée et vous sera proposée au téléchargement. Dans ce cas, la mise à jour des scripts se fait automatiquement.
 > La mise à jour d'un script entraîne la mise à jour de tous les autres de façon concomitante.
@@ -65,7 +65,7 @@ si le lien venait à être brisé, le fichier se trouve au milieu de la page Tim
 
 https://www.fis-ski.com/en/inside-fis/document-library/timing-data
 
-## Application de calcul d'un temps manuel (exécutable pour Windows 64 bits et Windows 32 bits, fonctionnera à terme sur Android et Mac OS)
+## Application de calcul d'un temps manuel (exécutable pour Windows 64 bits et Windows 32 bits, fonctionnera à terme sur Android (si j'ai le courage...)
 La version livrée en standard est la 1.3.2 mais l'application détectera automatiquement l'existence d'une version plus récente.
 
 Application multilingue français, anglais et allemand

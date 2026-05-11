@@ -30,7 +30,10 @@ En détail, les tutoriels de digitalocean.com sont clairs et parfaitement détai
  - Rendre le skiESF_Installer.run éxécutable : chmod +x skiESF_Installer.run et le lancer 
  - dans le dossier /opt/skiESF cliquer sur skiESF
 
-
+### Etape 6 : Installation du logiciel skiFFS
+ - Télécharger : https://www.agil.fr/autoUpdate/ubuntu/skiFFS.deb
+ - Lancer l'installation : sudo dpkg -i ./skiFFS.deb
+ (le logiciel s'installe dans le dossier /opt/skiFFS et un icone skiFFS est crée sur le bureau)
 
 
 

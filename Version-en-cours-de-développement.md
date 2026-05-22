@@ -1,5 +1,5 @@
-## 8.1m : 2026/05/18
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81m.exe)
+## 8.1n : 2026/05/22
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81n.exe)
 - Passage des fichiers LUA en UTF8
 - Prise en compte des bases MySQL ou MariaDB en UTF8 ou Latin1 
 

@@ -1,3 +1,7 @@
+## 8.1o : 2026/05/25
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81o.exe)
+- Passage des fichiers LUA en UTF8 : correction bug édition
+
 ## 8.1n : 2026/05/22
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81n.exe)
 - Passage des fichiers LUA en UTF8

@@ -71,3 +71,7 @@ La version livrée en standard est la 1.3.2 mais l'application détectera automa
 Application multilingue français, anglais et allemand
 > [ETT_calculator_install_1.3.2.exe](http://agilsport.fr/bta_alpin/EET_Calculator_install_1.3.2.exe) 
 
+## J'ai également développé une web application qui tourne sur https://pg-chrono.fr
+
+* Elle marche sur toutes les plateformes et smartphones à condition d'avoir une connexion Internet
+* Elle permet le calcul d'un EET et dispose d'une calculatrice horaire

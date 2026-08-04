@@ -75,3 +75,7 @@ Application multilingue français, anglais et allemand
 
 * Elle marche sur toutes les plateformes et smartphones à condition d'avoir une connexion Internet
 * Elle permet le calcul d'un EET et dispose d'une calculatrice horaire
+* Les logiciels de chronométrages compatibles (ayant implémentés le protocole d'échange que j'ai défini) peuvent envoyer leurs impulsions au moteur et remplir la grille de calcul . 
+* si un système B a toutes les impulsions, il peut les envoyer et elles seront vues comme des "temps manuels"
+
+[Voir mon Github](https://github.com/pguerindon/EET_calculator)

@@ -1,3 +1,8 @@
+## 8.1y : 2026/08/24
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81y.exe)
+- Prise en compte des inscriptions nordiques payantes
+- Tri multi-colonnes sur les grilles (touche Ctrl)
+
 ## 8.1p : 2026/05/27
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81p.exe)
 - Passage des fichiers LUA en UTF8

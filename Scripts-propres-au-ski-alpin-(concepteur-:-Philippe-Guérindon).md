@@ -78,4 +78,8 @@ Application multilingue français, anglais et allemand
 * Les logiciels de chronométrages compatibles (ayant implémentés le protocole d'échange que j'ai défini) peuvent envoyer leurs impulsions au moteur et remplir la grille de calcul . 
 * si un système B a toutes les impulsions, il peut les envoyer et elles seront vues comme des "temps manuels"
 
+### Une édition complémentaire de skiFFS permet l'utilisation transparente du moteur en ligne à la fois pour l'envoi des données du système A et éventuellement celles du système B qui seront alors considérées comme des "saisies manuelles". 
+
+**Cette édition peut être lancée tout en restant dans la fenêtre de chronométrage.**
+
 [Voir mon Github](https://github.com/pguerindon/EET_calculator)

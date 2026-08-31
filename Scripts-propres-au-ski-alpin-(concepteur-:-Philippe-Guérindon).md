@@ -3,7 +3,7 @@
 
 ### Dernières versions des scripts et développements spécifiques au Ski Alpin
 
-Les mises à jour des scripts interviennent indépendamment de celles de skiFFS. Les dernières versions sont regroupées dans un fichier appelé : UpdateScript.zip. 
+Les mises à jour des scripts interviennent indépendamment de celles de skiFFS. Les dernières versions sont regroupées dans un fichier appelé : UpdateScriptUtf8.zip. 
 
 **Ils sont compatibles Windows, Mac et Linux.**
 
@@ -14,7 +14,7 @@ Les mises à jour des scripts interviennent indépendamment de celles de skiFFS.
 * b) avec une version plus ancienne de skiFFS :
 
       1.  vous pouvez télécharger le fichier zippé en cliquant sur le lien ci-dessous : 
-> [UpdateScript.zip](https://www.agil.fr/bta_alpin/UpdateScript.zip)
+> [UpdateScriptUtf8.zip](https://www.agil.fr/bta_alpin/UpdateScriptUtf8.zip)
 
       2.  Une fois téléchargé, il faut en extraire le contenu à la racine de skiFFS.
 Les nouveaux fichiers plus récent écraseront les anciens dans différents répertoires.

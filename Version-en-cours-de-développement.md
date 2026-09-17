@@ -1,7 +1,8 @@
 ## 8.2d : 2026/09/17
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82d.exe)
-- Amélioration des inscriptions nordiques payantes
 - Mise à jour des dépendances (wxWidgets 3.2.11, OpenSSL 3.6.4 25 Aug 2026, LibCURL 8.22.0, ...)
+- Amélioration des inscriptions nordiques payantes
+- Amélioration édition Biathlon
 
 ## 8.1y : 2026/08/24
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_81y.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_81y.exe)

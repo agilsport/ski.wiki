@@ -48,7 +48,7 @@
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Calcul d'une impulsion manquante en ligne
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Calcul d'une impulsion manquante en ligne ](https://agilsport.fr/bta_alpin/tuto/Calcul_EET_en_ligne.pdf) (Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Calcul d'une impulsion manquante en ligne ](https://agilsport.fr/bta_alpin/tuto/Tuto_EET_en_ligne.pdf) (Philippe Guérindon)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les périphériques
 

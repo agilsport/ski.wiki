@@ -46,6 +46,10 @@
 * Ce tutoriel est accessible depuis le scénario du Tirage des dossards en ligne sur le site de la FIS
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Comité de Course en ligne sur le site de la FIS ](https://www.agilsport.fr/bta_alpin/tuto/LiveDrawHelp_fr.pdf) (Philippe Guérindon)
 
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Calcul d'une impulsion manquante en ligne
+
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Calcul d'une impulsion manquante en ligne ](https://agilsport.fr/bta_alpin/tuto/Calcul_EET_en_ligne.pdf) (Philippe Guérindon)
+
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les périphériques
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Présentation fenêtre Chrono ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Decouverte_de_la_fenetre_Chrono.pdf) (Stéphane SANDRIN)

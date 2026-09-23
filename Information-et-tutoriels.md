@@ -50,6 +50,10 @@
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Calcul d'une impulsion manquante en ligne ](https://agilsport.fr/bta_alpin/tuto/Tuto_EET_en_ligne.pdf) (Philippe Guérindon)
 
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Raccourcis clavier de skiFFS
+* <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" /> [ Liste des raccourcis ](https://agilsport.fr/bta_alpin/tuto/Raccourcis_clavier_existants_par_rubrique.docx) (Philippe Guérindon)
+* <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" /> [ Profil Stream Deck Mini pour skiFFS ](https://agilsport.fr/bta_alpin/tuto/skiFFS.streamDeckProfile) (Philippe Guérindon)<br>Dans la dernière page du profil, les liens vers les applications devront être adaptés aux vôtres.
+
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />    Les périphériques
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Présentation fenêtre Chrono ](https://www.agilsport.fr/btn_nordique/tuto/Chrono/Decouverte_de_la_fenetre_Chrono.pdf) (Stéphane SANDRIN)

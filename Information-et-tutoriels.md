@@ -8,7 +8,7 @@
 > * [Installation skiESF complète Windows 64bits version 4.0f](https://www.agilsport.fr/download/install_skiESF_64bits_80e.exe)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />     Gestion d'une courses FIS & Live
-* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Tutoriel complet de la gestion ](https://www.agilsport.fr/bta_alpin/tuto/Tuto_FIS_&_test_live.pdf) (Michel Pascal)
+* <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Tutoriel complet de la gestion ](https://www.agilsport.fr/bta_alpin/tuto/Tuto_FIS_&_test_live-v2.pdf) (Pôle Chrono Savoie)
 
 ## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />   Création d'un évènement: 
 

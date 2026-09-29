@@ -1,6 +1,6 @@
 ## 8.2g : 2026/09/29
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82g.exe)
-- Améliration Inscrustation Nordique TV
+- Amélioration Inscrustation Nordique TV
 (Version en autoUpdate)
 
 ## 8.2d : 2026/09/17

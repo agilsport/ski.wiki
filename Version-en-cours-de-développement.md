@@ -1,3 +1,8 @@
+## 8.2g : 2026/09/17
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82g.exe)
+- Améliration Inscrustation Nordique TV
+(Version en autoUpdate)
+
 ## 8.2d : 2026/09/17
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82d.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82d.exe)
 - Mise à jour des dépendances (wxWidgets 3.2.11, OpenSSL 3.6.4 25 Aug 2026, LibCURL 8.22.0, ...)

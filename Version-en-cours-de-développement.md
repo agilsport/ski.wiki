@@ -1,3 +1,7 @@
+## 8.2m : 2026/10/29
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82m.exe)
+- Amélioration Import Liste FFS FIS et licenciés
+
 ## 8.2g : 2026/09/29
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82g.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82g.exe)
 - Amélioration Inscrustation Nordique TV

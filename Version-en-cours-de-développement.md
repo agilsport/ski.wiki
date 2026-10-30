@@ -1,5 +1,5 @@
-## 8.2m : 2026/10/29
-- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82m.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82m.exe)
+## 8.2n : 2026/10/30
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82n.exe)
 - Amélioration Import Liste FFS FIS et licenciés
 
 ## 8.2g : 2026/09/29

@@ -1,3 +1,7 @@
+## 8.2o : 2026/11/01
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82o.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82o.exe)
+- Alpin : Améliorations des paramètres Méteo, Neige et Vent (Listes)
+
 ## 8.2n : 2026/10/30
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82n.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82n.exe)
 - Amélioration Import Liste FFS FIS et licenciés

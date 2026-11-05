@@ -1,3 +1,12 @@
+## 9.0p : 2026/11/05
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_90.exe](https://www.agil.fr/autoUpdate/Data/skiESF_90.exe)
+- Version 1 pour la saison 2026 - 2027
+- Alpin : Améliorations des paramètres Méteo, Neige et Vent (Listes)
+- Téléchargement des informations licences communes
+- Live Alpin FIS : Cible
+- nouveau rapport d'accident
+
 ## 8.2p : 2026/11/02
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_82p.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_82p.exe)
 - Alpin : Améliorations des paramètres Méteo, Neige et Vent (Listes)

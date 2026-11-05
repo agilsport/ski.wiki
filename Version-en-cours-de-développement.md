@@ -5,6 +5,7 @@
 - Alpin : Améliorations des paramètres Méteo, Neige et Vent (Listes)
 - Téléchargement des informations licences communes
 - Live Alpin FIS : Maj de la cible : livedata.fis-ski.com
+- RustDesk avec serveur Ski (FFS et ESF)
 - nouveau rapport d'accident
 
 ## 8.2p : 2026/11/02

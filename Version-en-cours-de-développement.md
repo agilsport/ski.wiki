@@ -4,7 +4,7 @@
 - Version 1 pour la saison 2026 - 2027
 - Alpin : Améliorations des paramètres Méteo, Neige et Vent (Listes)
 - Téléchargement des informations licences communes
-- Live Alpin FIS : Cible
+- Live Alpin FIS : Maj de la cible : livedata.fis-ski.com
 - nouveau rapport d'accident
 
 ## 8.2p : 2026/11/02

@@ -1,4 +1,4 @@
-## 9.0p : 2026/11/05
+## 9.0 : 2026/11/05
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_90.exe](https://www.agil.fr/autoUpdate/Data/skiESF_90.exe)
 - Version 1 pour la saison 2026 - 2027

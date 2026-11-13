@@ -1,3 +1,9 @@
+## 9.0b : 2026/11/13
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90b.exe)
+- Live Alpin FIS : Maj de la cible : livedata.fis-ski.com et amélioration Info Méteo, nouvelle norme XML
+- Amélioration FIS Master (Export XML)
+- Amélioration Chrono Base de Temps des dossards aux temps inter 
+
 ## 9.0 : 2026/11/05
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_90.exe](https://www.agil.fr/autoUpdate/Data/skiESF_90.exe)

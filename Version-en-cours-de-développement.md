@@ -1,3 +1,10 @@
+## 9.0c : 2026/11/18
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90c.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_90c.exe](https://www.agil.fr/autoUpdate/Data/skiESF_90c.exe)
+- Serveur Web Socket Interne : Améliorations performances 
+- Live Alpin FIS : Maj de la cible : livedata.fis-ski.com et amélioration Info Méteo, nouvelle norme XML
+- FIS Master : amélioation Import / Export
+
 ## 9.0b : 2026/11/13
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90b.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90b.exe)
 - Live Alpin FIS : Maj de la cible : livedata.fis-ski.com et amélioration Info Méteo, nouvelle norme XML

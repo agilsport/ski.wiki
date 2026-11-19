@@ -1,6 +1,6 @@
 ### Tutoriels sur les logiciels skiFFS   ![](https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png)   et skiESF   ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png)
 
-## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />   L'installation (Version 8.0 pour la Saison 2026)
+## <img src="https://github.com/agilsport/ski/blob/main/img/32x32_ffs.png" width="16" height="16" />   L'installation (Version 9.0 pour la Saison 2027)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [Instalation de SKIFFS](https://www.agilsport.fr/btn_nordique/tuto/Installation/Instalation_skiFFS_2026.pdf) (Nicolas BERNARD (SN Chartrousin) et Patrick THENOT (SN Oisans) )
 
 > * [Installation skiFFS complète Windows 64bits version 8.0c](https://www.agilsport.fr/download/install_skiFFS_64bits_80c.exe)
@@ -107,6 +107,8 @@
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [  Liste des tremplins homologués au 08 mars 2021 ](http://www.agilsport.fr/btn_saut/tuto/FFSreg-pistesT_2021.pdf) (par F SALVI)
 
 ##  ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
+* <img src="https://github.com/agilsport/download" width="16" height="16" /> [ Signature ESF ](https://www.agilsport.fr/download) (par SNMSF)
+
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF).

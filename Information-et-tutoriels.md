@@ -108,8 +108,8 @@
 
 ##  ![](https://github.com/agilsport/ski/blob/main/img/32x32_esf.png) skiESF
 
-* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Prise de la signature ESF ](https://www.agilsport.fr/download/tuto_esf_signature.mp4) (par P.Cosserat)
-* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Installation RustDesk "Ski"](https://www.agilsport.fr/download/rustdesk_ski.mp4) (par P.Cosserat)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Prise de la signature ESF ](https://www.agilsport.fr/download/tuto_esf_signature.mp4) (par SNMSF)
+* <img src="https://github.com/agilsport/ski/blob/main/img/VIDEO.png" width="16" height="16" /> [ Installation RustDesk-Ski ](https://www.agilsport.fr/download/rustdesk_ski.mp4) (par SNMSF)
 
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ Paramétrage skiESF - Logiciel 4807 ](https://www.agilsport.fr/tuto/parametrage_skiesf.pdf) (par SNMSF)
 * <img src="https://github.com/agilsport/ski/blob/main/img/picto-pdf.png" width="16" height="16" /> [ "La Trace" nouvelle épreuve ESF en ski de Rando ](https://www.agilsport.fr/tuto/prodedure_test_la_trace.pdf) (par SNMSF).

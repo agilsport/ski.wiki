@@ -1,5 +1,5 @@
-### 2026/12/08: Live Ski (Saison 2027) : Live et Affichage TV : Version 2.1
-- Téléchargement : [https://www.agil.fr/download/live_ski_v21.exe](https://www.agil.fr/download/live_ski_v21.exe)
+### 2026/12/09: Live Ski (Saison 2027) : Live et Affichage TV : Version 2.2
+- Téléchargement : [https://www.agil.fr/download/live_ski_v22.exe](https://www.agil.fr/download/live_ski_v22.exe)
 - utilisation du périphérique ws_live.lua en mode interne
 - Tout navigateur peut alors afficher ces pages :
 - http://localhost/live_ski ou http://x.x.x.x/live_ski si l'adresse IP du skiESF/skiFFS est en x.x.x.x

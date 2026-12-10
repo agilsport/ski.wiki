@@ -1,3 +1,8 @@
+## 9.0h : 2026/12/10
+- Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90h.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90h.exe)
+- Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_90h.exe](https://www.agil.fr/autoUpdate/Data/skiESF_90h.exe)
+- Mise en place d'un serveur NTP
+
 ## 9.0c : 2026/11/18
 - Téléchargement skiFFS (Windows): [https://www.agil.fr/autoUpdate/Data/skiFFS_90c.exe](https://www.agil.fr/autoUpdate/Data/skiFFS_90c.exe)
 - Téléchargement skiESF (Windows): [https://www.agil.fr/autoUpdate/Data/skiESF_90c.exe](https://www.agil.fr/autoUpdate/Data/skiESF_90c.exe)
